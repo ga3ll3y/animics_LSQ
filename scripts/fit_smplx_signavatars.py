@@ -9,11 +9,11 @@ keypoints, with 3D hand guidance and temporal smoothness, starting from
 SMPLer-X and with DexAvatar's SignBPoser as body pose prior, as DexAvatar does
 frame by frame. Inputs, made by extract_lsq_animics.py, extract_hamer_animics.py
 and extract_smplerx.py:
-  - D:\\LSQ_ANIMATIONS\\mmpose\\{word}.npz            MMPose ViTPose+ whole-body, 133 keypoints,
+  - D:\\LSQ\\animations\\mmpose\\{word}.npz            MMPose ViTPose+ whole-body, 133 keypoints,
                                                     and HaMeR hand depths
-  - D:\\LSQ_ANIMATIONS\\animics_json_hamer\\{word}.json HaMeR 3D hand joints (finger directions)
-  - D:\\LSQ_ANIMATIONS\\animics_json\\{word}.json       MediaPipe 3D arms (depth of the arms)
-  - D:\\LSQ_ANIMATIONS\\smplerx\\{word}\\               SMPLer-X per frame (optional, the start)
+  - D:\\LSQ\\animations\\animics_json_hamer\\{word}.json HaMeR 3D hand joints (finger directions)
+  - D:\\LSQ\\animations\\animics_json\\{word}.json       MediaPipe 3D arms (depth of the arms)
+  - D:\\LSQ\\animations\\smplerx\\{word}\\               SMPLer-X per frame (optional, the start)
 
 Losses, over all frames at once on the GPU:
   - 2D: projected SMPL-X joints vs MMPose body, face and hand keypoints,
@@ -27,13 +27,13 @@ Losses, over all frames at once on the GPU:
 The legs are kept at rest: they are rarely in the frame of a sign video.
 
 Outputs:
-  - D:\\LSQ_ANIMATIONS\\smplx\\{word}.pkl: {"smplx": (T, 182), "fps"} in the
+  - D:\\LSQ\\animations\\smplx\\{word}.pkl: {"smplx": (T, 182), "fps"} in the
     SignAvatars layout (root 3, body 63, left hand 45, right hand 45, jaw 3,
     betas 10, expression 10, translation 3), camera frame, flat_hand_mean=False,
     as SignAvatars/visualizer/examples/play_video_avatar.py reads it
-  - D:\\LSQ_ANIMATIONS\\animics_json_smplx\\{word}.json: the MediaPipe JSON with
+  - D:\\LSQ\\animations\\animics_json_smplx\\{word}.json: the MediaPipe JSON with
     pose and hands replaced by the fitted SMPL-X joints (face kept)
-  - D:\\LSQ_ANIMATIONS\\smplx\\{word}_fit.mp4: fitted joints (blue) over the
+  - D:\\LSQ\\animations\\smplx\\{word}_fit.mp4: fitted joints (blue) over the
     video with the MMPose keypoints (green)
 
 Run in DexAvatar's `dexavatar` env under WSL:
@@ -56,15 +56,15 @@ def native(path):
     return "/mnt/" + path[0].lower() + path[2:].replace("\\", "/")
 
 
-LSQ_VIDEOS_DIR = native(r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos")
-MP_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json")
-HAMER_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json_hamer")
-MMPOSE_DIR = native(r"D:\LSQ_ANIMATIONS\mmpose")
-SMPLX_DIR = native(r"D:\LSQ_ANIMATIONS\smplx")
-ANIMICS_OUT_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json_smplx")
+LSQ_VIDEOS_DIR = native(r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\videos")
+MP_DIR = native(r"D:\LSQ\animations\animics_json")
+HAMER_DIR = native(r"D:\LSQ\animations\animics_json_hamer")
+MMPOSE_DIR = native(r"D:\LSQ\animations\mmpose")
+SMPLX_DIR = native(r"D:\LSQ\animations\smplx")
+ANIMICS_OUT_DIR = native(r"D:\LSQ\animations\animics_json_smplx")
 SMPLX_MODEL = native(r"D:\Code\Tiers\SignAvatars\common\utils\smplx\SMPLX_NEUTRAL.npz")
 # SMPLer-X per-frame estimates (extract_smplerx.py), to start from
-SMPLERX_DIR = native(r"D:\LSQ_ANIMATIONS\smplerx")
+SMPLERX_DIR = native(r"D:\LSQ\animations\smplerx")
 # SignBPoser: DexAvatar's VPoser-like body pose prior learnt on sign language
 SIGNBPOSER_DIR = native(r"D:\Code\Tiers\DexAvatar\dexavatar_fitting\smplifyx\signbposer")
 

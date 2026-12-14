@@ -171,7 +171,7 @@ lsqModule.getStats()
 ## 🔧 Dataset Information
 
 ### Source
-- **Location**: Your local dataset at `D:\DATASET FOR LSQ PROJECT\...`
+- **Location**: Your local dataset at `D:\LSQ\datasets\...`
 - **Format**: CSV with video references
 - **Quality**: 829 real-world LSQ video samples
 

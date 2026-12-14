@@ -13,7 +13,7 @@ saved once as {word}_vitpose.npz; --restore puts it back.
 
 Run with the Windows venv of animics_LSQ, after steps 1-3 of
 run_signavatars_pipeline.py (it does it with --unisign-pose):
-    .venv\\Scripts\\python scripts\\unisign_pose_to_mmpose.py gaelle_phrase_1 D:\\LSQ_ANIMATIONS\\unisign_pose\\gaelle_phrase_1.pkl
+    .venv\\Scripts\\python scripts\\unisign_pose_to_mmpose.py gaelle_phrase_1 D:\\LSQ\\animations\\unisign_pose\\gaelle_phrase_1.pkl
     .venv\\Scripts\\python scripts\\unisign_pose_to_mmpose.py gaelle_phrase_1 --restore
 """
 import argparse
@@ -23,7 +23,7 @@ import shutil
 
 import numpy as np
 
-MMPOSE_DIR = r"D:\LSQ_ANIMATIONS\mmpose"
+MMPOSE_DIR = r"D:\LSQ\animations\mmpose"
 
 
 def main():

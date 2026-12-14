@@ -2,13 +2,13 @@
 """
 Generate avatar animations from LSQ words, automatically, by driving Animics.
 
-For each word, loads D:\\LSQ_ANIMATIONS\\animics_json\\{word}.json (produced by
+For each word, loads D:\\LSQ\\animations\\animics_json\\{word}.json (produced by
 extract_lsq_animics.py) into Animics' keyframe editor, builds the animation on
 the Eva avatar, and exports it. Also exports one animation chaining all words.
 
 With --compare, also loads the 3D reconstructions of the same video that exist
-(METHODS: D:\\LSQ_ANIMATIONS\\dexavatar\\{word}.bvh from DexAvatar), and
-exports, in D:\\LSQ_ANIMATIONS\\compare, each of them alone and one animation
+(METHODS: D:\\LSQ\\animations\\dexavatar\\{word}.bvh from DexAvatar), and
+exports, in D:\\LSQ\\animations\\compare, each of them alone and one animation
 per word playing the MediaPipe version then each reconstruction.
 
 Requires Animics served locally:  python -m http.server 8000   (repo root)
@@ -28,11 +28,11 @@ from playwright.sync_api import sync_playwright
 
 ANIMICS_URL = "http://localhost:8000/"
 # LSQ_JSON_DIR permet d'utiliser les JSON SMPL-X (animics_json_smplx) au lieu de MediaPipe
-JSON_DIR = os.environ.get("LSQ_JSON_DIR", r"D:\LSQ_ANIMATIONS\animics_json")
-OUTPUT_DIR = os.environ.get("LSQ_OUTPUT_DIR", r"D:\LSQ_ANIMATIONS\avatar")  # autre dossier pour un essai
-DEXAVATAR_DIR = r"D:\LSQ_ANIMATIONS\dexavatar"
-COMPARE_DIR = r"D:\LSQ_ANIMATIONS\compare"
-DICTIONARY_DIR = r"D:\LSQ_ANIMATIONS"  # {letter}/animations.json, read by viewer.html
+JSON_DIR = os.environ.get("LSQ_JSON_DIR", r"D:\LSQ\animations\animics_json")
+OUTPUT_DIR = os.environ.get("LSQ_OUTPUT_DIR", r"D:\LSQ\animations\avatar")  # autre dossier pour un essai
+DEXAVATAR_DIR = r"D:\LSQ\animations\dexavatar"
+COMPARE_DIR = r"D:\LSQ\animations\compare"
+DICTIONARY_DIR = r"D:\LSQ\animations"  # {letter}/animations.json, read by viewer.html
 # Fake URL prefixes, answered from the matching folder
 ROUTES = {"lsq_json/": JSON_DIR, "lsq_dexavatar/": DEXAVATAR_DIR}
 # Compared animations, in the order they are chained

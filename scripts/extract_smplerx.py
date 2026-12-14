@@ -4,8 +4,8 @@ Run SMPLer-X (DexAvatar/SMPLer-X) on every frame of a video, to start the
 SMPL-X fit of fit_smplx_signavatars.py from a real 3D estimate of the body
 instead of a rest pose.
 
-    D:\\LSQ_ANIMATIONS\\smplerx\\{word}\\images\\frame_{i}.jpg   the video frames, i from 0
-    D:\\LSQ_ANIMATIONS\\smplerx\\{word}\\smplerx\\smplx\\frame_{i}.pkl
+    D:\\LSQ\\animations\\smplerx\\{word}\\images\\frame_{i}.jpg   the video frames, i from 0
+    D:\\LSQ\\animations\\smplerx\\{word}\\smplerx\\smplx\\frame_{i}.pkl
         global_orient, body_pose, hands, betas, ... per frame (a frame where
         nobody is detected has no file)
 
@@ -28,9 +28,9 @@ def native(path):
     return "/mnt/" + path[0].lower() + path[2:].replace("\\", "/")
 
 
-LSQ_VIDEOS_DIR = native(r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos")
-JSON_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json")
-SMPLERX_DIR = native(r"D:\LSQ_ANIMATIONS\smplerx")
+LSQ_VIDEOS_DIR = native(r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\videos")
+JSON_DIR = native(r"D:\LSQ\animations\animics_json")
+SMPLERX_DIR = native(r"D:\LSQ\animations\smplerx")
 SMPLERX_MAIN = native(r"D:\Code\Tiers\DexAvatar\SMPLer-X\main")
 
 

@@ -90,7 +90,7 @@ animics_LSQ/
   - Testing: 272 samples (33%)
   - Development: 34 samples (4%)
 - **Top Glosses**: carte, moins, pas, passer, aile
-- **Data Source**: `D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe`
+- **Data Source**: `D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe`
 
 ## Next Steps for Implementation
 

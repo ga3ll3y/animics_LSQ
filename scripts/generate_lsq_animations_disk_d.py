@@ -9,9 +9,9 @@ import csv
 from pathlib import Path
 
 # Paths
-LSQ_VIDEOS_DIR = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
-LSQ_CSV = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
-OUTPUT_DIR = r"D:\LSQ_ANIMATIONS"  # Output on D drive
+LSQ_VIDEOS_DIR = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
+LSQ_CSV = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
+OUTPUT_DIR = r"D:\LSQ\animations"  # Output on D drive
 
 # Create output directory
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -204,7 +204,7 @@ def create_lsq_animation_library():
     print(f"Total samples: {total_count}")
     print(f"Folders created: {len(glosses_by_letter)}")
     print(f"\nFolder structure:")
-    print(f"  D:/LSQ_ANIMATIONS/")
+    print(f"  D:/LSQ/animations/")
     print(f"  ├── index.json (master index)")
     print(f"  ├── a/")
     print(f"  │   ├── index.json")

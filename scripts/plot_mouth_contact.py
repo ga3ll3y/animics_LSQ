@@ -2,11 +2,11 @@
 """
 Figures explaining the mouth contact problem (see check_mouth_contact.py):
 
-  D:\\LSQ_ANIMATIONS\\smplx\\mouth_contact_{word}.png, one per example word: the
+  D:\\LSQ\\animations\\smplx\\mouth_contact_{word}.png, one per example word: the
       frame where the index fingertip is closest to the mouth in the image, then
       the same instant seen from the side in MediaPipe (what Animics animates
       today) and in the SMPL-X fit, with the fingertip-mouth distance
-  D:\\LSQ_ANIMATIONS\\smplx\\mouth_contact_summary.png: how far in front of the
+  D:\\LSQ\\animations\\smplx\\mouth_contact_summary.png: how far in front of the
       mouth the fingertip is, per word, MediaPipe against SMPL-X
 
 Run in DexAvatar's `dexavatar` env under WSL, after check_mouth_contact.py:

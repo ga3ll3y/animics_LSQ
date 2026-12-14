@@ -3,13 +3,13 @@
 # À lancer depuis le dossier animics_LSQ, dans PowerShell, avec le venv Windows :
 #     .\scripts\generer_avatar_videos_gaelle.ps1
 #     .\scripts\generer_avatar_videos_gaelle.ps1 -Headed      # pour voir le navigateur
-# Sorties : D:\LSQ_ANIMATIONS\avatar\gaelle_video_phrase_1.glb ... _5.glb (+ une capture .png par phrase)
-#           D:\LSQ_ANIMATIONS\avatar\gaelle_video_5_phrases.glb (les 5 phrases enchaînées)
+# Sorties : D:\LSQ\animations\avatar\gaelle_video_phrase_1.glb ... _5.glb (+ une capture .png par phrase)
+#           D:\LSQ\animations\avatar\gaelle_video_5_phrases.glb (les 5 phrases enchaînées)
 param([switch]$Headed, [double]$Gap = 1.0)
 
 $py = ".venv\Scripts\python"
 $src = "C:\Users\orily\OneDrive\Documents\CDRIN\Projet LSQ\enregistrements_gaelle\phrases"
-$dst = "D:\LSQ_ANIMATIONS\videos_gaelle"
+$dst = "D:\LSQ\animations\videos_gaelle"
 New-Item -ItemType Directory -Force -Path $dst | Out-Null
 
 # 1. Copies renommées (évite d'écraser les phrase_*.glb faits à partir du dictionnaire)
@@ -20,7 +20,7 @@ foreach ($i in 1..5) {
   $noms += $nom
 }
 
-# 2. Extraction MediaPipe de chaque vidéo -> D:\LSQ_ANIMATIONS\animics_json\gaelle_video_phrase_N.json
+# 2. Extraction MediaPipe de chaque vidéo -> D:\LSQ\animations\animics_json\gaelle_video_phrase_N.json
 & $py scripts\extract_lsq_animics.py --video @($noms | ForEach-Object { "$dst\$_.mp4" })
 
 # 3. Animics servi localement, puis animation de l'avatar (fermé à la fin)
@@ -33,4 +33,4 @@ try {
 } finally {
   Stop-Process -Id $server.Id -ErrorAction SilentlyContinue
 }
-Write-Host "Terminé : D:\LSQ_ANIMATIONS\avatar\gaelle_video_phrase_*.glb et gaelle_video_5_phrases.glb"
+Write-Host "Terminé : D:\LSQ\animations\avatar\gaelle_video_phrase_*.glb et gaelle_video_5_phrases.glb"

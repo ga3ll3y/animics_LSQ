@@ -8,7 +8,7 @@ import os
 from pathlib import Path
 
 # Paths
-LSQ_CSV = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
+LSQ_CSV = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
 OUTPUT_DIR = r"c:\Users\orily\OneDrive\Documents\GitHub\animics_LSQ\data\lsq"
 
 def analyze_lsq_dataset():

@@ -13,8 +13,8 @@
 #          HaMeR et SMPLer-X sont repris des avatars RTMW, seuls les points 2D de l'ajustement changent)
 # Dernière étape : mains hors du cadre de la vidéo -> main au repos naturelle (fix_out_of_frame_hands.py) ;
 # -SansCorrectionMains pour garder l'ajustement brut (toujours gardé dans gaelle_phrase_N_fitted.pkl).
-# Sorties : D:\LSQ_ANIMATIONS\smplx\gaelle_phrase_N.pkl (lecteur SignAvatars), _fit.mp4, _check.png
-#           D:\LSQ_ANIMATIONS\animics_json_smplx\gaelle_phrase_N.json (à glisser dans Animics ; sans la correction des mains)
+# Sorties : D:\LSQ\animations\smplx\gaelle_phrase_N.pkl (lecteur SignAvatars), _fit.mp4, _check.png
+#           D:\LSQ\animations\animics_json_smplx\gaelle_phrase_N.json (à glisser dans Animics ; sans la correction des mains)
 param(
     [string[]] $Phrases  = @("phrase_1", "phrase_2", "phrase_3", "phrase_4", "phrase_5"),
     [string]   $VideoDir = "C:\Users\orily\OneDrive\Documents\CDRIN\Projet LSQ\enregistrements_gaelle\phrases",
@@ -29,7 +29,7 @@ Set-Location (Split-Path $PSScriptRoot -Parent)
 # avec powershell -File, "-Phrases a,b" arrive en une seule chaîne
 $Phrases = @($Phrases | ForEach-Object { $_ -split "," } | Where-Object { $_ })
 $py = ".venv\Scripts\python"
-$A = "D:\LSQ_ANIMATIONS"
+$A = "D:\LSQ\animations"
 $videos = "$A\videos_gaelle"; $poses = "$A\unisign_pose"
 New-Item -ItemType Directory -Force $videos, $poses | Out-Null
 $uni = "C:\Users\orily\OneDrive\Documents\GitHub\LSQ\Uni-Sign\out\demo_gaelle"

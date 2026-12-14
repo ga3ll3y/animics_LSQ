@@ -5,7 +5,7 @@ them by eye: MediaPipe (animics_json) in red, HaMeR (animics_json_hamer) in
 blue, each hand labelled with the side Animics files it under.
 
     python overlay_hands.py gaelle_asl_1
-    -> D:\\LSQ_ANIMATIONS\\test_mains\\gaelle_asl_1_overlay.mp4
+    -> D:\\LSQ\\animations\\test_mains\\gaelle_asl_1_overlay.mp4
 """
 import argparse
 import json
@@ -15,8 +15,8 @@ import cv2
 
 from compare_mediapipe_rtmpose import HAND_CONNECTIONS, JSON_DIR, LSQ_VIDEOS_DIR
 
-HAMER_DIR = r"D:\LSQ_ANIMATIONS\animics_json_hamer"
-OUTPUT_DIR = r"D:\LSQ_ANIMATIONS\test_mains"
+HAMER_DIR = r"D:\LSQ\animations\animics_json_hamer"
+OUTPUT_DIR = r"D:\LSQ\animations\test_mains"
 LAYERS = [(JSON_DIR, (0, 0, 230), "MediaPipe"), (HAMER_DIR, (230, 120, 0), "HaMeR")]
 MAX_WIDTH = 1280
 

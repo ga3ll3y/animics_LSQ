@@ -5,7 +5,7 @@ frames, to check the posture without opening the SignAvatars viewer: the 2D
 error cannot show how far forward the arms are or how the back leans.
 
     python scripts/render_smplx_check.py gaelle_asl_1 156 300
-    -> D:\\LSQ_ANIMATIONS\\smplx\\gaelle_asl_1_check.png
+    -> D:\\LSQ\\animations\\smplx\\gaelle_asl_1_check.png
 """
 import argparse
 import os

@@ -7,11 +7,11 @@ compare_hamer_rtmpose.py showed HaMeR finds both hands and their side more
 reliably than MediaPipe on two-handed signs, with closer finger positions.
 This script runs HaMeR alone, without the slow SMPL-X fitting of DexAvatar:
 
-  1. reads D:\\LSQ_ANIMATIONS\\animics_json\\{word}.json (extract_lsq_animics.py)
+  1. reads D:\\LSQ\\animations\\animics_json\\{word}.json (extract_lsq_animics.py)
   2. per frame, ViTPose whole-body finds the hands inside the signer's box
      (taken from the MediaPipe pose, so no body detector is needed), and
      HaMeR regresses each hand, as in DexAvatar/hamer/demo.py
-  3. writes D:\\LSQ_ANIMATIONS\\animics_json_hamer\\{word}.json, the same file
+  3. writes D:\\LSQ\\animations\\animics_json_hamer\\{word}.json, the same file
      with detectionsHands replaced, to drag into Animics like the original
 
 Face and pose stay MediaPipe. A hand HaMeR does not find in a frame is left
@@ -47,11 +47,11 @@ def native(path):
     return "/mnt/" + path[0].lower() + path[2:].replace("\\", "/")
 
 
-LSQ_VIDEOS_DIR = native(r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos")
-JSON_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json")
-OUTPUT_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json_hamer")
+LSQ_VIDEOS_DIR = native(r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\videos")
+JSON_DIR = native(r"D:\LSQ\animations\animics_json")
+OUTPUT_DIR = native(r"D:\LSQ\animations\animics_json_hamer")
 # MMPose (ViTPose+ whole-body) keypoints per frame, (n, 133, 3) in pixels
-MMPOSE_DIR = native(r"D:\LSQ_ANIMATIONS\mmpose")
+MMPOSE_DIR = native(r"D:\LSQ\animations\mmpose")
 HAMER_DIR = native(r"D:\Code\Tiers\DexAvatar\hamer")
 
 DECIMALS = 4

@@ -6,7 +6,7 @@ the 2D reference.
 
 For each word extracted by extract_lsq_animics.py:
   1. runs RTMPose on every frame of the same video (cached in RTM_DIR/{word}.npz)
-  2. compares, frame by frame, with D:\\LSQ_ANIMATIONS\\animics_json\\{word}.json
+  2. compares, frame by frame, with D:\\LSQ\\animations\\animics_json\\{word}.json
 
 What is measured matters for Animics, which builds the avatar from these data:
   - hands: missed by MediaPipe, labelled on the wrong side (Animics files a hand
@@ -33,9 +33,9 @@ import os
 import cv2
 import numpy as np
 
-LSQ_VIDEOS_DIR = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
-JSON_DIR = r"D:\LSQ_ANIMATIONS\animics_json"
-RTM_DIR = r"D:\LSQ_ANIMATIONS\rtmpose"
+LSQ_VIDEOS_DIR = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
+JSON_DIR = r"D:\LSQ\animations\animics_json"
+RTM_DIR = r"D:\LSQ\animations\rtmpose"
 
 # RTMW scores are SimCC confidences (about 0-10), not probabilities. A hand is
 # taken as visible when its mean score is above this and all of it is in the frame

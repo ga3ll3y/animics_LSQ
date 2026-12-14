@@ -18,15 +18,15 @@ Uni-Sign LSQ dictionary poses. Without the option, the ViTPose+ keypoints are
 put back if an earlier run replaced them.
 
 Outputs:
-  D:\\LSQ_ANIMATIONS\\smplx\\{word}.pkl            SignAvatars viewer (play_video_avatar.py)
-  D:\\LSQ_ANIMATIONS\\animics_json_smplx\\{word}.json  drag into Animics
-  D:\\LSQ_ANIMATIONS\\smplx\\{word}_fit.mp4        fit over the video
-  D:\\LSQ_ANIMATIONS\\smplx\\{word}_check.png      front and side views
+  D:\\LSQ\\animations\\smplx\\{word}.pkl            SignAvatars viewer (play_video_avatar.py)
+  D:\\LSQ\\animations\\animics_json_smplx\\{word}.json  drag into Animics
+  D:\\LSQ\\animations\\smplx\\{word}_fit.mp4        fit over the video
+  D:\\LSQ\\animations\\smplx\\{word}_check.png      front and side views
 
 Run from the animics_LSQ folder with its venv (Windows):
     .venv\\Scripts\\python scripts\\run_signavatars_pipeline.py abeille aller
     .venv\\Scripts\\python scripts\\run_signavatars_pipeline.py --video C:\\Users\\orily\\Videos\\Gaelle_ASL_1.mp4
-    .venv\\Scripts\\python scripts\\run_signavatars_pipeline.py --video D:\\LSQ_ANIMATIONS\\videos_gaelle\\gaelle_phrase_1.mp4 --unisign-pose D:\\LSQ_ANIMATIONS\\unisign_pose
+    .venv\\Scripts\\python scripts\\run_signavatars_pipeline.py --video D:\\LSQ\\animations\\videos_gaelle\\gaelle_phrase_1.mp4 --unisign-pose D:\\LSQ\\animations\\unisign_pose
     .venv\\Scripts\\python scripts\\run_signavatars_pipeline.py abeille aller --unisign-pose
 About 12 minutes for 15 s of video, most of it SMPLer-X.
 """
@@ -40,11 +40,11 @@ SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(SCRIPTS)
 # same folder seen from WSL (follows the repo if it moves: C:\...\Perso\animics_LSQ -> /mnt/c/.../Perso/animics_LSQ)
 WSL_REPO = "/mnt/" + REPO[0].lower() + REPO[2:].replace("\\", "/")
-JSON_DIR = r"D:\LSQ_ANIMATIONS\animics_json"
-HAMER_JSON_DIR = r"D:\LSQ_ANIMATIONS\animics_json_hamer"
-MMPOSE_DIR = r"D:\LSQ_ANIMATIONS\mmpose"
-SMPLERX_DIR = r"D:\LSQ_ANIMATIONS\smplerx"
-SMPLX_DIR = r"D:\LSQ_ANIMATIONS\smplx"
+JSON_DIR = r"D:\LSQ\animations\animics_json"
+HAMER_JSON_DIR = r"D:\LSQ\animations\animics_json_hamer"
+MMPOSE_DIR = r"D:\LSQ\animations\mmpose"
+SMPLERX_DIR = r"D:\LSQ\animations\smplerx"
+SMPLX_DIR = r"D:\LSQ\animations\smplx"
 # RTMW poses of the LSQ dictionary, extracted for Uni-Sign: {split}\{letter}\{word}\{video name}.pkl
 UNISIGN_DICT_POSE = r"C:\Users\orily\OneDrive\Documents\GitHub\LSQ\Uni-Sign\dataset\Mon_Dictionnaire_LSQ\pose_format"
 # the frame at a third and two thirds of the video in the check image

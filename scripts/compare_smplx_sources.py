@@ -20,7 +20,7 @@ Compare two SMPL-X fits of the same videos made from different 2D keypoints
 
 Run with the signavatars env (smplx, torch), from animics_LSQ:
     %USERPROFILE%\\anaconda3\\envs\\signavatars\\python scripts\\compare_smplx_sources.py
-Output: D:\\LSQ_ANIMATIONS\\compare\\smplx_rtmw_vs_mediapipe.txt
+Output: D:\\LSQ\\animations\\compare\\smplx_rtmw_vs_mediapipe.txt
 """
 import argparse
 import os
@@ -33,9 +33,9 @@ import torch
 from fit_smplx_signavatars import (COCO_BODY, COCO_HAND, EDGE_MARGIN, HAND_KEYPOINT_SCORE, KEYPOINT_SCORE,
                                    SMPLX_HAND, SMPLX_MODEL)
 
-SMPLX_DIR = r"D:\LSQ_ANIMATIONS\smplx"
-MMPOSE_DIR = r"D:\LSQ_ANIMATIONS\mmpose"
-OUT = r"D:\LSQ_ANIMATIONS\compare\smplx_rtmw_vs_mediapipe.txt"
+SMPLX_DIR = r"D:\LSQ\animations\smplx"
+MMPOSE_DIR = r"D:\LSQ\animations\mmpose"
+OUT = r"D:\LSQ\animations\compare\smplx_rtmw_vs_mediapipe.txt"
 ARMS = [5, 6, 7, 8, 9, 10]  # COCO shoulders, elbows, wrists
 WRONG_HAND = 0.25
 FINGERTIPS = [4, 8, 12, 16, 20]  # in the 21-point hand

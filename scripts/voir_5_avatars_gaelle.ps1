@@ -15,9 +15,9 @@ $py = "$env:USERPROFILE\anaconda3\envs\signavatars\python.exe"
 if ($Source -eq "mediapipe") { $prefix = "gaelle_mp"; $label = "MediaPipe" } else { $prefix = "gaelle"; $label = "RTMW" }
 $pkl = @(); $vid = @(); $names = @()
 foreach ($i in $Phrases) {
-    $p = "D:\LSQ_ANIMATIONS\smplx\${prefix}_phrase_$i.pkl"
+    $p = "D:\LSQ\animations\smplx\${prefix}_phrase_$i.pkl"
     if (-not (Test-Path $p)) { throw "Avatar absent : $p (lancer generer_avatar_smplx_gaelle.ps1 -Source $Source)" }
-    $pkl += $p; $vid += "D:\LSQ_ANIMATIONS\videos_gaelle\gaelle_phrase_$i.mp4"; $names += "$label - phrase $i"
+    $pkl += $p; $vid += "D:\LSQ\animations\videos_gaelle\gaelle_phrase_$i.mp4"; $names += "$label - phrase $i"
 }
 $opts = @("play_5_avatars.py", "--pkl") + $pkl + @("--names") + $names
 if (-not $SansVideo) { $opts += @("--video") + $vid }

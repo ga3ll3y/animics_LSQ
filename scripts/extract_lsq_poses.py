@@ -12,9 +12,9 @@ from collections import defaultdict
 import numpy as np
 
 # Paths
-LSQ_VIDEOS_DIR = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
-OUTPUT_DIR = r"D:\LSQ_ANIMATIONS\extracted_poses"
-LSQ_CSV = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
+LSQ_VIDEOS_DIR = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
+OUTPUT_DIR = r"D:\LSQ\animations\extracted_poses"
+LSQ_CSV = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
 
 # Create output directory
 os.makedirs(OUTPUT_DIR, exist_ok=True)

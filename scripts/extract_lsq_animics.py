@@ -23,10 +23,10 @@ import cv2
 import mediapipe as mp
 from mediapipe.tasks.python import BaseOptions, vision
 
-LSQ_VIDEOS_DIR = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
-LSQ_CSV = r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
-MODELS_DIR = r"D:\LSQ_ANIMATIONS\models"
-OUTPUT_DIR = r"D:\LSQ_ANIMATIONS\animics_json"
+LSQ_VIDEOS_DIR = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\videos"
+LSQ_CSV = r"D:\LSQ\datasets\mon_dictionnaire_LSQ\corpus_separe\mots\index.csv"
+MODELS_DIR = r"D:\LSQ\animations\models"
+OUTPUT_DIR = r"D:\LSQ\animations\animics_json"
 
 DECIMALS = 4  # Animics rounds to 4 decimals when it saves raw data too
 

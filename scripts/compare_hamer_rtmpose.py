@@ -5,8 +5,8 @@ used by Animics, both against RTMPose as the 2D reference.
 
 DexAvatar keeps 1 frame out of `stride` (6 fps), so the comparison is made on
 those frames only, for both HaMeR and MediaPipe. It reuses:
-  - D:\\LSQ_ANIMATIONS\\animics_json\\{word}.json   (extract_lsq_animics.py)
-  - D:\\LSQ_ANIMATIONS\\rtmpose\\{word}.npz          (compare_mediapipe_rtmpose.py)
+  - D:\\LSQ\\animations\\animics_json\\{word}.json   (extract_lsq_animics.py)
+  - D:\\LSQ\\animations\\rtmpose\\{word}.npz          (compare_mediapipe_rtmpose.py)
   - DexAvatar/outputs/LSQ_{word}/hamer/hamer.pkl    (DexAvatar step 4/7)
 
 HaMeR's left/right comes from the ViTPose whole-body hand slot it was cropped

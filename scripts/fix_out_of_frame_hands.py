@@ -28,8 +28,8 @@ import shutil
 
 import numpy as np
 
-SMPLX_DIR = r"D:\LSQ_ANIMATIONS\smplx"
-MMPOSE_DIR = r"D:\LSQ_ANIMATIONS\mmpose"
+SMPLX_DIR = r"D:\LSQ\animations\smplx"
+MMPOSE_DIR = r"D:\LSQ\animations\mmpose"
 # SignAvatars layout: root 0:3, body 3:66 (21 joints), left hand 66:111, right hand 111:156
 HANDS = {
     "left": dict(keypoints=slice(91, 112), body_wrist=9, hand_pose=slice(66, 111), wrist_pose=slice(60, 63)),
