@@ -1,0 +1,2746 @@
+{
+  "cafe": {
+    "bml": {
+      "id": "lsq_cafe",
+      "description": "1. Produit obtenu après torréfaction et broyage des graines du caféier. 2. Boisson chaude, aux vertus stimulantes, faite à partir de ce produit.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "campagne": {
+    "bml": {
+      "id": "lsq_campagne",
+      "description": "1. Région rurale, par opposition à la ville. 2. ensemble d'opérations militaires. Opération intense de communication.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "canard": {
+    "bml": {
+      "id": "lsq_canard",
+      "description": "1. Oiseau aquatique qui possède des pattes palmées et un large bec. La femelle du canard est une cane et le bébé canard est un caneton. 2. Viande qu'il est possible de consommer Fausse note, son qui n'est pas harmonieux. Fausse nouvelle.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "carotte": {
+    "bml": {
+      "id": "lsq_carotte",
+      "description": "1. Plante potagère dont on consomme principalement la racine en forme de cylindre et de couleur orange. 2. Prélèvement fait dans le sol, en forme de cylindre.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "carte": {
+    "bml": {
+      "id": "lsq_carte",
+      "description": "Petit rectangle cartonné illustré de valeurs et couleurs, que l'on utilise pour jouer. Document officiel de forme rectangulaire et de petite taille, présentant des informations sur une personne. Morceau de papier de taille variable représentant un espace géographique. Liste des mets disponibles dans un restaurant ou un café. Rectangle cartonné, souvent plié, offert pour célébrer une occasion.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "castor": {
+    "bml": {
+      "id": "lsq_castor",
+      "description": "Rongeur aquatique qui possède des pattes arrière palmées, une fourrure brune et épaisse et une queue aplatie avec des écailles.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ce-cet-cette-ces": {
+    "bml": {
+      "id": "lsq_ce-cet-cette-ces",
+      "description": "Désigne un élément qui a déjà été mentionné et qui fait partie du contexte.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "celui-celle-ceux-celles": {
+    "bml": {
+      "id": "lsq_celui-celle-ceux-celles",
+      "description": "Désigne une ou des personnes ou choses du même type qu'un élément qui vient d'être exprimé.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cent-100": {
+    "bml": {
+      "id": "lsq_cent-100",
+      "description": "Nombre pair. Nombre correspondant à dix ensembles de dix (10 x 10).",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "certains-certaines": {
+    "bml": {
+      "id": "lsq_certains-certaines",
+      "description": "Quantité indéterminée d'éléments ou de personnes à l'intérieur d'un groupe déterminé.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chambre": {
+    "bml": {
+      "id": "lsq_chambre",
+      "description": "Pièce dans une habitation, où l'on dort généralement. 1. Partie d'un tribunal. 2. Lieu où se réunit une assemblée législative.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chanson": {
+    "bml": {
+      "id": "lsq_chanson",
+      "description": "Pièce musicale, destinée à être chantée, composée de couplets et d'un refrain.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chanter": {
+    "bml": {
+      "id": "lsq_chanter",
+      "description": "Utiliser la voix pour créer une succession de sons en harmonie.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chapeau": {
+    "bml": {
+      "id": "lsq_chapeau",
+      "description": "Pièce de vêtement posée sur la tête, de formes et matières variables. Texte court qui introduit un article dans un journal.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chat-chatte": {
+    "bml": {
+      "id": "lsq_chat-chatte",
+      "description": "Félin domestique au pelage soyeux dont le museau est court, les oreilles triangulaires et qui possède des griffes rétractiles. La femelle se nomme chatte et le bébé, un chaton. Expression : avoir un chat dans la gorge signifie avoir la gorge irritée.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cher-chere": {
+    "bml": {
+      "id": "lsq_cher-chere",
+      "description": "Qui a un prix élevé. Une chose ou une personne à qui l'on tient beaucoup. Formule de politesse.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cheval-chevaux": {
+    "bml": {
+      "id": "lsq_cheval-chevaux",
+      "description": "Grand animal domestique qui peut servir à la randonnée, à la course ou au travail agraire. La femelle du cheval est une jument et le bébé est un poulain ou une pouliche.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cheveu-cheveux": {
+    "bml": {
+      "id": "lsq_cheveu-cheveux",
+      "description": "Poil qui pousse sur le crâne humain et le recouvre.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chez": {
+    "bml": {
+      "id": "lsq_chez",
+      "description": "À l'intérieur du domicile de quelqu'un. À l'intérieur d'un regroupement d'éléments.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chien-chienne": {
+    "bml": {
+      "id": "lsq_chien-chienne",
+      "description": "Animal domestique de petite ou de grande taille selon les races. La femelle du chien est une chienne et les bébés sont des chiots.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chose": {
+    "bml": {
+      "id": "lsq_chose",
+      "description": "Idée ou entité abstraite.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "classe": {
+    "bml": {
+      "id": "lsq_classe",
+      "description": "Degré d'enseignement dans le système scolaire Groupe de personnes ou de choses avec  un ou des points communs. Division d'une société en catégories politiques ou sociales. Catégorie attribuées à quelque chose en fonction de son confort ou sa valeur.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cochon": {
+    "bml": {
+      "id": "lsq_cochon",
+      "description": "Animal domestique de ferme souvent élevé pour sa chair (porc). La femelle est une truie et les bébés sont des cochonnets .",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "coeur": {
+    "bml": {
+      "id": "lsq_coeur",
+      "description": "Organe musculaire creux, à rythme régulier, qui permet la circulation du sang dans le corps. Partie centrale de quelque chose. Siège des émotions et des sentiments.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "comme": {
+    "bml": {
+      "id": "lsq_comme",
+      "description": "1. Exprime la comparaison. 2. Exprime la cause de quelque chose. 3. Introduit un exemple.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "comment": {
+    "bml": {
+      "id": "lsq_comment",
+      "description": "Introduit une question sur la manière.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "comprendre": {
+    "bml": {
+      "id": "lsq_comprendre",
+      "description": "Saisir par l'esprit le sens de quelque chose. Faire entrer quelqu'un ou quelque chose dans son ensemble.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "connaitre": {
+    "bml": {
+      "id": "lsq_connaitre",
+      "description": "Posséder la connaissance de l'existence de quelque chose ou d'une compétence.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": {
+    "bml": {
+      "id": "lsq_content",
+      "description": "Satisfait de soi-même ou d'une situation. Une personne dont les besoins et les désirs sont comblés.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "coq": {
+    "bml": {
+      "id": "lsq_coq",
+      "description": "Mâle de la poule, de l'espèce des gallinacés, domestiqué comme oiseau de la ferme.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cote": {
+    "bml": {
+      "id": "lsq_cote",
+      "description": "Partie ou zone latérale d'un objet, par opposition avec le milieu. En géométrie, ligne qui marque la délimitation d'une figure.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cou": {
+    "bml": {
+      "id": "lsq_cou",
+      "description": "Partie du corps qui relie la tête au tronc chez l'être humain et certains animaux.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "coup": {
+    "bml": {
+      "id": "lsq_coup",
+      "description": "Choc physique, impact d'un corps contre un autre. Émotion forte issue d'un choc.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cour": {
+    "bml": {
+      "id": "lsq_cour",
+      "description": "Espace ouvert, entouré de murs ou de bâtiments et faisant parti d'une habitation. Entourage et résidence d'une personne souveraine. Lieu de juridiction.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cousin-cousine": {
+    "bml": {
+      "id": "lsq_cousin-cousine",
+      "description": "Enfant d'une tante ou d'un oncle.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "crapaud": {
+    "bml": {
+      "id": "lsq_crapaud",
+      "description": "Animal qui vit à la fois sur la terre et dans l'eau dont la peau est couverte de verrues.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "c": {
+    "bml": {
+      "id": "lsq_c",
+      "description": "Troisième (3e) lettre de l'alphabet.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "capable": {
+    "bml": {
+      "id": "lsq_capable",
+      "description": "Être apte à faire quelque chose. Qui a les qualités requises pour réaliser une activité.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chaise": {
+    "bml": {
+      "id": "lsq_chaise",
+      "description": "Meuble sur lequel on s'assoie. Siège à dossier avec ou sans bras.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chaque": {
+    "bml": {
+      "id": "lsq_chaque",
+      "description": "Désigne les éléments d'un ensemble considérés séparément.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chaud-chaude": {
+    "bml": {
+      "id": "lsq_chaud-chaude",
+      "description": "Sensation de chaleur. Une température plus élevée que celle du corps humain.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chemin": {
+    "bml": {
+      "id": "lsq_chemin",
+      "description": "1. Voie de transport, d'importance secondaire, souvent trouvée en dehors des villes. 2. Itinéraire à suivre pour se rendre quelque part.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chercher": {
+    "bml": {
+      "id": "lsq_chercher",
+      "description": "Essayer de trouver ou retrouver une chose, une idée ou une personne.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chevre": {
+    "bml": {
+      "id": "lsq_chevre",
+      "description": "Petit animal ruminant sauteur qui possède des cornes. Le mâle de la chèvre est le bouc et le bébé est un chevreau ou une chevrette.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ciel-cieux": {
+    "bml": {
+      "id": "lsq_ciel-cieux",
+      "description": "Espace naturel qui est au dessus de nos têtes, situé au dessus de la ligne d'horizon.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cinq": {
+    "bml": {
+      "id": "lsq_cinq",
+      "description": "Nombre impair. Nombre correspondant à un ensemble de quatre plus un (4+1).",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cinquante-50": {
+    "bml": {
+      "id": "lsq_cinquante-50",
+      "description": "Nombre pair. Nombre correspondant à cinq ensembles de dix (5 x 10).",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "communiquer": {
+    "bml": {
+      "id": "lsq_communiquer",
+      "description": "Transmettre de l'information par le biais d'un langage.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "couleuvre": {
+    "bml": {
+      "id": "lsq_couleuvre",
+      "description": "Serpent sans crochets venimeux.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "letter": "e",
+  "count": 19,
+  "glosses": {
+    "ecole": {
+      "definition": "Établissement d'enseignement général ou spécialisé collectif.",
+      "video_path": "e/ecole/cfcd-Ecole.mp4",
+      "samples": 1
+    },
+    "ecrire": {
+      "definition": "Tracer les signes d'un système d'écriture ou de représentation graphiques d'un langage ou d'une langue, dans le but de consigner l'information de manière visuelle.",
+      "video_path": "e/ecrire/af13-ecrire_01.mp4",
+      "samples": 1
+    },
+    "encore": {
+      "definition": "1. Marque la persistance d'un état ou d'une action. 2. Marque la répétition.",
+      "video_path": "e/encore/0f95-encore_01.mp4",
+      "samples": 1
+    },
+    "enfant": {
+      "definition": "Stage de la vie avant l'adolescence chez l'Homme. Descendant direct.",
+      "video_path": "e/enfant/f905-enfant_01.mp4",
+      "samples": 2
+    },
+    "enfin": {
+      "definition": "1. Indique une conclusion après une énumération. 2. Indique qu'un événement se produit en dernier lieu. 3. Marque de rectification.",
+      "video_path": "e/enfin/f614-enfin_01_1.mp4",
+      "samples": 1
+    },
+    "enseignant-enseignante": {
+      "definition": "Personne qui enseigne, transmet le savoir.",
+      "video_path": "e/enseignant-enseignante/cd7c-enseignant_enseignante_01.mp4",
+      "samples": 1
+    },
+    "ensuite": {
+      "definition": "Marque de ce qui vient après, à la suite.",
+      "video_path": "e/ensuite/1e58-ensuite_01.mp4",
+      "samples": 1
+    },
+    "entendant-entendante": {
+      "definition": "Personne qui entend la totalité du spectre de l'audition humaine.",
+      "video_path": "e/entendant-entendante/8642-entendant_entendante_01-2.mp4",
+      "samples": 2
+    },
+    "etre-debout": {
+      "definition": "Se tenir en position verticale, sur ses pieds.",
+      "video_path": "e/etre-debout/7f0e-etre_debout_01.mp4",
+      "samples": 1
+    },
+    "etre-seul-etre-seule": {
+      "definition": "1. Être sans compagnie 2. Unique.",
+      "video_path": "e/etre-seul-etre-seule/92b7-etre_seul_01.mp4",
+      "samples": 1
+    },
+    "e": {
+      "definition": "Cinquième (5e) lettre de l'alphabet.",
+      "video_path": "e/e/a054-e_01.mp4",
+      "samples": 1
+    },
+    "eau": {
+      "definition": "Liquide naturel incolore, inodore et sans saveur à l'état pur.",
+      "video_path": "e/eau/adde-eau_01.mp4",
+      "samples": 1
+    },
+    "elephant": {
+      "definition": "Gros mammifère herbivore vivant dans les savanes africaines et asiatiques qui possède une trompe, de larges oreilles plates et des défenses en ivoire.",
+      "video_path": "e/elephant/0ea2-elephant_01.mp4",
+      "samples": 1
+    },
+    "eleve": {
+      "definition": "1. Personne qui reçoit l'enseignement d'un maître. 2. Enfant qui fréquente un établissement scolaire.",
+      "video_path": "e/eleve/909e-eleve_01.mp4",
+      "samples": 1
+    },
+    "entendre": {
+      "definition": "Percevoir du son grâce au sens de l'ouïe.",
+      "video_path": "e/entendre/4e58-entendre_01.mp4",
+      "samples": 1
+    },
+    "entre": {
+      "definition": "1. Dans l'intervalle de temps qui sépare des situations ou des états. 2. Séparation dans l'espace. 3. Expression d'une comparaison.",
+      "video_path": "e/entre/4dd4-entre_01.mp4",
+      "samples": 1
+    },
+    "et": {
+      "definition": "Met en relation des mots ou groupes de mots avec la même fonction en introduisant une addition, une coordination ou une comparaison.",
+      "video_path": "e/et/e899-et_01.mp4",
+      "samples": 1
+    },
+    "ete": {
+      "definition": "Une des quatre saisons de l'année, située entre le printemps et l'automne.",
+      "video_path": "e/ete/4ccc-ete_01.mp4",
+      "samples": 1
+    },
+    "etre": {
+      "definition": "(v.) Exister, relever de la réalité. S'emploi comme auxiliaire dans la conjugaison des temps composés et la voix passive. (n.m) Une personne, un individu.",
+      "video_path": "e/etre/387a-etre_02.mp4",
+      "samples": 1
+    }
+  }
+}

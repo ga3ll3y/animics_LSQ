@@ -1,0 +1,562 @@
+{
+  "haut-haute": {
+    "bml": {
+      "id": "lsq_haut-haute",
+      "description": "1. Qui est d'une hauteur qui dépasse la norme ordinaire.  2. D'une certaine dimension verticale.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "heure": {
+    "bml": {
+      "id": "lsq_heure",
+      "description": "Unité de temps d'un vingt-quatrième du jour. Moment précis d'une journée.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "heureux-heureuse": {
+    "bml": {
+      "id": "lsq_heureux-heureuse",
+      "description": "Être dans un état de bonheur, qui ressent un sentiment de joie. Qui est favorable ou des conséquences positives.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "hibou": {
+    "bml": {
+      "id": "lsq_hibou",
+      "description": "Oiseau nocturne carnivore qui porte une aigrette au-dessus de chacun de ses yeux. \tOiseau nocturne carnivore qui porte une aigrette au-dessus de chacun de ses yeux.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "hier": {
+    "bml": {
+      "id": "lsq_hier",
+      "description": "Le jour précédant aujourd'hui. Passé très récent.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "hiver": {
+    "bml": {
+      "id": "lsq_hiver",
+      "description": "Une des quatre saisons de l'année, située entre l'automne et le printemps.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "homme": {
+    "bml": {
+      "id": "lsq_homme",
+      "description": "Personne adulte de genre masculin. Être humain.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "h": {
+    "bml": {
+      "id": "lsq_h",
+      "description": "Huitième (8e) lettre de l'alphabet.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "histoire": {
+    "bml": {
+      "id": "lsq_histoire",
+      "description": "1. Science qui étudie et relate les faits et les événements passés.  2. Récit relatant des faits, réels ou imaginaires.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "huit": {
+    "bml": {
+      "id": "lsq_huit",
+      "description": "Nombre pair. Nombre correspondant à un ensemble de sept plus un (7+1).",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

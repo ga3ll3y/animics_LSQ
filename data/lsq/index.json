@@ -1,0 +1,138 @@
+{
+  "language": "LSQ",
+  "language_full_name": "Langue des Signes Québécoise",
+  "total_glosses": 518,
+  "total_samples": 829,
+  "folders": {
+    "a": {
+      "count": 34,
+      "index_file": "a/index.json",
+      "animations_file": "a/animations.json"
+    },
+    "b": {
+      "count": 27,
+      "index_file": "b/index.json",
+      "animations_file": "b/animations.json"
+    },
+    "c": {
+      "count": 49,
+      "index_file": "c/index.json",
+      "animations_file": "c/animations.json"
+    },
+    "d": {
+      "count": 29,
+      "index_file": "d/index.json",
+      "animations_file": "d/animations.json"
+    },
+    "e": {
+      "count": 19,
+      "index_file": "e/index.json",
+      "animations_file": "e/animations.json"
+    },
+    "f": {
+      "count": 26,
+      "index_file": "f/index.json",
+      "animations_file": "f/animations.json"
+    },
+    "g": {
+      "count": 11,
+      "index_file": "g/index.json",
+      "animations_file": "g/animations.json"
+    },
+    "h": {
+      "count": 10,
+      "index_file": "h/index.json",
+      "animations_file": "h/animations.json"
+    },
+    "i": {
+      "count": 7,
+      "index_file": "i/index.json",
+      "animations_file": "i/animations.json"
+    },
+    "j": {
+      "count": 17,
+      "index_file": "j/index.json",
+      "animations_file": "j/animations.json"
+    },
+    "k": {
+      "count": 2,
+      "index_file": "k/index.json",
+      "animations_file": "k/animations.json"
+    },
+    "l": {
+      "count": 22,
+      "index_file": "l/index.json",
+      "animations_file": "l/animations.json"
+    },
+    "m": {
+      "count": 43,
+      "index_file": "m/index.json",
+      "animations_file": "m/animations.json"
+    },
+    "n": {
+      "count": 18,
+      "index_file": "n/index.json",
+      "animations_file": "n/animations.json"
+    },
+    "o": {
+      "count": 16,
+      "index_file": "o/index.json",
+      "animations_file": "o/animations.json"
+    },
+    "p": {
+      "count": 56,
+      "index_file": "p/index.json",
+      "animations_file": "p/animations.json"
+    },
+    "q": {
+      "count": 13,
+      "index_file": "q/index.json",
+      "animations_file": "q/animations.json"
+    },
+    "r": {
+      "count": 13,
+      "index_file": "r/index.json",
+      "animations_file": "r/animations.json"
+    },
+    "s": {
+      "count": 30,
+      "index_file": "s/index.json",
+      "animations_file": "s/animations.json"
+    },
+    "t": {
+      "count": 43,
+      "index_file": "t/index.json",
+      "animations_file": "t/animations.json"
+    },
+    "u": {
+      "count": 3,
+      "index_file": "u/index.json",
+      "animations_file": "u/animations.json"
+    },
+    "v": {
+      "count": 25,
+      "index_file": "v/index.json",
+      "animations_file": "v/animations.json"
+    },
+    "w": {
+      "count": 1,
+      "index_file": "w/index.json",
+      "animations_file": "w/animations.json"
+    },
+    "x": {
+      "count": 1,
+      "index_file": "x/index.json",
+      "animations_file": "x/animations.json"
+    },
+    "y": {
+      "count": 1,
+      "index_file": "y/index.json",
+      "animations_file": "y/animations.json"
+    },
+    "z": {
+      "count": 2,
+      "index_file": "z/index.json",
+      "animations_file": "z/animations.json"
+    }
+  }
+}

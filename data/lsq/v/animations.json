@@ -1,0 +1,1452 @@
+{
+  "vache": {
+    "id": "lsq_vache",
+    "gloss": "vache",
+    "definition": "Grand mammifère domestique utilisé pour sa viande (boeuf) et son lait. Le petit de la vache est le veau.",
+    "video_path": "v/vache/1ceb-vache_02.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "velo": {
+    "id": "lsq_velo",
+    "gloss": "velo",
+    "definition": "Terme familier pour bicyclette; véhicule à deux roues avec un pédalier permettant le mouvement grâce à des mouvements circulaires entrainés par les jambes de la personne.",
+    "video_path": "v/velo/9f3a-velo_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vendredi": {
+    "id": "lsq_vendredi",
+    "gloss": "vendredi",
+    "definition": "Sixième jour de la semaine.",
+    "video_path": "v/vendredi/0e33-vendredi_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "venir": {
+    "id": "lsq_venir",
+    "gloss": "venir",
+    "definition": "Partir d'un lieu, se déplacer, pour aller dans un lieu où l'on se trouve. Arriver d'un autre lieu.",
+    "video_path": "v/venir/3028-venir_02.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vent": {
+    "id": "lsq_vent",
+    "gloss": "vent",
+    "definition": "Phénomène météorologique de déplacement d'une masse d'air.",
+    "video_path": "v/vent/ff53-vent_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vers": {
+    "id": "lsq_vers",
+    "gloss": "vers",
+    "definition": "(n.m) En poésie, ligne ou phrase constituée d'un certain nombre de syllabes, selon des règles esthétiques, pour créer une unité rythmique. (prep) Dans la direction de quelqu'un ou quelque chose. (prep) Marque de l'approximation.",
+    "video_path": "v/vers/d359-vers_03.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vie": {
+    "id": "lsq_vie",
+    "gloss": "vie",
+    "definition": "1. Phénomène naturel du moment situé entre la naissance et la mort  2. Histoire d'une personne.",
+    "video_path": "v/vie/4c43-vie_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vieux-vieille": {
+    "id": "lsq_vieux_vieille",
+    "gloss": "vieux-vieille",
+    "definition": "Qui est d'un âge avancé ou qui date d'il y a longtemps.",
+    "video_path": "v/vieux-vieille/2166-vieux_vieille_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vingt-20": {
+    "id": "lsq_vingt_20",
+    "gloss": "vingt-20",
+    "definition": "Nombre pair. Nombre correspondant à deux ensembles de dix (2 x 10).",
+    "video_path": "v/vingt-20/e8ab-20_vingt_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vite": {
+    "id": "lsq_vite",
+    "gloss": "vite",
+    "definition": "À une vitesse élevée, avec rapidité.",
+    "video_path": "v/vite/67ba-vite_01-2.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "voici": {
+    "id": "lsq_voici",
+    "gloss": "voici",
+    "definition": "Désigne une personne ou une chose à proximité, sur le point d'arriver.",
+    "video_path": "v/voici/3eb5-voici_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "voila": {
+    "id": "lsq_voila",
+    "gloss": "voila",
+    "definition": "Désigne une personne ou une chose éloignée.",
+    "video_path": "v/voila/b0f0-voila_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "voir": {
+    "id": "lsq_voir",
+    "gloss": "voir",
+    "definition": "1. Percevoir par la vue.  2. Rencontrer quelqu'un.  3. Assister à un évènement.",
+    "video_path": "v/voir/18b4-voir_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "voix": {
+    "id": "lsq_voix",
+    "gloss": "voix",
+    "definition": "Son articulé et produit par l'être humain grâce à ses cordes vocales.",
+    "video_path": "v/voix/f4a6-voix_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "voler": {
+    "id": "lsq_voler",
+    "gloss": "voler",
+    "definition": "Se déplacer dans les airs. S'approprier le bien d'autrui sans son consentement.",
+    "video_path": "v/voler/fdd8-Voler_01-2.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "votre-vos": {
+    "id": "lsq_votre_vos",
+    "gloss": "votre-vos",
+    "definition": "Mot du discours qui marque l'appartenance au locuteur à qui l'on s'adresse ou à un groupe extérieur à soi.",
+    "video_path": "v/votre-vos/2f48-votre_vos_01-1.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vouloir": {
+    "id": "lsq_vouloir",
+    "gloss": "vouloir",
+    "definition": "1. Désirer ou réclamer quelque chose.  2. Avoir l'intention de faire quelque chose.",
+    "video_path": "v/vouloir/7bcb-vouloir_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vrai": {
+    "id": "lsq_vrai",
+    "gloss": "vrai",
+    "definition": "1. Qui est conforme à la vérité, à la réalité.  2. Qui n'est pas imaginaire.  3. Qui a les attributs spécifiques à sa nature.",
+    "video_path": "v/vrai/5d9b-vrai_02.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vraiment": {
+    "id": "lsq_vraiment",
+    "gloss": "vraiment",
+    "definition": "Qui est conforme à la vérité, qui est réel et incontestable.",
+    "video_path": "v/vraiment/fd44-vraiment_01-1.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "v": {
+    "id": "lsq_v",
+    "gloss": "v",
+    "definition": "Vingt-deuxième (22e) lettre de l'alphabet.",
+    "video_path": "v/v/de75-v_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ver": {
+    "id": "lsq_ver",
+    "gloss": "ver",
+    "definition": "Petit animal au corps mou qui est sans vertèbre ni pattes. Ver de terre.",
+    "video_path": "v/ver/abbe-ver_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vert-verte": {
+    "id": "lsq_vert_verte",
+    "gloss": "vert-verte",
+    "definition": "Couleur entre le bleu et le jaune. Couleur de l'herbe.",
+    "video_path": "v/vert-verte/af11-vert_verte_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ville": {
+    "id": "lsq_ville",
+    "gloss": "ville",
+    "definition": "Agglomération relativement importante de lieux d'habitations, de services et d'administrations.",
+    "video_path": "v/ville/485e-ville_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "visage": {
+    "id": "lsq_visage",
+    "gloss": "visage",
+    "definition": "Partie antérieure de la tête de l'être humain.",
+    "video_path": "v/visage/fdaf-visage_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vous": {
+    "id": "lsq_vous",
+    "gloss": "vous",
+    "definition": "Pronom qui représente la deuxième personne du pluriel ou du singulier avec une intention de politesse.",
+    "video_path": "v/vous/fa56-vous_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

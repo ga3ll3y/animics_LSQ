@@ -1,0 +1,170 @@
+{
+  "u": {
+    "bml": {
+      "id": "lsq_u",
+      "description": "Vingt-et-unième (21e) lettre de l'alphabet.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "un": {
+    "bml": {
+      "id": "lsq_un",
+      "description": "Nombre impair. Nombre le plus petit après zéro (0).",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "un-une-des": {
+    "bml": {
+      "id": "lsq_un-une-des",
+      "description": "Présente un ou plusieurs objets, idées ou êtres, de manière indéfinie, qui n'est ni le locuteur ni ce à quoi ou à qui il s'adresse.",
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

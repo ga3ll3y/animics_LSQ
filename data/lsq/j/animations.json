@@ -1,0 +1,988 @@
+{
+  "j": {
+    "id": "lsq_j",
+    "gloss": "j",
+    "definition": "Dixième (10e) lettre de l'alphabet.",
+    "video_path": "j/j/7892-j_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jamais": {
+    "id": "lsq_jamais",
+    "gloss": "jamais",
+    "definition": "À aucun moment, en aucune circonstance ; à aucun moment dans le passé ou le futur.",
+    "video_path": "j/jamais/011f-jamais_01-1.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "je-me-moi": {
+    "id": "lsq_je_me_moi",
+    "gloss": "je-me-moi",
+    "definition": "Pronom qui représente la première personne du singulier.",
+    "video_path": "j/je-me-moi/b704-je_me_moi_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jeu": {
+    "id": "lsq_jeu",
+    "gloss": "jeu",
+    "definition": "1. Activité ludique et divertissante. Peut être physique ou mentale  2. Interprétation théâtrale.",
+    "video_path": "j/jeu/b50f-jeu_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "juillet": {
+    "id": "lsq_juillet",
+    "gloss": "juillet",
+    "definition": "Septième mois de l'année.",
+    "video_path": "j/juillet/fc48-juillet_01-1.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "juin": {
+    "id": "lsq_juin",
+    "gloss": "juin",
+    "definition": "Sixième mois de l'année.",
+    "video_path": "j/juin/ab9e-juin_01-2.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "janvier": {
+    "id": "lsq_janvier",
+    "gloss": "janvier",
+    "definition": "Premier mois de l'année.",
+    "video_path": "j/janvier/ba65-janvier_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jardin": {
+    "id": "lsq_jardin",
+    "gloss": "jardin",
+    "definition": "Terrain souvent clos et appartenant à une habitation, servant à cultiver des végétaux.",
+    "video_path": "j/jardin/2867-jardin_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jaune": {
+    "id": "lsq_jaune",
+    "gloss": "jaune",
+    "definition": "Couleur entre le vert et le orange. Couleur de l'or, du citron.",
+    "video_path": "j/jaune/e53b-jaune_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jeudi": {
+    "id": "lsq_jeudi",
+    "gloss": "jeudi",
+    "definition": "Cinquième jour de la semaine.",
+    "video_path": "j/jeudi/0710-jeudi_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "joie": {
+    "id": "lsq_joie",
+    "gloss": "joie",
+    "definition": "Émotion agréable, qui provoque un sentiment heureux.",
+    "video_path": "j/joie/1a8f-joie_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "joli-jolie": {
+    "id": "lsq_joli_jolie",
+    "gloss": "joli-jolie",
+    "definition": "1. D'un aspect agréable à regarder ou entendre.  2. Qui est avantageux.",
+    "video_path": "j/joli-jolie/b3e0-joli_jolie_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jouer": {
+    "id": "lsq_jouer",
+    "gloss": "jouer",
+    "definition": "Se distraire, s'amuser, pratiquer un jeu ou instrument de musique. Jouer avec un ami, jouer de la trompette.",
+    "video_path": "j/jouer/5226-jouer_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jour": {
+    "id": "lsq_jour",
+    "gloss": "jour",
+    "definition": "1. Unité de temps divisé en 24 heures et marquant une révolution de la planète sur elle-même.  2. Temps entre le lever et le coucher du soleil.  3. Lumière du soleil.",
+    "video_path": "j/jour/52f5-jour_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "journee": {
+    "id": "lsq_journee",
+    "gloss": "journee",
+    "definition": "1. Unité de temps divisé en 24 heures et marquant une révolution de la planète sur elle-même.  2. Temps entre le lever et le coucher du soleil.",
+    "video_path": "j/journee/a920-journee_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "joyeux-joyeuse": {
+    "id": "lsq_joyeux_joyeuse",
+    "gloss": "joyeux-joyeuse",
+    "definition": "1. Être dans un état de bonheur, Qui ressent un sentiment de joie.  2. Qui est favorable ou des conséquences positives.",
+    "video_path": "j/joyeux-joyeuse/9eb4-joyeux_joyeuse_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "jument": {
+    "id": "lsq_jument",
+    "gloss": "jument",
+    "definition": "Femelle du cheval.",
+    "video_path": "j/jument/968c-jument_01.mp4",
+    "bml": {
+      "speech": [],
+      "gaze": {
+        "targets": [
+          "FRONT"
+        ],
+        "shifts": []
+      },
+      "gesture": {
+        "manual": {
+          "hands": [
+            {
+              "id": "left_hand",
+              "side": "left",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            },
+            {
+              "id": "right_hand",
+              "side": "right",
+              "start": 0.0,
+              "ready": 0.2,
+              "stroke": 0.5,
+              "relax": 0.8,
+              "end": 1.0,
+              "location": "NEUTRAL_SPACE",
+              "handshape": "NEUTRAL",
+              "movement": "NONE",
+              "direction": "FRONT"
+            }
+          ]
+        },
+        "non_manual": {
+          "faces": [
+            {
+              "start": 0.2,
+              "ready": 0.3,
+              "stroke": 0.7,
+              "end": 1.0,
+              "expression": "NEUTRAL"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

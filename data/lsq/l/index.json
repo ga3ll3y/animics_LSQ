@@ -1,0 +1,116 @@
+{
+  "letter": "l",
+  "count": 22,
+  "glosses": {
+    "l": {
+      "definition": "Douzième (12e) lettre de l'alphabet.",
+      "video_path": "l/l/1709-l_01.mp4",
+      "samples": 1
+    },
+    "la": {
+      "definition": "Dans un endroit qui n'est pas ici. À ce moment.",
+      "video_path": "l/la/1f74-la_01.mp4",
+      "samples": 2
+    },
+    "laid-laide": {
+      "definition": "Qui est inesthétique et désagréable à regarder, avec un ou des problèmes au niveau d'un critère de notion de beauté.",
+      "video_path": "l/laid-laide/23d1-laid_laide_01.mp4",
+      "samples": 1
+    },
+    "lapin-lapine": {
+      "definition": "Petit animal herbivore qui possède de longues oreilles et une petite queue touffue.",
+      "video_path": "l/lapin-lapine/1c2e-lapin_lapine_01.mp4",
+      "samples": 2
+    },
+    "large": {
+      "definition": "Qui est d'une largeur qui dépasse la norme ordinaire. Ample.",
+      "video_path": "l/large/35b0-large_01.mp4",
+      "samples": 2
+    },
+    "lecon": {
+      "definition": "Moment consacré à l'enseignement. Enseignement tiré d'une expérience. Punition. Révision des notions apprises pendant la classe.",
+      "video_path": "l/lecon/66b2-lecon_04.mp4",
+      "samples": 5
+    },
+    "lecture": {
+      "definition": "Action de lire. Interprétation d'une oeuvre.",
+      "video_path": "l/lecture/24a7-lecture_01.mp4",
+      "samples": 2
+    },
+    "legume": {
+      "definition": "Plante comestible souvent cultivée dans des potagers.",
+      "video_path": "l/legume/613a-legume_01-1.mp4",
+      "samples": 2
+    },
+    "lettre": {
+      "definition": "Signe graphique qui, combinés à d'autres, permet de retranscrire une langue orale. Texte que l'on envoie.",
+      "video_path": "l/lettre/d7c7-lettre_02.mp4",
+      "samples": 3
+    },
+    "leur-leurs": {
+      "definition": "1. (Pron. poss.) Ce qui est à eux.  2. (adj. poss) Qui leur appartient, qui leur appartiennent (à eux, à elles).",
+      "video_path": "l/leur-leurs/9b19-leur_leurs_01.mp4",
+      "samples": 2
+    },
+    "lever": {
+      "definition": "Déplacer de bas en haut.",
+      "video_path": "l/lever/87f2-lever_01-1.mp4",
+      "samples": 2
+    },
+    "lire": {
+      "definition": "1. Déchiffrer un texte écrit et le comprendre.  2. Utiliser la voix pour verbaliser un texte écrit.  3. Prendre connaissance d'un texte écrit.",
+      "video_path": "l/lire/1609-lire_01.mp4",
+      "samples": 1
+    },
+    "lit": {
+      "definition": "1. Meuble complété de literie dans lequel on se couche.  2. Chemin emprunté par un cours d'eau.",
+      "video_path": "l/lit/5722-lit_01.mp4",
+      "samples": 1
+    },
+    "livre": {
+      "definition": "(n.m) Assemblage de feuilles imprimées et reliées. (n.f) Unité monétaire de plusieurs pays. (n.f) Unité de mesure de poids.",
+      "video_path": "l/livre/1e10-livre_03.mp4",
+      "samples": 3
+    },
+    "loin": {
+      "definition": "Qui se situe à une grande distance, d'espace ou de temps.",
+      "video_path": "l/loin/bc53-loin_01.mp4",
+      "samples": 1
+    },
+    "long-longue": {
+      "definition": "Qui est d'une longueur qui dépasse la norme ordinaire, dans l'espace ou dans le temps.",
+      "video_path": "l/long-longue/0888-long_longue_02.mp4",
+      "samples": 3
+    },
+    "loup-louve": {
+      "definition": "Mammifère carnivore qui ressemble au chien et qui vit en meute. La femelle est une louve et le petit, un louveteau.",
+      "video_path": "l/loup-louve/ad1e-loup_louve_01.mp4",
+      "samples": 1
+    },
+    "lundi": {
+      "definition": "Deuxième jour de la semaine.",
+      "video_path": "l/lundi/91a9-lundi_01.mp4",
+      "samples": 1
+    },
+    "lune": {
+      "definition": "Unique satellite naturel de la Terre, observable principalement pendant la nuit.",
+      "video_path": "l/lune/d320-lune_01.mp4",
+      "samples": 1
+    },
+    "leopard": {
+      "definition": "Grand félin d'Afrique dont le pelage est tacheté.",
+      "video_path": "l/leopard/a30a-leopard_01.mp4",
+      "samples": 1
+    },
+    "lion": {
+      "definition": "Grand félin d'Afrique et d'Inde dont le mâle possède une crinière. La femelle est une lionne et le petit, un lionceau.",
+      "video_path": "l/lion/7fcc-lion_01.mp4",
+      "samples": 1
+    },
+    "lorsque-lorsqu": {
+      "definition": "Indique une simultanéité dans le temps. Peut-être remplacé par \"quand\", \"au moment où\".",
+      "video_path": "l/lorsque-lorsqu/5e5a-lorsque_lorsqu_01.mp4",
+      "samples": 1
+    }
+  }
+}

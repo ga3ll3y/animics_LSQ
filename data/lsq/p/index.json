@@ -1,0 +1,286 @@
+{
+  "letter": "p",
+  "count": 56,
+  "glosses": {
+    "page": {
+      "definition": "Côté d'une feuille de papier marqué d'un texte ou d'une illustration.",
+      "video_path": "p/page/52d9-page_01.mp4",
+      "samples": 1
+    },
+    "pain": {
+      "definition": "Aliment cuit au four, fabriqué à base de farine, de levain ou levure et d'eau.",
+      "video_path": "p/pain/3339-pain_01.mp4",
+      "samples": 1
+    },
+    "paire": {
+      "definition": "1. Ensemble de deux objets ou personnes, souvent identiques.  2. Objet composé de deux parties identiques.",
+      "video_path": "p/paire/f49a-paire_01.mp4",
+      "samples": 1
+    },
+    "papa": {
+      "definition": "Terme familier, souvent utilisé par les enfants, pour désigner le père.",
+      "video_path": "p/papa/29b1-papa_01.mp4",
+      "samples": 1
+    },
+    "parce-que-parce-qu": {
+      "definition": "Expression de la cause. Peut-être remplacé par \"car\", \"puisque\".",
+      "video_path": "p/parce-que-parce-qu/7908-parce_que_01-1.mp4",
+      "samples": 2
+    },
+    "parent": {
+      "definition": "(n.m) Personne qui a un enfant. (adj) Chose similaire ou très proche d'une autre.",
+      "video_path": "p/parent/b552-parent_02.mp4",
+      "samples": 2
+    },
+    "partout": {
+      "definition": "Dans tous les lieux possibles.",
+      "video_path": "p/partout/2c3b-partout_01-2.mp4",
+      "samples": 2
+    },
+    "pas": {
+      "definition": "(n.m) Empreinte de pied. Cadence de marche ou façon de marcher. Distance parcourue par un mouvement d'une enjambée. (adv) Marque générique de la négation, en générale accompagnée de \"ne\".",
+      "video_path": "p/pas/1cbe-pas_02.mp4",
+      "samples": 6
+    },
+    "passer": {
+      "definition": "Traverser un lieu sans forcément s'y arrêter. Se rendre quelque part pour un court moment. (familier) Donner, faire parvenir. Franchir une limite, un obstacle. Disparaître, s'atténuer.",
+      "video_path": "p/passer/0047-passer_05.mp4",
+      "samples": 6
+    },
+    "pauvre": {
+      "definition": "1. (n) Personne qui n'a pas ou peu d'argent ou de ressources.  2. (adj) Qui a peu de ressources ou d'argent.  3. (adj) Qui est insuffisant, qui manque de quelque chose ou qui produit peu. (adj) Qui inspire la pitié.",
+      "video_path": "p/pauvre/c83d-pauvre_01.mp4",
+      "samples": 2
+    },
+    "pays": {
+      "definition": "Entité géographique ave des frontières pour délimiter le territoire d'une nation.",
+      "video_path": "p/pays/461e-pays_01.mp4",
+      "samples": 1
+    },
+    "peau": {
+      "definition": "Organe qui recouvre le corps des humains et autres animaux vertébrés. Membrane autour d'un fruit.",
+      "video_path": "p/peau/deb6-peau_01.mp4",
+      "samples": 2
+    },
+    "peine": {
+      "definition": "Sentiment négatif de chagrin, douleur morale. Punition légale. Difficulté à faire quelque chose ou obtenir un résultat.",
+      "video_path": "p/peine/97b6-peine_03-01.mp4",
+      "samples": 4
+    },
+    "pendant": {
+      "definition": "(prep) Qui arrive de manière simultanée, en même temps qu'autre chose. (n.m) Bijou ou ornement suspendu. (prep) Au cours de tel espace de temps, à l'intérieur de telle durée.",
+      "video_path": "p/pendant/a00f-pendant_03.mp4",
+      "samples": 3
+    },
+    "penser": {
+      "definition": "Action de concevoir par l'esprit. Réfléchir. Juger. Croire. Envisager.",
+      "video_path": "p/penser/6b57-penser_05.mp4",
+      "samples": 5
+    },
+    "pere": {
+      "definition": "Homme qui a des enfants. Titre de certains membres du clergé.",
+      "video_path": "p/pere/dd75-pere_01.mp4",
+      "samples": 2
+    },
+    "personne": {
+      "definition": "(n.f) Être humain. (pron.) Entitée nulle.",
+      "video_path": "p/personne/75e7-personne_02-1.mp4",
+      "samples": 3
+    },
+    "petit-petite": {
+      "definition": "(adj) Qui est d'une hauteur, longueur, surface ou volume qui est inférieur la norme ordinaire. (n.) Un enfant.",
+      "video_path": "p/petit-petite/ecf8-petit_petite_01-2.mp4",
+      "samples": 3
+    },
+    "peur": {
+      "definition": "Sentiment négatif d'appréhension, de crainte, souvent face à un danger, immédiat ou futur.",
+      "video_path": "p/peur/8029-peur_01.mp4",
+      "samples": 1
+    },
+    "pied": {
+      "definition": "1. Extrémité du corps attachée à la jambe par la cheville, permettant la position debout et la marche grâce à sa contribution à l'équilibre.  2. Unité de mesure. Partie d'un objet qui repose sur le sol. Rythme des vers dans une poésie.",
+      "video_path": "p/pied/1ef6-pied_03.mp4",
+      "samples": 3
+    },
+    "plume": {
+      "definition": "Ce qui recouvre le corps des oiseaux.",
+      "video_path": "p/plume/b103-plume_01-1.mp4",
+      "samples": 2
+    },
+    "plus": {
+      "definition": "Expression de l'addition. Degré supérieur d'un rapport établi. Marque d'absence, de négation ou d'arrêt d'une activité.",
+      "video_path": "p/plus/e7cf-plus_03.mp4",
+      "samples": 5
+    },
+    "poil": {
+      "definition": "Filaments plus ou moins souples qui recouvrent le corps de certains animaux.",
+      "video_path": "p/poil/dce0-poil_01.mp4",
+      "samples": 1
+    },
+    "porc": {
+      "definition": "Mammifère omnivore, élevé en général pour sa viande.",
+      "video_path": "p/porc/b897-porc_01-2.mp4",
+      "samples": 2
+    },
+    "poupee": {
+      "definition": "Figurine, généralement d'aspect humain et servant de jouet aux enfants, faite en différents matériaux.",
+      "video_path": "p/poupee/1dba-poupee_01-2.mp4",
+      "samples": 2
+    },
+    "pour": {
+      "definition": "(prep) Selon le contexte: exprime le but, une destination, une cause, une conséquence, la durée, l'intérêt, etc. (adj) Être en faveur de quelque chose. (n.m) Avantage ou marque de soutien.",
+      "video_path": "p/pour/bd03-pour_02.mp4",
+      "samples": 3
+    },
+    "pourquoi": {
+      "definition": "(adv) Introduit une question sur la raison, l'intention ou la cause. (n.m) Cause ou motif d'un élément/événement. Raison d'être. Pourquoi le ciel est-il bleu ? J'aimerais connaître le pourquoi de votre décision.",
+      "video_path": "p/pourquoi/5548-pourquoi_02.mp4",
+      "samples": 2
+    },
+    "poussin": {
+      "definition": "1. Bébé oiseau dont le corps est encore recouvert de duvet.  2. Appellation affectueuse pour désigner un jeune enfant.",
+      "video_path": "p/poussin/e39c-poussin_01.mp4",
+      "samples": 1
+    },
+    "pouvoir": {
+      "definition": "(verbe) Avoir la capacité, la puissance, le droit ou la permission de faire quelque chose. (n.m) Puissance ou autorité.",
+      "video_path": "p/pouvoir/827f-pouvoir_01.mp4",
+      "samples": 2
+    },
+    "premier-premiere": {
+      "definition": "1. Début d'une suite.  2. Élément le plus important dans un ensemble.  3. Base.",
+      "video_path": "p/premier-premiere/7700-premier_premiere_01.mp4",
+      "samples": 1
+    },
+    "prendre": {
+      "definition": "1. Attraper.  2. Emmener quelque chose avec soi.  3. Soustraire quelque chose à autre chose. Devenir d'une certaine consistance attendue.",
+      "video_path": "p/prendre/c713-prendre_02.mp4",
+      "samples": 3
+    },
+    "pres": {
+      "definition": "Marque une distance moindre, dans l'espace ou dans le temps.",
+      "video_path": "p/pres/cefc-pres_01-1.mp4",
+      "samples": 2
+    },
+    "priere": {
+      "definition": "Acte rituel religieux pour s'adresser à une divinité. Texte lu ou récité pour prier",
+      "video_path": "p/priere/51f1-priere_02.mp4",
+      "samples": 2
+    },
+    "prince-princesse": {
+      "definition": "1. Titre de noblesse d'un souverain ou d'une souveraine.  2. Fils ou fille d'un roi ou d'une reine.",
+      "video_path": "p/prince-princesse/e982-prince_princesse_01.mp4",
+      "samples": 1
+    },
+    "printemps": {
+      "definition": "Une des quatre saisons de l'année, située entre l'hiver et l'été.",
+      "video_path": "p/printemps/46f0-printemps_01-2.mp4",
+      "samples": 2
+    },
+    "propre": {
+      "definition": "(adj) Qui n'a pas de tache ou de salissure. Qui est d'un aspect net. (adj) Qui est soigné. (adj) Qui est caractéristique à quelque chose. (n.m) Qui est particulier à quelqu'un ou quelque chose.",
+      "video_path": "p/propre/dd1f-propre_04.mp4",
+      "samples": 4
+    },
+    "puis": {
+      "definition": "Fait le lien entre le passé et le futur d'un événement particulier, dans le temps ou l'espace.",
+      "video_path": "p/puis/e661-puis_01.mp4",
+      "samples": 1
+    },
+    "p": {
+      "definition": "Seizième (16e) lettre de l'alphabet.",
+      "video_path": "p/p/5cfb-p_01.mp4",
+      "samples": 1
+    },
+    "papier": {
+      "definition": "Couche fine de matière séchée, faite à partir de fibres végétales en pâte.",
+      "video_path": "p/papier/d1fd-papier_01.mp4",
+      "samples": 1
+    },
+    "par": {
+      "definition": "Marque le lieu qui est traversé, la manière, le temps, la direction, l'ordre, la distribution.",
+      "video_path": "p/par/950d-par_01.mp4",
+      "samples": 1
+    },
+    "pardon": {
+      "definition": "S'excuser d'avoir dérangé ou d'avoir fait un comportement inapproprié.",
+      "video_path": "p/pardon/2d58-pardon_01.mp4",
+      "samples": 1
+    },
+    "parfois": {
+      "definition": "Quelquefois, dans certaines circonstances, occasionnellement.",
+      "video_path": "p/parfois/de5d-parfois_01.mp4",
+      "samples": 1
+    },
+    "parler": {
+      "definition": "Production de sons articulés dans une langue orale dans le but de communiquer des idées.",
+      "video_path": "p/parler/29ce-parler_01.mp4",
+      "samples": 1
+    },
+    "patate": {
+      "definition": "Terme familier pour la pomme de terre. Tubercule au goût plus ou moins sucré, utilisé dans l'alimentation.",
+      "video_path": "p/patate/afd1-patate_01.mp4",
+      "samples": 1
+    },
+    "patte": {
+      "definition": "Membre du corps de l'animal qui lui sert à marcher.",
+      "video_path": "p/patte/318d-patte_01.mp4",
+      "samples": 1
+    },
+    "peu": {
+      "definition": "Une petite quantité ou intensité.",
+      "video_path": "p/peu/07c2-peu_01.mp4",
+      "samples": 1
+    },
+    "peut-etre": {
+      "definition": "Adverbe qui sert à exprimer le doute ou la possibilité.",
+      "video_path": "p/peut-etre/4f13-peut_etre_01.mp4",
+      "samples": 1
+    },
+    "phrase": {
+      "definition": "Unité de sens d'une langue composée d'un assemblage de mots avec un début et une fin, dans le respect des règles syntaxiques.",
+      "video_path": "p/phrase/b8a1-phrase_01.mp4",
+      "samples": 1
+    },
+    "place": {
+      "definition": "1. Espace occupé par quelqu'un ou quelque chose.  2. Espace ouvert dans une ville, souvent entouré de verdure ou de monuments.  3. Espace particulier assigné, souvent dans une salle ou un moyen de transport.  4. Position dans un classement ou une hiérarchie.",
+      "video_path": "p/place/3e21-place_01.mp4",
+      "samples": 1
+    },
+    "plaisir": {
+      "definition": "Sentiment agréable lié à l'assouvissement d'un désir ou d'un besoin.",
+      "video_path": "p/plaisir/9e7c-plaisir_01.mp4",
+      "samples": 1
+    },
+    "plein-pleine": {
+      "definition": "1. Capacité maximum.  2. Très grande quantité.",
+      "video_path": "p/plein-pleine/601b-plein_pleine_01.mp4",
+      "samples": 1
+    },
+    "pluie": {
+      "definition": "1. Phénomène météorologique de précipitations de gouttes d'eau.  2. chute (souvent métaphorique) d'objets en grande quantité.",
+      "video_path": "p/pluie/f69c-pluie_01.mp4",
+      "samples": 1
+    },
+    "poisson": {
+      "definition": "Animal vertébré vivant dans l'eau, généralement ovipar et recouvert d'écailles, qui respire à l'aide de branchies.",
+      "video_path": "p/poisson/10c0-poisson_01.mp4",
+      "samples": 1
+    },
+    "pomme": {
+      "definition": "Fruit du pommier.",
+      "video_path": "p/pomme/f03f-pomme_01.mp4",
+      "samples": 1
+    },
+    "porte": {
+      "definition": "Ouverture munie d'un panneau mobile dans un mur pour permettre la circulation.",
+      "video_path": "p/porte/8522-porte_01.mp4",
+      "samples": 1
+    },
+    "poule": {
+      "definition": "1. Volaille, oiseau femelle du coq qui a des ailes courtes et arrondies qui pond des oeufs.  2. Viande qui peut être consommée (poulet).",
+      "video_path": "p/poule/8489-poule_01.mp4",
+      "samples": 1
+    }
+  }
+}

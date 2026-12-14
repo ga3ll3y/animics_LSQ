@@ -24,6 +24,7 @@ class Gui {
        
         this.editor = editor;
         this.timelineVisible = false;
+        this.currentLanguage = "NGT"; // Store current sign language
 
         // Create menu bar
         this.createMenubar(editor.editorArea);
@@ -147,6 +148,28 @@ class Gui {
         menubar.setButtonImage("Animics", colorScheme == "light" ? "data/imgs/logos/animics_logo_lightMode.png" : "data/imgs/logos/animics_logo.png", () => window.open(window.location.origin).focus(), {float: "left"});
 
         this.onCreateMenuBar(menuEntries);
+        
+        // Add LSQ Language Selector to menubar (for ScriptGui)
+        if (this.constructor.name === 'ScriptGui' && this.editor.lsqModule) {
+            this.currentLanguage = "NGT";
+            const menubarRoot = menubar.root || menubar;
+            const langContainer = LX.makeContainer(
+                ["auto", "auto"],
+                "flex flex-row items-center gap-2 ml-auto px-3",
+                "🌐 ",
+                menubarRoot
+            );
+            const langDropdown = new LX.Dropdown(
+                ["NGT", "LSF-CH", "LSQ 🍁"],
+                "NGT",
+                (value) => {
+                    this.currentLanguage = value.replace("🍁", "").trim();
+                    console.log(`[LSQ] Language: ${this.currentLanguage}`);
+                },
+                { width: "120px" }
+            );
+            langContainer.appendChild(langDropdown.root);
+        }
         
         menubar.addButtons( [
             {

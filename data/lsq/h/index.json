@@ -1,0 +1,56 @@
+{
+  "letter": "h",
+  "count": 10,
+  "glosses": {
+    "haut-haute": {
+      "definition": "1. Qui est d'une hauteur qui dépasse la norme ordinaire.  2. D'une certaine dimension verticale.",
+      "video_path": "h/haut-haute/5fdc-haut_haute_01-2.mp4",
+      "samples": 2
+    },
+    "heure": {
+      "definition": "Unité de temps d'un vingt-quatrième du jour. Moment précis d'une journée.",
+      "video_path": "h/heure/7ef3-heure_01.mp4",
+      "samples": 2
+    },
+    "heureux-heureuse": {
+      "definition": "Être dans un état de bonheur, qui ressent un sentiment de joie. Qui est favorable ou des conséquences positives.",
+      "video_path": "h/heureux-heureuse/53bb-heureux_heureuse_02.mp4",
+      "samples": 2
+    },
+    "hibou": {
+      "definition": "Oiseau nocturne carnivore qui porte une aigrette au-dessus de chacun de ses yeux. \tOiseau nocturne carnivore qui porte une aigrette au-dessus de chacun de ses yeux.",
+      "video_path": "h/hibou/b3b7-hibou_01.mp4",
+      "samples": 1
+    },
+    "hier": {
+      "definition": "Le jour précédant aujourd'hui. Passé très récent.",
+      "video_path": "h/hier/5066-hier_02.mp4",
+      "samples": 2
+    },
+    "hiver": {
+      "definition": "Une des quatre saisons de l'année, située entre l'automne et le printemps.",
+      "video_path": "h/hiver/40d0-hiver_01-2.mp4",
+      "samples": 2
+    },
+    "homme": {
+      "definition": "Personne adulte de genre masculin. Être humain.",
+      "video_path": "h/homme/6666-homme_01.mp4",
+      "samples": 2
+    },
+    "h": {
+      "definition": "Huitième (8e) lettre de l'alphabet.",
+      "video_path": "h/h/2120-h_01.mp4",
+      "samples": 1
+    },
+    "histoire": {
+      "definition": "1. Science qui étudie et relate les faits et les événements passés.  2. Récit relatant des faits, réels ou imaginaires.",
+      "video_path": "h/histoire/31a1-histoire_01.mp4",
+      "samples": 1
+    },
+    "huit": {
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de sept plus un (7+1).",
+      "video_path": "h/huit/41ba-08_huit_01.mp4",
+      "samples": 1
+    }
+  }
+}

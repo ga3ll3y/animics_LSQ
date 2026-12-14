@@ -1,0 +1,96 @@
+{
+  "letter": "n",
+  "count": 18,
+  "glosses": {
+    "nature": {
+      "definition": "(n.f) Ensemble des êtres et des choses dans le monde physique, qui est peu ou n'est pas transformé par l'Homme. (adj) Sans addition ou modification.",
+      "video_path": "n/nature/c602-nature_02.mp4",
+      "samples": 2
+    },
+    "neige": {
+      "definition": "Phénomène météorologique de précipitations de cristaux de glace qui forment des flocons blancs.",
+      "video_path": "n/neige/1836-neige_01-2.mp4",
+      "samples": 2
+    },
+    "neuf": {
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de huit plus un (8+1).",
+      "video_path": "n/neuf/4222-09_neuf_01.mp4",
+      "samples": 1
+    },
+    "nez": {
+      "definition": "Organe situé au milieu du visage humain, juste au dessus de la bouche, servant à respirer et sentir les odeurs formé d'un ensemble de cartilage et de peau saillant.",
+      "video_path": "n/nez/00b4-nez_01.mp4",
+      "samples": 1
+    },
+    "niece": {
+      "definition": "Fille d'un frère ou d'une soeur.",
+      "video_path": "n/niece/22d4-niece_01.mp4",
+      "samples": 1
+    },
+    "non": {
+      "definition": "Marque de la négation, du désaccord.",
+      "video_path": "n/non/31d7-non_01.mp4",
+      "samples": 1
+    },
+    "notre-nos": {
+      "definition": "Mot du discours qui marque l'appartenance à un groupe qui contient le locuteur qui parle.",
+      "video_path": "n/notre-nos/c0ea-notre_nos_01.mp4",
+      "samples": 1
+    },
+    "nouveau-nouvelle": {
+      "definition": "1. Qui existe depuis très récemment.  2. Qui remplace quelque chose ou quelqu'un.",
+      "video_path": "n/nouveau-nouvelle/2e7d-nouveau_nouvelle_01.mp4",
+      "samples": 1
+    },
+    "nouvelle": {
+      "definition": "Annonce d'un événement récent. Petit récit de littérature.",
+      "video_path": "n/nouvelle/38eb-nouvelle_01.mp4",
+      "samples": 2
+    },
+    "novembre": {
+      "definition": "Onzième mois de l'année.",
+      "video_path": "n/novembre/aa0c-novembre_01.mp4",
+      "samples": 1
+    },
+    "n": {
+      "definition": "Quatorzième (14e) lettre de l'alphabet.",
+      "video_path": "n/n/43c5-n_01.mp4",
+      "samples": 1
+    },
+    "neveu": {
+      "definition": "Fils d'un frère ou d'une soeur.",
+      "video_path": "n/neveu/3421-neveu_01.mp4",
+      "samples": 1
+    },
+    "ni": {
+      "definition": "Conjonction qui coordonne deux éléments dans une phrase négative.",
+      "video_path": "n/ni/c677-ni_01.mp4",
+      "samples": 1
+    },
+    "noir-noire": {
+      "definition": "Couleur la plus sombre, absence de couleur, qui ne réfléchit aucune lumière.",
+      "video_path": "n/noir-noire/62d1-noir_noire_01.mp4",
+      "samples": 1
+    },
+    "nom": {
+      "definition": "1. Mot qui désigne un être ou une chose.  2. Patronyme.",
+      "video_path": "n/nom/73ce-nom_01.mp4",
+      "samples": 1
+    },
+    "nom-propre": {
+      "definition": "Nom qui désigne un individu ou une chose unique, par opposition à un nom commun.",
+      "video_path": "n/nom-propre/0233-nom_propre_01.mp4",
+      "samples": 1
+    },
+    "nous": {
+      "definition": "Pronom qui représente la première personne du pluriel.",
+      "video_path": "n/nous/017b-nous_01.mp4",
+      "samples": 1
+    },
+    "nuit": {
+      "definition": "1. Moment de la journée où l'on dort en général.  2. Temps entre le coucher et le levé du soleil.  3. Obscurité.",
+      "video_path": "n/nuit/9274-nuit_01.mp4",
+      "samples": 1
+    }
+  }
+}

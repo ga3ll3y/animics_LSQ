@@ -1,0 +1,71 @@
+{
+  "letter": "r",
+  "count": 13,
+  "glosses": {
+    "r": {
+      "definition": "Dix-huitième (18e) lettre de l'alphabet.",
+      "video_path": "r/r/adf6-r_01.mp4",
+      "samples": 1
+    },
+    "renard": {
+      "definition": "Mammifère carnivore apparenté au chien dont le pelage peut être roux ou blanc selon l'espèce et la saison. Personne rusée, qui est habile pour tromper.",
+      "video_path": "r/renard/7c82-renard_01.mp4",
+      "samples": 2
+    },
+    "repondre": {
+      "definition": "Formuler une réponse à quelque chose, par l'écrit ou l'oral. Donner en retour, en adéquation avec quelque chose.",
+      "video_path": "r/repondre/0ee5-repondre_01.mp4",
+      "samples": 2
+    },
+    "requin": {
+      "definition": "Poisson dont le corps est allongé, au museau pointu et qui a un aileron sur le dos. Personne impitoyable en affaires.",
+      "video_path": "r/requin/ec19-requin_01-1.mp4",
+      "samples": 3
+    },
+    "rester": {
+      "definition": "Continuer d'être dans un lieu, une situation, un état. Subsister. Habiter.",
+      "video_path": "r/rester/ff15-rester_02.mp4",
+      "samples": 3
+    },
+    "robe": {
+      "definition": "1. Vêtement d'une seule pièce, couvrant une grande partie du corps, composé d'une jupe et d'un corsage.  2. Vêtement dans certains milieux professionnels comme les avocats. Enveloppe de certains fruits et légumes. Pelage de certains mammifères. Couleur d'un vin.",
+      "video_path": "r/robe/c135-robe_01.mp4",
+      "samples": 4
+    },
+    "roi": {
+      "definition": "1.Homme à la tête d'une monarchie.  2. Pièce cruciale aux échecs.",
+      "video_path": "r/roi/e6fb-roi_01.mp4",
+      "samples": 1
+    },
+    "rose": {
+      "definition": "(adj) Couleur entre le rouge et le blanc. (n.m) Fleur du rosier.",
+      "video_path": "r/rose/b716-rose_02.mp4",
+      "samples": 3
+    },
+    "rouge": {
+      "definition": "Couleur du sang  ou des fraises, à une extrémité du spectre des couleurs, au delà du orange.",
+      "video_path": "r/rouge/7da3-rouge_01.mp4",
+      "samples": 1
+    },
+    "route": {
+      "definition": "1.Voie de transport entre les agglomérations, en général dehors des villes.  2. Chemin à suivre.",
+      "video_path": "r/route/2c5a-route_01.mp4",
+      "samples": 1
+    },
+    "rue": {
+      "definition": "Voie de transport dans les villes, en général bordée d'habitations.",
+      "video_path": "r/rue/35e6-rue_01-2.mp4",
+      "samples": 2
+    },
+    "regarder": {
+      "definition": "1. chercher à percevoir par la vue.  2. Porter son attention sur quelque chose.",
+      "video_path": "r/regarder/150f-regarder_01.mp4",
+      "samples": 1
+    },
+    "reine": {
+      "definition": "1. Femme à la tête d'une monarchie.   2. Pièce cruciale aux échecs.  3. Épouse du roi.",
+      "video_path": "r/reine/baa4-reine_01.mp4",
+      "samples": 1
+    }
+  }
+}

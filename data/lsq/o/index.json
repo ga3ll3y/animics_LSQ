@@ -1,0 +1,86 @@
+{
+  "letter": "o",
+  "count": 16,
+  "glosses": {
+    "octobre": {
+      "definition": "Dixième mois de l'année.",
+      "video_path": "o/octobre/0cd3-octobre_01-1.mp4",
+      "samples": 2
+    },
+    "oeil-yeux": {
+      "definition": "Organe du corps humain qui permet de voir.",
+      "video_path": "o/oeil-yeux/67ea-oeil_yeux_01-1.mp4",
+      "samples": 2
+    },
+    "on": {
+      "definition": "1. Pronom indéfini de  la troisième personne du singulier qui représente l'être humain en général.  2. Pronom déterminé qui tient place du \"nous\".",
+      "video_path": "o/on/e841-on_01-2.mp4",
+      "samples": 2
+    },
+    "onze": {
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de dix plus un (10+1).",
+      "video_path": "o/onze/3e54-11_onze_01.mp4",
+      "samples": 1
+    },
+    "orange": {
+      "definition": "1. (adj et n.m) Couleur entre le rouge et le jaune.  2. (n.f) Fruit de l'oranger qui est comestible.",
+      "video_path": "o/orange/b988-orange_01.mp4",
+      "samples": 1
+    },
+    "oreille": {
+      "definition": "Partie externe de l'organe de l'ouïe.",
+      "video_path": "o/oreille/b6c4-oreille_01.mp4",
+      "samples": 1
+    },
+    "orignal": {
+      "definition": "Mammifère de la famille des cerfs qui porte des bois.",
+      "video_path": "o/orignal/eb77-orignal_01.mp4",
+      "samples": 1
+    },
+    "ou": {
+      "definition": "Conjonction servant à introduire une idée de choix, d'alternative.",
+      "video_path": "o/ou/c898-ou_01-2.mp4",
+      "samples": 2
+    },
+    "ouvrir": {
+      "definition": "Mouvement permettant de faire communiquer deux espaces auparavant séparés.",
+      "video_path": "o/ouvrir/689e-ouvrir_01.mp4",
+      "samples": 1
+    },
+    "o": {
+      "definition": "Quinzième (15e) lettre de l'alphabet.",
+      "video_path": "o/o/1528-o_01.mp4",
+      "samples": 1
+    },
+    "oeuf": {
+      "definition": "Corps dur contient l'embryon de l'animal, produit par les animaux ovipars.",
+      "video_path": "o/oeuf/70e7-oeuf_01.mp4",
+      "samples": 1
+    },
+    "oiseau": {
+      "definition": "Animal qui possède un corps couvert de plumes. Il existe plusieurs espèces d'oiseaux dont la majorité vole. Les oiseaux pondent des oeufs.",
+      "video_path": "o/oiseau/33f6-oiseau_01.mp4",
+      "samples": 1
+    },
+    "oncle": {
+      "definition": "Frère d'un parent.",
+      "video_path": "o/oncle/882a-oncle_01.mp4",
+      "samples": 1
+    },
+    "ou-2": {
+      "definition": "Indique un lieu ou un temps.",
+      "video_path": "o/ou-2/04c8-ou_01.mp4",
+      "samples": 1
+    },
+    "oui": {
+      "definition": "Marque de l'affirmation, de l'acquiescement.",
+      "video_path": "o/oui/ff9e-oui_01.mp4",
+      "samples": 1
+    },
+    "ours": {
+      "definition": "1. Grand mammifère omnivore au pelage épais dont la couleur varie selon la région où il réside.  2. Jouet, peluche pour enfant.",
+      "video_path": "o/ours/bf85-ours_01.mp4",
+      "samples": 1
+    }
+  }
+}

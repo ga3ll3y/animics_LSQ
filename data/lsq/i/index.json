@@ -1,0 +1,41 @@
+{
+  "letter": "i",
+  "count": 7,
+  "glosses": {
+    "i": {
+      "definition": "Neuvième (9e) lettre de l'alphabet.",
+      "video_path": "i/i/c116-i_01.mp4",
+      "samples": 1
+    },
+    "ici": {
+      "definition": "À l'endroit précis où se situe la personne qui parle.",
+      "video_path": "i/ici/93dc-ici_01-1.mp4",
+      "samples": 2
+    },
+    "idee": {
+      "definition": "Représentation abstraite produite par la pensée. Intention, proposition ou suggestion. Façon de concevoir les choses.",
+      "video_path": "i/idee/fe88-idee_01.mp4",
+      "samples": 3
+    },
+    "ils-elles": {
+      "definition": "Pronom qui représente la troisième personne du pluriel.",
+      "video_path": "i/ils-elles/03f8-ils_elles_01.mp4",
+      "samples": 1
+    },
+    "image": {
+      "definition": "Représentation, mentale ou physique, d'un objet ou d'une personne, souvent par un principe artistique comme la peinture ou la photographie.",
+      "video_path": "i/image/f1ba-image_01-1.mp4",
+      "samples": 2
+    },
+    "insecte": {
+      "definition": "Classe d'animaux invertébrés dont la tête possède des antennes.",
+      "video_path": "i/insecte/0eeb-insecte_01-2.mp4",
+      "samples": 2
+    },
+    "il-elle-lui": {
+      "definition": "Pronom qui représente la troisième personne du singulier.",
+      "video_path": "i/il-elle-lui/8379-il_elle_lui_01.mp4",
+      "samples": 1
+    }
+  }
+}

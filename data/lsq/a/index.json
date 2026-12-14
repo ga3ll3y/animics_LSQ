@@ -1,0 +1,176 @@
+{
+  "letter": "a",
+  "count": 34,
+  "glosses": {
+    "a-2": {
+      "definition": "Est utilisé pour introduire un complément du verbe, un complément de phrase, un complément de l'adjectif, un complément de nom, un complément de lieu, de temps, de manière, de cause, de moyen.",
+      "video_path": "a/a-2/fabf-a_01-1.mp4",
+      "samples": 2
+    },
+    "a-cote-de": {
+      "definition": "Est utilisé pour exprimer la proximité avec une autre entité.",
+      "video_path": "a/a-cote-de/b3ea-a_cote_de_01.mp4",
+      "samples": 1
+    },
+    "abeille": {
+      "definition": "Insecte qui vit en colonie qui produit de la cire et du miel.",
+      "video_path": "a/abeille/f48e-abeille_01.mp4",
+      "samples": 1
+    },
+    "aile": {
+      "definition": "Partie d'un animal qui lui permet de voler. Partie latérale d'un bâtiment. Composante d'un avion qui porte parfois des réacteurs et qui lui permet de voler. Département dans un hôpital.",
+      "video_path": "a/aile/a497-aile_01.mp4",
+      "samples": 5
+    },
+    "air": {
+      "definition": "Mélange de gaz qui nous permet de respirer. Apparence ou aspect de quelqu'un ou quelque chose (avoir l'air de...). Mélodie, chanson .",
+      "video_path": "a/air/4370-air_03.mp4",
+      "samples": 3
+    },
+    "aller": {
+      "definition": "Déplacement d'un lieu jusqu'à un autre, se rendre quelque part. Être dans un état moral ou physique.",
+      "video_path": "a/aller/9f96-aller_01.mp4",
+      "samples": 2
+    },
+    "amuser": {
+      "definition": "Donner une distraction agréable, un sentiment joyeux.",
+      "video_path": "a/amuser/1e8b-amuser_02.mp4",
+      "samples": 2
+    },
+    "an-annee": {
+      "definition": "1. Durée de temps qui équivaut à une révolution entière de la terre autour du soleil. 2. Unité de mesure de l'âge.",
+      "video_path": "a/an-annee/3356-an_annee_01.mp4",
+      "samples": 1
+    },
+    "animal-animaux": {
+      "definition": "Être vivant qui n'est pas un être humain ni un végétal. L'animal domestique est élevé par l'être humain. L'animal sauvage vit dans son habitat naturel, sans intervention de l'humain.",
+      "video_path": "a/animal-animaux/61d8-animal_animaux_01.mp4",
+      "samples": 1
+    },
+    "appeler": {
+      "definition": "Inviter à interagir ou venir par l'action de la voix ou d'un geste.",
+      "video_path": "a/appeler/5041-appeler_02.mp4",
+      "samples": 2
+    },
+    "apprendre": {
+      "definition": "1. Acquérir une connaissance ou une compétence. 2. Être informé de quelque chose.",
+      "video_path": "a/apprendre/c86c-apprendre_01.mp4",
+      "samples": 1
+    },
+    "apres": {
+      "definition": "1. Ce qui vient par la suite. 2. Relation temporelle postérieure. 3. Relation spatiale plus éloignée. Relation spatiale, ce qui est en dessous dans une hiérarchie.",
+      "video_path": "a/apres/e056-apres_02.mp4",
+      "samples": 2
+    },
+    "apres-midi": {
+      "definition": "Moment de la journée qui débute après le repas du dîner et qui se termine avec le repas du soir.",
+      "video_path": "a/apres-midi/1b82-apres-midi_01.mp4",
+      "samples": 1
+    },
+    "arbre": {
+      "definition": "Grand végétal dont les racines poussent dans le sol ou dans l'eau qui comporte généralement des branches et des feuilles.",
+      "video_path": "a/arbre/306f-arbre_01.mp4",
+      "samples": 1
+    },
+    "arreter": {
+      "definition": "1. Ne plus avancer. 2. Interrompre, mettre fin à quelque chose. 3.Arrêter de marcher, arrêter au prochain point. Action policière d'appréhender quelqu'un, après un délit ou par autorité de justice.",
+      "video_path": "a/arreter/49e2-arreter_02.mp4",
+      "samples": 2
+    },
+    "arriver": {
+      "definition": "Aboutir quelque part, à une destination. Parvenir à faire quelque chose que l'on voulait faire.",
+      "video_path": "a/arriver/a65f-arriver_02.mp4",
+      "samples": 2
+    },
+    "attendre": {
+      "definition": "Patienter ou différer une action jusqu'à l'arrivée ou l'action de quelqu'un ou quelque chose.",
+      "video_path": "a/attendre/77bb-attendre_01.mp4",
+      "samples": 1
+    },
+    "aussi": {
+      "definition": "Peut introduire un ajout ou une conséquence. Marquer un rapport d'égalité.",
+      "video_path": "a/aussi/c0f4-aussi_01.mp4",
+      "samples": 2
+    },
+    "auto": {
+      "definition": "Véhicule qui se déplace à quatre roues. Syn. Automobile, voiture.",
+      "video_path": "a/auto/f4b4-auto_01.mp4",
+      "samples": 1
+    },
+    "automne": {
+      "definition": "Une des quatre saisons de l'année, située entre l'été et l'hiver.",
+      "video_path": "a/automne/b972-automne_01.mp4",
+      "samples": 1
+    },
+    "autour": {
+      "definition": "Espace qui entoure quelque chose.",
+      "video_path": "a/autour/ca8b-autour_01.mp4",
+      "samples": 1
+    },
+    "autre": {
+      "definition": "Montre la différence, ce qui est différent.",
+      "video_path": "a/autre/f4f3-autre_01.mp4",
+      "samples": 1
+    },
+    "avant": {
+      "definition": "1. Ce qui vient plus tôt. 2. Relation temporelle antérieure. Relation spatiale d'en face. Relation spatiale, ce qui est au-dessus dans une hiérarchie.",
+      "video_path": "a/avant/6853-avant_01-2.mp4",
+      "samples": 4
+    },
+    "avoir": {
+      "definition": "1. Posséder quelque chose. 2. Auxiliaire pour former les temps composés.",
+      "video_path": "a/avoir/cfcc-avoir_01-1.mp4",
+      "samples": 2
+    },
+    "a": {
+      "definition": "Première (1ère) lettre de l'alphabet.",
+      "video_path": "a/a/62b4-a_01.mp4",
+      "samples": 1
+    },
+    "age": {
+      "definition": "1. Période écoulée depuis la naissance. 2. Grande période de l'Histoire",
+      "video_path": "a/age/1f4b-age_01.mp4",
+      "samples": 1
+    },
+    "aimer": {
+      "definition": "1. Éprouver de l'amour pour quelqu'un. 2. Être vivement intéressé par quelque chose, une activité.",
+      "video_path": "a/aimer/26fa-aimer_01.mp4",
+      "samples": 1
+    },
+    "alors": {
+      "definition": "1. Introduit une conséquence. 2. À ce moment-là.",
+      "video_path": "a/alors/41be-alors_01.mp4",
+      "samples": 1
+    },
+    "ami-amie": {
+      "definition": "Personne pour qui on éprouve de l'affection, avec qui on partage certains intérêts.",
+      "video_path": "a/ami-amie/5735-ami_amie_01.mp4",
+      "samples": 1
+    },
+    "aout": {
+      "definition": "Huitième mois de l'année.",
+      "video_path": "a/aout/09d9-aout_01.mp4",
+      "samples": 1
+    },
+    "araignee": {
+      "definition": "Animal articulé à huit pattes qui fait partie des arachnides. Les araignées produisent de la soie qui leur permet de tisser des toiles.",
+      "video_path": "a/araignee/cc81-araignee_01.mp4",
+      "samples": 1
+    },
+    "aujourdhui": {
+      "definition": "Le jour même, en ce jour. Syn. Actuellement, maintenant.",
+      "video_path": "a/aujourdhui/5e79-aujourdhui_01.mp4",
+      "samples": 1
+    },
+    "avec": {
+      "definition": "1. Marque l'association ou l'union. 2. Accompagnement de quelqu'un ou de quelque chose.",
+      "video_path": "a/avec/e384-avec_01.mp4",
+      "samples": 1
+    },
+    "avril": {
+      "definition": "Quatrième mois de l'année.",
+      "video_path": "a/avril/f9f8-avril_01.mp4",
+      "samples": 1
+    }
+  }
+}

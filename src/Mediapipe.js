@@ -312,6 +312,30 @@ class MediaPipe {
         }
     }
 
+    /**
+     * Side ('Left'/'Right') of each detected hand. The hand landmarker labels
+     * hands from their shape alone, and gives both the same label when they
+     * look alike (e.g. two flat hands seen from the side), so one would
+     * overwrite the other. When the body is detected, each hand is instead
+     * given to the side of the closest pose wrist (15 left, 16 right).
+     */
+    handSides( handsData, poseData ) {
+        const labels = handsData.handednesses.map( h => h[0].categoryName );
+        if ( !poseData || !poseData.landmarks.length || !labels.length ) {
+            return labels;
+        }
+        const pose = poseData.landmarks[0];
+        const dist = ( hand, wrist ) => Math.hypot( hand[0].x - pose[wrist].x, hand[0].y - pose[wrist].y );
+        const toLeft = handsData.landmarks.map( hand => dist( hand, 15 ) );
+        const toRight = handsData.landmarks.map( hand => dist( hand, 16 ) );
+
+        if ( labels.length == 1 ) {
+            return [ toLeft[0] < toRight[0] ? 'Left' : 'Right' ];
+        }
+        // Two hands: the assignment with the smallest total distance
+        return toLeft[0] + toRight[1] <= toRight[0] + toLeft[1] ? [ 'Left', 'Right' ] : [ 'Right', 'Left' ];
+    }
+
     processLandmarks( faceData, poseData, handsData, dt = 0 ) {
 
         const results = {
@@ -331,11 +355,11 @@ class MediaPipe {
         };
 
         if ( handsData ) {
+            const sides = this.handSides( handsData, poseData );
             for ( let i = 0; i < handsData.handednesses.length; ++i ) {
-                let h = handsData.handednesses[i][0];
                 let landmarks = handsData.landmarks[ i ]
                 let worldLandmarks = handsData.worldLandmarks[ i ];
-                if ( h.categoryName == 'Left' ) {
+                if ( sides[i] == 'Left' ) {
                     // let visibility = 0;
                     // landmarks.forEach( l => visibility+=l.visibility);
                     // visibility /= landmarks.length;

@@ -1,0 +1,34 @@
+{
+  "languages": [
+    {
+      "code": "NGT",
+      "name": "NGT (Sign Language of the Netherlands)",
+      "fullName": "Dutch Sign Language",
+      "type": "remote",
+      "glosses": 1722,
+      "dataSource": "https://animics-lfs.gti.upf.edu/scripts/NGT/",
+      "icon": "🇳🇱"
+    },
+    {
+      "code": "LSF-CH",
+      "name": "LSF-CH (Swiss French Sign Language)",
+      "fullName": "Swiss French Sign Language",
+      "type": "remote",
+      "glosses": 6484,
+      "dataSource": "https://animics-lfs.gti.upf.edu/scripts/LSF-CH/",
+      "icon": "🇨🇭"
+    },
+    {
+      "code": "LSQ",
+      "name": "LSQ (Quebec Sign Language)",
+      "fullName": "Langue des Signes Québécoise",
+      "type": "local",
+      "glosses": 518,
+      "dataSource": "data/lsq/",
+      "icon": "🍁",
+      "description": "Quebec Sign Language - procedurally generated animations from local dataset",
+      "enabled": true
+    }
+  ],
+  "defaultLanguage": "NGT"
+}

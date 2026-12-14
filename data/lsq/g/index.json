@@ -1,0 +1,61 @@
+{
+  "letter": "g",
+  "count": 11,
+  "glosses": {
+    "girafe": {
+      "definition": "Grand mammifère ruminant d'Afrique qui se reconnait par son long cou et son pelage tacheté. Le petit de la girafe est un girafeau ou un girafon.",
+      "video_path": "g/girafe/978a-girafe_01.mp4",
+      "samples": 1
+    },
+    "grand-grande": {
+      "definition": "(adj) Qui est d'une hauteur, longueur, surface ou volume qui dépasse la norme ordinaire. (n) Un adulte.",
+      "video_path": "g/grand-grande/d2dd-grand_grande_01-1.mp4",
+      "samples": 3
+    },
+    "grand-mere-grand-maman": {
+      "definition": "Mère du père ou de la mère.",
+      "video_path": "g/grand-mere-grand-maman/4841-grand-mere_grand-maman_01-2.mp4",
+      "samples": 2
+    },
+    "grand-parents": {
+      "definition": "Parents du père ou de la mère.",
+      "video_path": "g/grand-parents/5531-grands-parents_01.mp4",
+      "samples": 1
+    },
+    "grand-pere-grand-papa": {
+      "definition": "Père du père ou de la mère.",
+      "video_path": "g/grand-pere-grand-papa/d3c6-grand-pere_grand-papa_01-1.mp4",
+      "samples": 2
+    },
+    "gros-grosse": {
+      "definition": "Qui est d'un volume ou d'un poids qui dépasse la norme ordinaire.",
+      "video_path": "g/gros-grosse/1102-gros_grosse_01.mp4",
+      "samples": 1
+    },
+    "g": {
+      "definition": "Septième (7e) lettre de l'alphabet.",
+      "video_path": "g/g/35c8-g_01.mp4",
+      "samples": 1
+    },
+    "garcon": {
+      "definition": "Enfant, adolescent ou jeune adulte de genre masculin.",
+      "video_path": "g/garcon/38e7-garcon_01.mp4",
+      "samples": 1
+    },
+    "gorille": {
+      "definition": "Grand singe vivant dans les forêts africaines.",
+      "video_path": "g/gorille/3b7f-gorille_01.mp4",
+      "samples": 1
+    },
+    "grenouille": {
+      "definition": "Animal qui vit à la fois sur la terre et dans l'eau dont la peau est lisse.",
+      "video_path": "g/grenouille/01b6-grenouille_01.mp4",
+      "samples": 1
+    },
+    "gris-grise": {
+      "definition": "Couleur entre le noir et le blanc.",
+      "video_path": "g/gris-grise/ccf6-gris_grise_01.mp4",
+      "samples": 1
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "letter": "q",
+  "count": 13,
+  "glosses": {
+    "q": {
+      "definition": "Dix-septième (17e) lettre de l'alphabet.",
+      "video_path": "q/q/e6ea-q_01.mp4",
+      "samples": 1
+    },
+    "quarante-40": {
+      "definition": "Nombre pair. Nombre correspondant à quatre ensembles de dix (4 x 10).",
+      "video_path": "q/quarante-40/d610-40_quarante_01.mp4",
+      "samples": 1
+    },
+    "quatorze": {
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de dix plus quatre (10+4).",
+      "video_path": "q/quatorze/dd28-14_quatorze_01.mp4",
+      "samples": 1
+    },
+    "quatre": {
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de trois plus un (3+1).",
+      "video_path": "q/quatre/e51d-04_quatre_01.mp4",
+      "samples": 1
+    },
+    "quatre-vingt-80": {
+      "definition": "Nombre pair. Nombre correspondant à huit ensembles de dix (8 x 10).",
+      "video_path": "q/quatre-vingt-80/50e0-80_quatre-vingt_01.mp4",
+      "samples": 1
+    },
+    "quatre-vingt-dix-90": {
+      "definition": "Nombre pair. Nombre correspondant à neuf ensembles de dix (9 x 10).",
+      "video_path": "q/quatre-vingt-dix-90/7293-90_quatre-vingt-dix_01.mp4",
+      "samples": 1
+    },
+    "que-qu": {
+      "definition": "(pron.rel) Dans la phrase, fait référence à quelqu'un ou quelque chose qui a déjà été nommé. (conj) Introduit une phrase subordonnée. (pron.interr) Interroge sur quelque chose. (adv) Forme emphatique. Comme, combien! (conj) Le deuxième terme dans une comparaison.",
+      "video_path": "q/que-qu/a9ea-que_05.mp4",
+      "samples": 5
+    },
+    "quelle-heure": {
+      "definition": "Quelle heure est-il?  Formulation interrogative. Demander l'heure du jour. Connaître le moment d'un événement.",
+      "video_path": "q/quelle-heure/bc35-quelle_heure_01-2.mp4",
+      "samples": 2
+    },
+    "quelque": {
+      "definition": "(adj) Indique une valeur indéterminée. (adv) Approximation: environ, à peu près.",
+      "video_path": "q/quelque/ee8f-quelque_02.mp4",
+      "samples": 2
+    },
+    "queue": {
+      "definition": "Extrémité du corps d'un animal. Tige ou pédoncule d'un fruit ou d'une fleur. File de personnes qui attendent leur tour.",
+      "video_path": "q/queue/4585-queue_01.mp4",
+      "samples": 4
+    },
+    "qui": {
+      "definition": "(pron. interr) Marque l'interrogation sur une personne. (pron. rel) Représente une personne ou une chose à l'intérieur d'une phrase complexe.",
+      "video_path": "q/qui/c1ee-qui_01.mp4",
+      "samples": 1
+    },
+    "quand": {
+      "definition": "Marque l'interrogation temporelle ou la simultanéité.",
+      "video_path": "q/quand/8c97-quand_01.mp4",
+      "samples": 1
+    },
+    "quinze": {
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de dix plus cinq (10+5).",
+      "video_path": "q/quinze/3b25-15_quinze_01.mp4",
+      "samples": 1
+    }
+  }
+}

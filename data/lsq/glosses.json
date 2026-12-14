@@ -1,0 +1,2082 @@
+{
+  "metadata": {
+    "language": "LSQ",
+    "language_full_name": "Langue des Signes Québécoise",
+    "total_glosses": 518,
+    "total_samples": 34
+  },
+  "glosses": {
+    "a-2": {
+      "count": 2,
+      "definition": "Est utilisé pour introduire un complément du verbe, un complément de phrase, un complément de l'adjectif, un complément de nom, un complément de lieu, de temps, de manière, de cause, de moyen."
+    },
+    "a-cote-de": {
+      "count": 1,
+      "definition": "Est utilisé pour exprimer la proximité avec une autre entité."
+    },
+    "abeille": {
+      "count": 1,
+      "definition": "Insecte qui vit en colonie qui produit de la cire et du miel."
+    },
+    "aile": {
+      "count": 5,
+      "definition": "Partie d'un animal qui lui permet de voler. Partie latérale d'un bâtiment. Composante d'un avion qui porte parfois des réacteurs et qui lui permet de voler. Département dans un hôpital."
+    },
+    "air": {
+      "count": 3,
+      "definition": "Mélange de gaz qui nous permet de respirer. Apparence ou aspect de quelqu'un ou quelque chose (avoir l'air de...). Mélodie, chanson ."
+    },
+    "aller": {
+      "count": 2,
+      "definition": "Déplacement d'un lieu jusqu'à un autre, se rendre quelque part. Être dans un état moral ou physique."
+    },
+    "amuser": {
+      "count": 2,
+      "definition": "Donner une distraction agréable, un sentiment joyeux."
+    },
+    "an-annee": {
+      "count": 1,
+      "definition": "1. Durée de temps qui équivaut à une révolution entière de la terre autour du soleil. 2. Unité de mesure de l'âge."
+    },
+    "animal-animaux": {
+      "count": 1,
+      "definition": "Être vivant qui n'est pas un être humain ni un végétal. L'animal domestique est élevé par l'être humain. L'animal sauvage vit dans son habitat naturel, sans intervention de l'humain."
+    },
+    "appeler": {
+      "count": 2,
+      "definition": "Inviter à interagir ou venir par l'action de la voix ou d'un geste."
+    },
+    "apprendre": {
+      "count": 1,
+      "definition": "1. Acquérir une connaissance ou une compétence. 2. Être informé de quelque chose."
+    },
+    "apres": {
+      "count": 2,
+      "definition": "1. Ce qui vient par la suite. 2. Relation temporelle postérieure. 3. Relation spatiale plus éloignée. Relation spatiale, ce qui est en dessous dans une hiérarchie."
+    },
+    "apres-midi": {
+      "count": 1,
+      "definition": "Moment de la journée qui débute après le repas du dîner et qui se termine avec le repas du soir."
+    },
+    "arbre": {
+      "count": 1,
+      "definition": "Grand végétal dont les racines poussent dans le sol ou dans l'eau qui comporte généralement des branches et des feuilles."
+    },
+    "arreter": {
+      "count": 2,
+      "definition": "1. Ne plus avancer. 2. Interrompre, mettre fin à quelque chose. 3.Arrêter de marcher, arrêter au prochain point. Action policière d'appréhender quelqu'un, après un délit ou par autorité de justice."
+    },
+    "arriver": {
+      "count": 2,
+      "definition": "Aboutir quelque part, à une destination. Parvenir à faire quelque chose que l'on voulait faire."
+    },
+    "attendre": {
+      "count": 1,
+      "definition": "Patienter ou différer une action jusqu'à l'arrivée ou l'action de quelqu'un ou quelque chose."
+    },
+    "aussi": {
+      "count": 2,
+      "definition": "Peut introduire un ajout ou une conséquence. Marquer un rapport d'égalité."
+    },
+    "auto": {
+      "count": 1,
+      "definition": "Véhicule qui se déplace à quatre roues. Syn. Automobile, voiture."
+    },
+    "automne": {
+      "count": 1,
+      "definition": "Une des quatre saisons de l'année, située entre l'été et l'hiver."
+    },
+    "autour": {
+      "count": 1,
+      "definition": "Espace qui entoure quelque chose."
+    },
+    "autre": {
+      "count": 1,
+      "definition": "Montre la différence, ce qui est différent."
+    },
+    "avant": {
+      "count": 4,
+      "definition": "1. Ce qui vient plus tôt. 2. Relation temporelle antérieure. Relation spatiale d'en face. Relation spatiale, ce qui est au-dessus dans une hiérarchie."
+    },
+    "avoir": {
+      "count": 2,
+      "definition": "1. Posséder quelque chose. 2. Auxiliaire pour former les temps composés."
+    },
+    "b": {
+      "count": 1,
+      "definition": "Deuxième (2e) lettre de l'alphabet."
+    },
+    "baleine": {
+      "count": 1,
+      "definition": "Mammifère marin de très grande taille. La baleine bleue est le plus gros animal vivant présentement sur la planète."
+    },
+    "banane": {
+      "count": 2,
+      "definition": "Fruit comestible, du bananier, de forme longue et courbée et de couleur jaune lorsque mûre."
+    },
+    "bas": {
+      "count": 1,
+      "definition": "Pièce de vêtement qui s'enfile sur le pied et peut couvrir jusqu’au mollet."
+    },
+    "bas-basse": {
+      "count": 2,
+      "definition": "1. Qui est d'une hauteur peu élevée. 2. Qui est inférieure à la norme ordinaire."
+    },
+    "baseball": {
+      "count": 1,
+      "definition": "Sport collectif pratiqué sur un terrain de sable ou de gazon qui consiste à frapper à l'aide d'un bâton en bois ou en aluminium une balle lancée par l'équipe adverse."
+    },
+    "beau-bel-belle": {
+      "count": 1,
+      "definition": "1. Qui présente une esthétique agréable à l'œil. 2. Qui provoque l'admiration."
+    },
+    "beaucoup-beaucoup-de": {
+      "count": 2,
+      "definition": "En grande quantité, en grand nombre. Syn. Énormément, à profusion. Beaucoup de (det.)"
+    },
+    "bebe": {
+      "count": 2,
+      "definition": "1. Enfant en bas âge.  2. Petit d'un animal."
+    },
+    "belette": {
+      "count": 1,
+      "definition": "Petit animal carnivore qui a un corps mince et souple, mais avec de courtes pattes."
+    },
+    "bibliotheque": {
+      "count": 3,
+      "definition": "1. Lieu de collection de livres dans le but de les lire ou les prêter. 2. Meuble où sont rangés les livres. Collection d'items placés dans une application numérique."
+    },
+    "blanc-blanche": {
+      "count": 2,
+      "definition": "1. (adj.) Couleur claire, de la neige, du lait. 2. (n.m.) Espace sans inscription dans un document."
+    },
+    "boeuf": {
+      "count": 1,
+      "definition": "1. Animal ruminant, mâle de la vache. 2. Viande qu'il est possible de consommer."
+    },
+    "boire": {
+      "count": 1,
+      "definition": "Avaler un liquide."
+    },
+    "bois": {
+      "count": 3,
+      "definition": "Matière naturelle, fibreuse, qui constitue principalement les arbres. Terrain dont la surface est recouverte d'arbres. Cornes des cervidés."
+    },
+    "bon": {
+      "count": 1,
+      "definition": "Document qui donne le droit de recevoir un objet ou de l'argent."
+    },
+    "bon-bonne": {
+      "count": 1,
+      "definition": "1. Qui possède les qualités recherchées. 2. Conforme à la morale. 3. Qui fait preuve de bonté. 4. Qui a une saveur très agréable, qui est savoureux, délicieux."
+    },
+    "bonbon": {
+      "count": 2,
+      "definition": "Petite confiserie sucrée"
+    },
+    "bout": {
+      "count": 2,
+      "definition": "Extrémité, limite d'un espace ou d'un objet."
+    },
+    "bravo": {
+      "count": 2,
+      "definition": "Interjection positive qui marque la satisfaction, l'approbation ou l'acclamation."
+    },
+    "brebis": {
+      "count": 2,
+      "definition": "Femelle du mouton."
+    },
+    "bruit": {
+      "count": 2,
+      "definition": "1. Ensemble de sons irréguliers et sans harmonie. 2. Rumeur."
+    },
+    "brun-brune": {
+      "count": 1,
+      "definition": "Couleur foncée, entre le noir et le roux/rouge."
+    },
+    "cafe": {
+      "count": 1,
+      "definition": "1. Produit obtenu après torréfaction et broyage des graines du caféier. 2. Boisson chaude, aux vertus stimulantes, faite à partir de ce produit."
+    },
+    "campagne": {
+      "count": 2,
+      "definition": "1. Région rurale, par opposition à la ville. 2. ensemble d'opérations militaires. Opération intense de communication."
+    },
+    "canard": {
+      "count": 3,
+      "definition": "1. Oiseau aquatique qui possède des pattes palmées et un large bec. La femelle du canard est une cane et le bébé canard est un caneton. 2. Viande qu'il est possible de consommer Fausse note, son qui n'est pas harmonieux. Fausse nouvelle."
+    },
+    "carotte": {
+      "count": 1,
+      "definition": "1. Plante potagère dont on consomme principalement la racine en forme de cylindre et de couleur orange. 2. Prélèvement fait dans le sol, en forme de cylindre."
+    },
+    "carte": {
+      "count": 6,
+      "definition": "Petit rectangle cartonné illustré de valeurs et couleurs, que l'on utilise pour jouer. Document officiel de forme rectangulaire et de petite taille, présentant des informations sur une personne. Morceau de papier de taille variable représentant un espace géographique. Liste des mets disponibles dans un restaurant ou un café. Rectangle cartonné, souvent plié, offert pour célébrer une occasion."
+    },
+    "castor": {
+      "count": 2,
+      "definition": "Rongeur aquatique qui possède des pattes arrière palmées, une fourrure brune et épaisse et une queue aplatie avec des écailles."
+    },
+    "ce-cet-cette-ces": {
+      "count": 2,
+      "definition": "Désigne un élément qui a déjà été mentionné et qui fait partie du contexte."
+    },
+    "celui-celle-ceux-celles": {
+      "count": 2,
+      "definition": "Désigne une ou des personnes ou choses du même type qu'un élément qui vient d'être exprimé."
+    },
+    "cent-100": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à dix ensembles de dix (10 x 10)."
+    },
+    "certains-certaines": {
+      "count": 2,
+      "definition": "Quantité indéterminée d'éléments ou de personnes à l'intérieur d'un groupe déterminé."
+    },
+    "chambre": {
+      "count": 4,
+      "definition": "Pièce dans une habitation, où l'on dort généralement. 1. Partie d'un tribunal. 2. Lieu où se réunit une assemblée législative."
+    },
+    "chanson": {
+      "count": 1,
+      "definition": "Pièce musicale, destinée à être chantée, composée de couplets et d'un refrain."
+    },
+    "chanter": {
+      "count": 2,
+      "definition": "Utiliser la voix pour créer une succession de sons en harmonie."
+    },
+    "chapeau": {
+      "count": 3,
+      "definition": "Pièce de vêtement posée sur la tête, de formes et matières variables. Texte court qui introduit un article dans un journal."
+    },
+    "chat-chatte": {
+      "count": 1,
+      "definition": "Félin domestique au pelage soyeux dont le museau est court, les oreilles triangulaires et qui possède des griffes rétractiles. La femelle se nomme chatte et le bébé, un chaton. Expression : avoir un chat dans la gorge signifie avoir la gorge irritée."
+    },
+    "cher-chere": {
+      "count": 4,
+      "definition": "Qui a un prix élevé. Une chose ou une personne à qui l'on tient beaucoup. Formule de politesse."
+    },
+    "cheval-chevaux": {
+      "count": 2,
+      "definition": "Grand animal domestique qui peut servir à la randonnée, à la course ou au travail agraire. La femelle du cheval est une jument et le bébé est un poulain ou une pouliche."
+    },
+    "cheveu-cheveux": {
+      "count": 1,
+      "definition": "Poil qui pousse sur le crâne humain et le recouvre."
+    },
+    "chez": {
+      "count": 3,
+      "definition": "À l'intérieur du domicile de quelqu'un. À l'intérieur d'un regroupement d'éléments."
+    },
+    "chien-chienne": {
+      "count": 2,
+      "definition": "Animal domestique de petite ou de grande taille selon les races. La femelle du chien est une chienne et les bébés sont des chiots."
+    },
+    "chose": {
+      "count": 1,
+      "definition": "Idée ou entité abstraite."
+    },
+    "classe": {
+      "count": 5,
+      "definition": "Degré d'enseignement dans le système scolaire Groupe de personnes ou de choses avec  un ou des points communs. Division d'une société en catégories politiques ou sociales. Catégorie attribuées à quelque chose en fonction de son confort ou sa valeur."
+    },
+    "cochon": {
+      "count": 1,
+      "definition": "Animal domestique de ferme souvent élevé pour sa chair (porc). La femelle est une truie et les bébés sont des cochonnets ."
+    },
+    "coeur": {
+      "count": 3,
+      "definition": "Organe musculaire creux, à rythme régulier, qui permet la circulation du sang dans le corps. Partie centrale de quelque chose. Siège des émotions et des sentiments."
+    },
+    "comme": {
+      "count": 2,
+      "definition": "1. Exprime la comparaison. 2. Exprime la cause de quelque chose. 3. Introduit un exemple."
+    },
+    "comment": {
+      "count": 1,
+      "definition": "Introduit une question sur la manière."
+    },
+    "comprendre": {
+      "count": 2,
+      "definition": "Saisir par l'esprit le sens de quelque chose. Faire entrer quelqu'un ou quelque chose dans son ensemble."
+    },
+    "connaitre": {
+      "count": 1,
+      "definition": "Posséder la connaissance de l'existence de quelque chose ou d'une compétence."
+    },
+    "content": {
+      "count": 1,
+      "definition": "Satisfait de soi-même ou d'une situation. Une personne dont les besoins et les désirs sont comblés."
+    },
+    "coq": {
+      "count": 1,
+      "definition": "Mâle de la poule, de l'espèce des gallinacés, domestiqué comme oiseau de la ferme."
+    },
+    "cote": {
+      "count": 3,
+      "definition": "Partie ou zone latérale d'un objet, par opposition avec le milieu. En géométrie, ligne qui marque la délimitation d'une figure."
+    },
+    "cou": {
+      "count": 2,
+      "definition": "Partie du corps qui relie la tête au tronc chez l'être humain et certains animaux."
+    },
+    "coup": {
+      "count": 3,
+      "definition": "Choc physique, impact d'un corps contre un autre. Émotion forte issue d'un choc."
+    },
+    "cour": {
+      "count": 3,
+      "definition": "Espace ouvert, entouré de murs ou de bâtiments et faisant parti d'une habitation. Entourage et résidence d'une personne souveraine. Lieu de juridiction."
+    },
+    "cousin-cousine": {
+      "count": 1,
+      "definition": "Enfant d'une tante ou d'un oncle."
+    },
+    "crapaud": {
+      "count": 2,
+      "definition": "Animal qui vit à la fois sur la terre et dans l'eau dont la peau est couverte de verrues."
+    },
+    "d": {
+      "count": 1,
+      "definition": "Quatrième (4e) lettre de l'alphabet."
+    },
+    "dame": {
+      "count": 2,
+      "definition": "Personne de sexe féminin. Titre donné à une femme mariée."
+    },
+    "decembre": {
+      "count": 2,
+      "definition": "Douzième mois de l'année."
+    },
+    "demain": {
+      "count": 1,
+      "definition": "Repère temporel proche qui désigne le jour après aujourd'hui."
+    },
+    "dent": {
+      "count": 2,
+      "definition": "Organe implanté dans la mâchoire, recouvert d'émail, servant à mastiquer et mordre. Pointe d'un objet."
+    },
+    "dernier-derniere": {
+      "count": 2,
+      "definition": "À la fin de, qui arrive à la suite des autres, sans rien après. Le plus récent."
+    },
+    "deux-cents-200": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à deux ensembles de cent (2x100)."
+    },
+    "deux-mille-2000": {
+      "count": 2,
+      "definition": "Nombre pair. Nombre correspondant à deux ensembles de mille (2x1000)."
+    },
+    "deuxieme": {
+      "count": 1,
+      "definition": "Second rang d'une suite."
+    },
+    "devant": {
+      "count": 3,
+      "definition": "1. En avant de, en face, en vis-à-vis. 2. En présence de. 3. Face au jugement. 4. Partie antérieure de quelqu'un ou quelque chose."
+    },
+    "devoir": {
+      "count": 3,
+      "definition": "(v.) Action ou façon d'être requise par la loi ou la morale. (v.) Avoir une obligation. (n.m) Travail donné aux élèves à l'école."
+    },
+    "dix": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de neuf plus un (9+1)."
+    },
+    "dix-neuf-19": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de dix plus neuf (10+9)."
+    },
+    "donner": {
+      "count": 1,
+      "definition": "Faire don de quelque chose, sans demander en retour."
+    },
+    "dormir": {
+      "count": 1,
+      "definition": "Être dans un état de sommeil."
+    },
+    "doux-douce": {
+      "count": 2,
+      "definition": "1. sensation agréable au toucher. 2. Saveur délicate. 3. Qui n'est pas violent ou brusque."
+    },
+    "ecole": {
+      "count": 1,
+      "definition": "Établissement d'enseignement général ou spécialisé collectif."
+    },
+    "ecrire": {
+      "count": 1,
+      "definition": "Tracer les signes d'un système d'écriture ou de représentation graphiques d'un langage ou d'une langue, dans le but de consigner l'information de manière visuelle."
+    },
+    "encore": {
+      "count": 1,
+      "definition": "1. Marque la persistance d'un état ou d'une action. 2. Marque la répétition."
+    },
+    "enfant": {
+      "count": 2,
+      "definition": "Stage de la vie avant l'adolescence chez l'Homme. Descendant direct."
+    },
+    "enfin": {
+      "count": 1,
+      "definition": "1. Indique une conclusion après une énumération. 2. Indique qu'un événement se produit en dernier lieu. 3. Marque de rectification."
+    },
+    "enseignant-enseignante": {
+      "count": 1,
+      "definition": "Personne qui enseigne, transmet le savoir."
+    },
+    "ensuite": {
+      "count": 1,
+      "definition": "Marque de ce qui vient après, à la suite."
+    },
+    "entendant-entendante": {
+      "count": 2,
+      "definition": "Personne qui entend la totalité du spectre de l'audition humaine."
+    },
+    "etre-debout": {
+      "count": 1,
+      "definition": "Se tenir en position verticale, sur ses pieds."
+    },
+    "etre-seul-etre-seule": {
+      "count": 1,
+      "definition": "1. Être sans compagnie 2. Unique."
+    },
+    "face": {
+      "count": 2,
+      "definition": "Côté d'une chose. Partie antérieure de la tête de l'être humain."
+    },
+    "faire": {
+      "count": 2,
+      "definition": "Construire, produire quelque chose."
+    },
+    "famille": {
+      "count": 2,
+      "definition": "Groupe de personnes vivant quotidiennement ensemble. Ensemble de personnes qui partagent un lien. Ensemble de choses avec un point commun."
+    },
+    "fantome": {
+      "count": 2,
+      "definition": "1. Manifestation surnaturelle d'une personne décédée. 2. Personne ou objet qui n'a pas ou plus d'existence."
+    },
+    "faux-fausse": {
+      "count": 1,
+      "definition": "1. Qui est contraire à la vérité, à la réalité 2. Qui manque de fondement ou de justesse."
+    },
+    "femme": {
+      "count": 2,
+      "definition": "Être humain féminin à l'âge adulte. Statut d'une femme après le mariage."
+    },
+    "fenetre": {
+      "count": 3,
+      "definition": "Ouverture vitrée dans un mur pour laisser passer la lumière et l'air. Zone d'un écran qui affiche des informations."
+    },
+    "fete": {
+      "count": 2,
+      "definition": "1. Jour de festivité religieuse ou civile.  2. Anniversaire. Célébration."
+    },
+    "feuille": {
+      "count": 3,
+      "definition": "Partie plate et mince d'une plante grâce à laquelle elle respire et transpire. Morceau de papier rectangulaire dont le format répond à des standards."
+    },
+    "figure": {
+      "count": 2,
+      "definition": "Représentation d'un ensemble de droites, lignes, points et plans. Visage. Enchaînements de mouvements pour créer un dessin précis."
+    },
+    "fille": {
+      "count": 2,
+      "definition": "Enfant, adolescente ou jeune adulte de sexe féminin. Descendante de sexe féminin."
+    },
+    "fils": {
+      "count": 1,
+      "definition": "Descendant de genre masculin."
+    },
+    "fin-de-semaine": {
+      "count": 1,
+      "definition": "Ensemble des deux derniers jours de la semaine, samedi et dimanche."
+    },
+    "finir": {
+      "count": 2,
+      "definition": "Arriver à la fin, achever."
+    },
+    "fleur": {
+      "count": 2,
+      "definition": "Partie reproductive d'une plante, souvent colorée et odorante."
+    },
+    "fois": {
+      "count": 2,
+      "definition": "1. Marque de la quantité. 2. Marque la multiplication. moment où une action se produit."
+    },
+    "foret": {
+      "count": 1,
+      "definition": "Étendue de terrain occupé principalement par des arbres."
+    },
+    "frere": {
+      "count": 1,
+      "definition": "Enfant masculin né des mêmes parents qu'une autre personne."
+    },
+    "froid-froide": {
+      "count": 2,
+      "definition": "Qui est d'une température qui est inférieur à la norme ordinaire. 1. Qui se présente ou agit avec manque de compassion, d'empathie, de chaleur ou de générosité. 2. Rapports sans affection, sans cordialité."
+    },
+    "fruit": {
+      "count": 2,
+      "definition": "Partie végétale, comestible et sucrée et contenant des graines, produite par une fleur dans un but de reproduction. Résultat."
+    },
+    "girafe": {
+      "count": 1,
+      "definition": "Grand mammifère ruminant d'Afrique qui se reconnait par son long cou et son pelage tacheté. Le petit de la girafe est un girafeau ou un girafon."
+    },
+    "grand-grande": {
+      "count": 3,
+      "definition": "(adj) Qui est d'une hauteur, longueur, surface ou volume qui dépasse la norme ordinaire. (n) Un adulte."
+    },
+    "grand-mere-grand-maman": {
+      "count": 2,
+      "definition": "Mère du père ou de la mère."
+    },
+    "grand-parents": {
+      "count": 1,
+      "definition": "Parents du père ou de la mère."
+    },
+    "grand-pere-grand-papa": {
+      "count": 2,
+      "definition": "Père du père ou de la mère."
+    },
+    "gros-grosse": {
+      "count": 1,
+      "definition": "Qui est d'un volume ou d'un poids qui dépasse la norme ordinaire."
+    },
+    "haut-haute": {
+      "count": 2,
+      "definition": "1. Qui est d'une hauteur qui dépasse la norme ordinaire.  2. D'une certaine dimension verticale."
+    },
+    "heure": {
+      "count": 2,
+      "definition": "Unité de temps d'un vingt-quatrième du jour. Moment précis d'une journée."
+    },
+    "heureux-heureuse": {
+      "count": 2,
+      "definition": "Être dans un état de bonheur, qui ressent un sentiment de joie. Qui est favorable ou des conséquences positives."
+    },
+    "hibou": {
+      "count": 1,
+      "definition": "Oiseau nocturne carnivore qui porte une aigrette au-dessus de chacun de ses yeux. \tOiseau nocturne carnivore qui porte une aigrette au-dessus de chacun de ses yeux."
+    },
+    "hier": {
+      "count": 2,
+      "definition": "Le jour précédant aujourd'hui. Passé très récent."
+    },
+    "hiver": {
+      "count": 2,
+      "definition": "Une des quatre saisons de l'année, située entre l'automne et le printemps."
+    },
+    "homme": {
+      "count": 2,
+      "definition": "Personne adulte de genre masculin. Être humain."
+    },
+    "i": {
+      "count": 1,
+      "definition": "Neuvième (9e) lettre de l'alphabet."
+    },
+    "ici": {
+      "count": 2,
+      "definition": "À l'endroit précis où se situe la personne qui parle."
+    },
+    "idee": {
+      "count": 3,
+      "definition": "Représentation abstraite produite par la pensée. Intention, proposition ou suggestion. Façon de concevoir les choses."
+    },
+    "ils-elles": {
+      "count": 1,
+      "definition": "Pronom qui représente la troisième personne du pluriel."
+    },
+    "image": {
+      "count": 2,
+      "definition": "Représentation, mentale ou physique, d'un objet ou d'une personne, souvent par un principe artistique comme la peinture ou la photographie."
+    },
+    "insecte": {
+      "count": 2,
+      "definition": "Classe d'animaux invertébrés dont la tête possède des antennes."
+    },
+    "j": {
+      "count": 1,
+      "definition": "Dixième (10e) lettre de l'alphabet."
+    },
+    "jamais": {
+      "count": 2,
+      "definition": "À aucun moment, en aucune circonstance ; à aucun moment dans le passé ou le futur."
+    },
+    "je-me-moi": {
+      "count": 1,
+      "definition": "Pronom qui représente la première personne du singulier."
+    },
+    "jeu": {
+      "count": 1,
+      "definition": "1. Activité ludique et divertissante. Peut être physique ou mentale  2. Interprétation théâtrale."
+    },
+    "juillet": {
+      "count": 2,
+      "definition": "Septième mois de l'année."
+    },
+    "juin": {
+      "count": 2,
+      "definition": "Sixième mois de l'année."
+    },
+    "k": {
+      "count": 1,
+      "definition": "Onzième (11e) lettre de l'alphabet."
+    },
+    "kangourou": {
+      "count": 1,
+      "definition": "Grand mammifère herbivore d'Australie qui possèdent des pattes arrières qui lui permettent de sauter. Les femelles kangourous possèdent une poche ventrale qu'elles utilisent pour alimenter et protéger leur petit."
+    },
+    "l": {
+      "count": 1,
+      "definition": "Douzième (12e) lettre de l'alphabet."
+    },
+    "la": {
+      "count": 2,
+      "definition": "Dans un endroit qui n'est pas ici. À ce moment."
+    },
+    "laid-laide": {
+      "count": 1,
+      "definition": "Qui est inesthétique et désagréable à regarder, avec un ou des problèmes au niveau d'un critère de notion de beauté."
+    },
+    "lapin-lapine": {
+      "count": 2,
+      "definition": "Petit animal herbivore qui possède de longues oreilles et une petite queue touffue."
+    },
+    "large": {
+      "count": 2,
+      "definition": "Qui est d'une largeur qui dépasse la norme ordinaire. Ample."
+    },
+    "lecon": {
+      "count": 5,
+      "definition": "Moment consacré à l'enseignement. Enseignement tiré d'une expérience. Punition. Révision des notions apprises pendant la classe."
+    },
+    "lecture": {
+      "count": 2,
+      "definition": "Action de lire. Interprétation d'une oeuvre."
+    },
+    "legume": {
+      "count": 2,
+      "definition": "Plante comestible souvent cultivée dans des potagers."
+    },
+    "lettre": {
+      "count": 3,
+      "definition": "Signe graphique qui, combinés à d'autres, permet de retranscrire une langue orale. Texte que l'on envoie."
+    },
+    "leur-leurs": {
+      "count": 2,
+      "definition": "1. (Pron. poss.) Ce qui est à eux.  2. (adj. poss) Qui leur appartient, qui leur appartiennent (à eux, à elles)."
+    },
+    "lever": {
+      "count": 2,
+      "definition": "Déplacer de bas en haut."
+    },
+    "lire": {
+      "count": 1,
+      "definition": "1. Déchiffrer un texte écrit et le comprendre.  2. Utiliser la voix pour verbaliser un texte écrit.  3. Prendre connaissance d'un texte écrit."
+    },
+    "lit": {
+      "count": 1,
+      "definition": "1. Meuble complété de literie dans lequel on se couche.  2. Chemin emprunté par un cours d'eau."
+    },
+    "livre": {
+      "count": 3,
+      "definition": "(n.m) Assemblage de feuilles imprimées et reliées. (n.f) Unité monétaire de plusieurs pays. (n.f) Unité de mesure de poids."
+    },
+    "loin": {
+      "count": 1,
+      "definition": "Qui se situe à une grande distance, d'espace ou de temps."
+    },
+    "long-longue": {
+      "count": 3,
+      "definition": "Qui est d'une longueur qui dépasse la norme ordinaire, dans l'espace ou dans le temps."
+    },
+    "loup-louve": {
+      "count": 1,
+      "definition": "Mammifère carnivore qui ressemble au chien et qui vit en meute. La femelle est une louve et le petit, un louveteau."
+    },
+    "lundi": {
+      "count": 1,
+      "definition": "Deuxième jour de la semaine."
+    },
+    "lune": {
+      "count": 1,
+      "definition": "Unique satellite naturel de la Terre, observable principalement pendant la nuit."
+    },
+    "m": {
+      "count": 1,
+      "definition": "Treizième (13e) lettre de l'alphabet."
+    },
+    "madame-dame": {
+      "count": 2,
+      "definition": "Titre donné à une femme mariée, voire à toutes les femmes par extension."
+    },
+    "main": {
+      "count": 1,
+      "definition": "Extrémité du corps attachée à l'avant-bras par le poignet et composée de cinq doigts."
+    },
+    "maintenant": {
+      "count": 1,
+      "definition": "Période de temps actuelle, d'une durée variable."
+    },
+    "mais": {
+      "count": 3,
+      "definition": "Partie du discours qui marque une différence, une opposition, une précision, une objection ou une transition."
+    },
+    "maison": {
+      "count": 4,
+      "definition": "Lieu d'habitation, en général pour une famille. Fabriqué chez soi."
+    },
+    "mal": {
+      "count": 2,
+      "definition": "1. Difficulté.  2. Qui n'est pas convenable, insuffisant ou contraire à l'intérêt ou au plaisir de quelqu'un. Douleur ressentie."
+    },
+    "mal-maux": {
+      "count": 2,
+      "definition": "Dommage. Ce qui peut nuire ou provoquer des dommages."
+    },
+    "malade": {
+      "count": 4,
+      "definition": "Personne ou animal dont la santé n'est pas bonne. Fou."
+    },
+    "maman": {
+      "count": 1,
+      "definition": "Terme familier, souvent utilisé par les enfants, pour désigner la mère."
+    },
+    "manger": {
+      "count": 1,
+      "definition": "Action de se nourrir, constituée de la mastication et de l'ingestion d'aliments."
+    },
+    "marche": {
+      "count": 3,
+      "definition": "Moyen de déplacement naturel de l'être humain, grâce à ses jambes. Surface plane sur laquelle on pose le pied pour monter ou descendre d'un plan horizontal à un autre."
+    },
+    "marcher": {
+      "count": 2,
+      "definition": "Utiliser ses jambes et ses pieds pour se déplacer, à une allure modérée. Fonctionner correctement."
+    },
+    "mardi": {
+      "count": 1,
+      "definition": "Troisième jour de la semaine."
+    },
+    "marier": {
+      "count": 3,
+      "definition": "Unir officiellement, par la loi ou par la religion, deux personnes par les liens du mariage. Associer deux choses."
+    },
+    "mars": {
+      "count": 2,
+      "definition": "Troisième mois de l'année. Quatrième planète du système solaire."
+    },
+    "matin": {
+      "count": 3,
+      "definition": "Première partie de la journée, qui fait suite à la nuit."
+    },
+    "meme": {
+      "count": 3,
+      "definition": "Expression de la ressemblance, de caractéristiques similaires."
+    },
+    "mere": {
+      "count": 3,
+      "definition": "Femme qui a des enfants. Origine ou source de quelque chose. Supérieure d'un couvent."
+    },
+    "mettre": {
+      "count": 2,
+      "definition": "Déposer quelque chose quelque part. Se revêtir d'un vêtement ou d'un accessoire."
+    },
+    "midi": {
+      "count": 2,
+      "definition": "1. Milieu du jour.  2. Temps qui correspond au deuxième repas de la journée."
+    },
+    "mieux": {
+      "count": 2,
+      "definition": "Amélioration. Qui est plus favorable, meilleur, préférable, plus adapté, plus avantageux, plus convenable."
+    },
+    "mille-1000": {
+      "count": 2,
+      "definition": "Nombre pair. Nombre correspondant à dix ensembles de cent (10x100)."
+    },
+    "moins": {
+      "count": 6,
+      "definition": "1. (adj ou adv) Marque de l'infériorité dans une comparaison.   2. (n.m) Minimum, plus petite quantité. (prep) En mathématiques, marque de la soustraction, représentée par une petite ligne horizontale."
+    },
+    "moment": {
+      "count": 2,
+      "definition": "Interval de temps d'une durée indéterminée et floue."
+    },
+    "mon-ma-mes": {
+      "count": 2,
+      "definition": "Mot du discours qui marque l'appartenance au locuteur qui parle."
+    },
+    "monde": {
+      "count": 4,
+      "definition": "Tout ce qui existe. La planète Terre. Ensemble d'individus. Milieu homogène particulier."
+    },
+    "monsieur": {
+      "count": 1,
+      "definition": "Appellation respectueuse donnée un un homme pour s'adresser à celui-ci."
+    },
+    "monstre": {
+      "count": 3,
+      "definition": "Être imaginaire terrifiant , souvent laid et issu d'une mythologie . Personne faisant preuve d'actes inhumains ou qui inspire la peur ou le dégoût. Personne, animal ou objet d'une taille surdimensionnée."
+    },
+    "monter": {
+      "count": 4,
+      "definition": "Se déplacer en hauteur. Accéder à un moyen de locomotion. Augmenter d'importance."
+    },
+    "mot": {
+      "count": 2,
+      "definition": "Unité de sens du lexique d'une langue, composée d'un ou plusieurs sons. Message court visant généralement à informer."
+    },
+    "musique": {
+      "count": 2,
+      "definition": "Combinaison de sons qui respecte des règles précises pour former une mélodie."
+    },
+    "nature": {
+      "count": 2,
+      "definition": "(n.f) Ensemble des êtres et des choses dans le monde physique, qui est peu ou n'est pas transformé par l'Homme. (adj) Sans addition ou modification."
+    },
+    "neige": {
+      "count": 2,
+      "definition": "Phénomène météorologique de précipitations de cristaux de glace qui forment des flocons blancs."
+    },
+    "neuf": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de huit plus un (8+1)."
+    },
+    "nez": {
+      "count": 1,
+      "definition": "Organe situé au milieu du visage humain, juste au dessus de la bouche, servant à respirer et sentir les odeurs formé d'un ensemble de cartilage et de peau saillant."
+    },
+    "niece": {
+      "count": 1,
+      "definition": "Fille d'un frère ou d'une soeur."
+    },
+    "non": {
+      "count": 1,
+      "definition": "Marque de la négation, du désaccord."
+    },
+    "notre-nos": {
+      "count": 1,
+      "definition": "Mot du discours qui marque l'appartenance à un groupe qui contient le locuteur qui parle."
+    },
+    "nouveau-nouvelle": {
+      "count": 1,
+      "definition": "1. Qui existe depuis très récemment.  2. Qui remplace quelque chose ou quelqu'un."
+    },
+    "nouvelle": {
+      "count": 2,
+      "definition": "Annonce d'un événement récent. Petit récit de littérature."
+    },
+    "novembre": {
+      "count": 1,
+      "definition": "Onzième mois de l'année."
+    },
+    "octobre": {
+      "count": 2,
+      "definition": "Dixième mois de l'année."
+    },
+    "oeil-yeux": {
+      "count": 2,
+      "definition": "Organe du corps humain qui permet de voir."
+    },
+    "on": {
+      "count": 2,
+      "definition": "1. Pronom indéfini de  la troisième personne du singulier qui représente l'être humain en général.  2. Pronom déterminé qui tient place du \"nous\"."
+    },
+    "onze": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de dix plus un (10+1)."
+    },
+    "orange": {
+      "count": 1,
+      "definition": "1. (adj et n.m) Couleur entre le rouge et le jaune.  2. (n.f) Fruit de l'oranger qui est comestible."
+    },
+    "oreille": {
+      "count": 1,
+      "definition": "Partie externe de l'organe de l'ouïe."
+    },
+    "orignal": {
+      "count": 1,
+      "definition": "Mammifère de la famille des cerfs qui porte des bois."
+    },
+    "ou": {
+      "count": 2,
+      "definition": "Conjonction servant à introduire une idée de choix, d'alternative."
+    },
+    "ouvrir": {
+      "count": 1,
+      "definition": "Mouvement permettant de faire communiquer deux espaces auparavant séparés."
+    },
+    "page": {
+      "count": 1,
+      "definition": "Côté d'une feuille de papier marqué d'un texte ou d'une illustration."
+    },
+    "pain": {
+      "count": 1,
+      "definition": "Aliment cuit au four, fabriqué à base de farine, de levain ou levure et d'eau."
+    },
+    "paire": {
+      "count": 1,
+      "definition": "1. Ensemble de deux objets ou personnes, souvent identiques.  2. Objet composé de deux parties identiques."
+    },
+    "papa": {
+      "count": 1,
+      "definition": "Terme familier, souvent utilisé par les enfants, pour désigner le père."
+    },
+    "parce-que-parce-qu": {
+      "count": 2,
+      "definition": "Expression de la cause. Peut-être remplacé par \"car\", \"puisque\"."
+    },
+    "parent": {
+      "count": 2,
+      "definition": "(n.m) Personne qui a un enfant. (adj) Chose similaire ou très proche d'une autre."
+    },
+    "partout": {
+      "count": 2,
+      "definition": "Dans tous les lieux possibles."
+    },
+    "pas": {
+      "count": 6,
+      "definition": "(n.m) Empreinte de pied. Cadence de marche ou façon de marcher. Distance parcourue par un mouvement d'une enjambée. (adv) Marque générique de la négation, en générale accompagnée de \"ne\"."
+    },
+    "passer": {
+      "count": 6,
+      "definition": "Traverser un lieu sans forcément s'y arrêter. Se rendre quelque part pour un court moment. (familier) Donner, faire parvenir. Franchir une limite, un obstacle. Disparaître, s'atténuer."
+    },
+    "pauvre": {
+      "count": 2,
+      "definition": "1. (n) Personne qui n'a pas ou peu d'argent ou de ressources.  2. (adj) Qui a peu de ressources ou d'argent.  3. (adj) Qui est insuffisant, qui manque de quelque chose ou qui produit peu. (adj) Qui inspire la pitié."
+    },
+    "pays": {
+      "count": 1,
+      "definition": "Entité géographique ave des frontières pour délimiter le territoire d'une nation."
+    },
+    "peau": {
+      "count": 2,
+      "definition": "Organe qui recouvre le corps des humains et autres animaux vertébrés. Membrane autour d'un fruit."
+    },
+    "peine": {
+      "count": 4,
+      "definition": "Sentiment négatif de chagrin, douleur morale. Punition légale. Difficulté à faire quelque chose ou obtenir un résultat."
+    },
+    "pendant": {
+      "count": 3,
+      "definition": "(prep) Qui arrive de manière simultanée, en même temps qu'autre chose. (n.m) Bijou ou ornement suspendu. (prep) Au cours de tel espace de temps, à l'intérieur de telle durée."
+    },
+    "penser": {
+      "count": 5,
+      "definition": "Action de concevoir par l'esprit. Réfléchir. Juger. Croire. Envisager."
+    },
+    "pere": {
+      "count": 2,
+      "definition": "Homme qui a des enfants. Titre de certains membres du clergé."
+    },
+    "personne": {
+      "count": 3,
+      "definition": "(n.f) Être humain. (pron.) Entitée nulle."
+    },
+    "petit-petite": {
+      "count": 3,
+      "definition": "(adj) Qui est d'une hauteur, longueur, surface ou volume qui est inférieur la norme ordinaire. (n.) Un enfant."
+    },
+    "peur": {
+      "count": 1,
+      "definition": "Sentiment négatif d'appréhension, de crainte, souvent face à un danger, immédiat ou futur."
+    },
+    "pied": {
+      "count": 3,
+      "definition": "1. Extrémité du corps attachée à la jambe par la cheville, permettant la position debout et la marche grâce à sa contribution à l'équilibre.  2. Unité de mesure. Partie d'un objet qui repose sur le sol. Rythme des vers dans une poésie."
+    },
+    "plume": {
+      "count": 2,
+      "definition": "Ce qui recouvre le corps des oiseaux."
+    },
+    "plus": {
+      "count": 5,
+      "definition": "Expression de l'addition. Degré supérieur d'un rapport établi. Marque d'absence, de négation ou d'arrêt d'une activité."
+    },
+    "poil": {
+      "count": 1,
+      "definition": "Filaments plus ou moins souples qui recouvrent le corps de certains animaux."
+    },
+    "porc": {
+      "count": 2,
+      "definition": "Mammifère omnivore, élevé en général pour sa viande."
+    },
+    "poupee": {
+      "count": 2,
+      "definition": "Figurine, généralement d'aspect humain et servant de jouet aux enfants, faite en différents matériaux."
+    },
+    "pour": {
+      "count": 3,
+      "definition": "(prep) Selon le contexte: exprime le but, une destination, une cause, une conséquence, la durée, l'intérêt, etc. (adj) Être en faveur de quelque chose. (n.m) Avantage ou marque de soutien."
+    },
+    "pourquoi": {
+      "count": 2,
+      "definition": "(adv) Introduit une question sur la raison, l'intention ou la cause. (n.m) Cause ou motif d'un élément/événement. Raison d'être. Pourquoi le ciel est-il bleu ? J'aimerais connaître le pourquoi de votre décision."
+    },
+    "poussin": {
+      "count": 1,
+      "definition": "1. Bébé oiseau dont le corps est encore recouvert de duvet.  2. Appellation affectueuse pour désigner un jeune enfant."
+    },
+    "pouvoir": {
+      "count": 2,
+      "definition": "(verbe) Avoir la capacité, la puissance, le droit ou la permission de faire quelque chose. (n.m) Puissance ou autorité."
+    },
+    "premier-premiere": {
+      "count": 1,
+      "definition": "1. Début d'une suite.  2. Élément le plus important dans un ensemble.  3. Base."
+    },
+    "prendre": {
+      "count": 3,
+      "definition": "1. Attraper.  2. Emmener quelque chose avec soi.  3. Soustraire quelque chose à autre chose. Devenir d'une certaine consistance attendue."
+    },
+    "pres": {
+      "count": 2,
+      "definition": "Marque une distance moindre, dans l'espace ou dans le temps."
+    },
+    "priere": {
+      "count": 2,
+      "definition": "Acte rituel religieux pour s'adresser à une divinité. Texte lu ou récité pour prier"
+    },
+    "prince-princesse": {
+      "count": 1,
+      "definition": "1. Titre de noblesse d'un souverain ou d'une souveraine.  2. Fils ou fille d'un roi ou d'une reine."
+    },
+    "printemps": {
+      "count": 2,
+      "definition": "Une des quatre saisons de l'année, située entre l'hiver et l'été."
+    },
+    "propre": {
+      "count": 4,
+      "definition": "(adj) Qui n'a pas de tache ou de salissure. Qui est d'un aspect net. (adj) Qui est soigné. (adj) Qui est caractéristique à quelque chose. (n.m) Qui est particulier à quelqu'un ou quelque chose."
+    },
+    "puis": {
+      "count": 1,
+      "definition": "Fait le lien entre le passé et le futur d'un événement particulier, dans le temps ou l'espace."
+    },
+    "q": {
+      "count": 1,
+      "definition": "Dix-septième (17e) lettre de l'alphabet."
+    },
+    "quarante-40": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à quatre ensembles de dix (4 x 10)."
+    },
+    "quatorze": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de dix plus quatre (10+4)."
+    },
+    "quatre": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de trois plus un (3+1)."
+    },
+    "quatre-vingt-80": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à huit ensembles de dix (8 x 10)."
+    },
+    "quatre-vingt-dix-90": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à neuf ensembles de dix (9 x 10)."
+    },
+    "que-qu": {
+      "count": 5,
+      "definition": "(pron.rel) Dans la phrase, fait référence à quelqu'un ou quelque chose qui a déjà été nommé. (conj) Introduit une phrase subordonnée. (pron.interr) Interroge sur quelque chose. (adv) Forme emphatique. Comme, combien! (conj) Le deuxième terme dans une comparaison."
+    },
+    "quelle-heure": {
+      "count": 2,
+      "definition": "Quelle heure est-il?  Formulation interrogative. Demander l'heure du jour. Connaître le moment d'un événement."
+    },
+    "quelque": {
+      "count": 2,
+      "definition": "(adj) Indique une valeur indéterminée. (adv) Approximation: environ, à peu près."
+    },
+    "queue": {
+      "count": 4,
+      "definition": "Extrémité du corps d'un animal. Tige ou pédoncule d'un fruit ou d'une fleur. File de personnes qui attendent leur tour."
+    },
+    "qui": {
+      "count": 1,
+      "definition": "(pron. interr) Marque l'interrogation sur une personne. (pron. rel) Représente une personne ou une chose à l'intérieur d'une phrase complexe."
+    },
+    "r": {
+      "count": 1,
+      "definition": "Dix-huitième (18e) lettre de l'alphabet."
+    },
+    "renard": {
+      "count": 2,
+      "definition": "Mammifère carnivore apparenté au chien dont le pelage peut être roux ou blanc selon l'espèce et la saison. Personne rusée, qui est habile pour tromper."
+    },
+    "repondre": {
+      "count": 2,
+      "definition": "Formuler une réponse à quelque chose, par l'écrit ou l'oral. Donner en retour, en adéquation avec quelque chose."
+    },
+    "requin": {
+      "count": 3,
+      "definition": "Poisson dont le corps est allongé, au museau pointu et qui a un aileron sur le dos. Personne impitoyable en affaires."
+    },
+    "rester": {
+      "count": 3,
+      "definition": "Continuer d'être dans un lieu, une situation, un état. Subsister. Habiter."
+    },
+    "robe": {
+      "count": 4,
+      "definition": "1. Vêtement d'une seule pièce, couvrant une grande partie du corps, composé d'une jupe et d'un corsage.  2. Vêtement dans certains milieux professionnels comme les avocats. Enveloppe de certains fruits et légumes. Pelage de certains mammifères. Couleur d'un vin."
+    },
+    "roi": {
+      "count": 1,
+      "definition": "1.Homme à la tête d'une monarchie.  2. Pièce cruciale aux échecs."
+    },
+    "rose": {
+      "count": 3,
+      "definition": "(adj) Couleur entre le rouge et le blanc. (n.m) Fleur du rosier."
+    },
+    "rouge": {
+      "count": 1,
+      "definition": "Couleur du sang  ou des fraises, à une extrémité du spectre des couleurs, au delà du orange."
+    },
+    "route": {
+      "count": 1,
+      "definition": "1.Voie de transport entre les agglomérations, en général dehors des villes.  2. Chemin à suivre."
+    },
+    "rue": {
+      "count": 2,
+      "definition": "Voie de transport dans les villes, en général bordée d'habitations."
+    },
+    "sage": {
+      "count": 2,
+      "definition": "(adj.) Qui obéit et est calme, raisonnable. (n.m.) Personne faisant preuve de sagesse."
+    },
+    "sans": {
+      "count": 1,
+      "definition": "Marque de l'absence, de l'exclusion, du manque,"
+    },
+    "savoir": {
+      "count": 2,
+      "definition": "(v.) Avoir la connaissance ou la conscience de quelque chose. (n.m.) La connaissance."
+    },
+    "seize-16": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de dix plus six (10+6)."
+    },
+    "septembre": {
+      "count": 1,
+      "definition": "Neuvième mois de l'année."
+    },
+    "seul-seule": {
+      "count": 1,
+      "definition": "1. qui est isolé, solitaire. Qui n'est pas accompagné.  2. Unique.  3. Sans aide."
+    },
+    "si": {
+      "count": 4,
+      "definition": "(conj.) Marque la condition, l'hypothèse, la suggestion. (adv.) Réponse affirmative à une négation. (adv.) Tellement. (n.m.) Septième note de la gamme."
+    },
+    "singe": {
+      "count": 2,
+      "definition": "Primate à cerveau développé proche parent de l'être humain dont le corps est recouvert de poils. Personne qui fait des blagues."
+    },
+    "soeur": {
+      "count": 2,
+      "definition": "Enfant féminin né des mêmes parents qu'une autre personne. Titre donné à certaines femmes dans certains ordres religieux."
+    },
+    "soir": {
+      "count": 1,
+      "definition": "Fin de la journée, entre l'après-midi et la nuit."
+    },
+    "soleil": {
+      "count": 2,
+      "definition": "Astre du système solaire qui est la principale source de lumière de la Terre."
+    },
+    "sortir": {
+      "count": 3,
+      "definition": "Quitter un lieu, passer de l'intérieur à l'extérieur. Partir de chez soi dans le but de se divertir. Amener quelque chose ou quelqu'un dehors."
+    },
+    "sourd-sourde": {
+      "count": 1,
+      "definition": "Personne qui n'entend pas."
+    },
+    "souris": {
+      "count": 2,
+      "definition": "Petit mammifère, appartenant à la famille des rongeurs, souvent considéré comme nuisible, avec un museau pointu et une queue nue. Outil de pointage d'un ordinateur."
+    },
+    "sous": {
+      "count": 2,
+      "definition": "Position de ce qui est plus bas, en dessous. Marque l'infériorité ou la subordination."
+    },
+    "souvent": {
+      "count": 2,
+      "definition": "Qui arrive à une fréquence relativement élevée."
+    },
+    "suivre": {
+      "count": 2,
+      "definition": "1. Aller dans la même direction que quelqu'un ou quelque chose, effectuer le même trajet.  2. Être attentif à quelque chose.  3. Agir en fonction de quelque chose, se conformer à quelque chose.  4. Accompagner. Être à la suite de, venir après."
+    },
+    "sur-sure": {
+      "count": 1,
+      "definition": "Qui a un goût acide, aigre; suret."
+    },
+    "surtout": {
+      "count": 1,
+      "definition": "Évoque un élément ou une situation particulière, principale."
+    },
+    "t": {
+      "count": 1,
+      "definition": "Vingtième (20e) lettre de l'alphabet."
+    },
+    "table": {
+      "count": 2,
+      "definition": "Meuble composé d'un plateau et de pieds qui sert notamment à prendre les repas."
+    },
+    "tableau": {
+      "count": 4,
+      "definition": "Panneau mural sur lequel on écrit, souvent dans les écoles. Toile tendue sur un cadre sur laquelle est peinte une ouvre par un ou une artiste. Tableau qui présente des données."
+    },
+    "tant": {
+      "count": 1,
+      "definition": "1. Marque une grande importance, intensité, quantité.  2. Indique une quantité indéterminée."
+    },
+    "tante": {
+      "count": 2,
+      "definition": "Soeur d'un parent."
+    },
+    "taureau": {
+      "count": 1,
+      "definition": "Boeuf, mâle de la vache."
+    },
+    "te-t": {
+      "count": 1,
+      "definition": "Pronom personnel réfléchi de la deuxième personne du singulier."
+    },
+    "tellement": {
+      "count": 2,
+      "definition": "Marque d'intensité. Beaucoup, énormément."
+    },
+    "temps": {
+      "count": 5,
+      "definition": "Unité de mesure de la durée dans laquelle se succèdent les événements. État des conditions météorologiques. Occasion appropriée."
+    },
+    "terre": {
+      "count": 3,
+      "definition": "Troisième planète après le soleil dans le système solaire habité notamment par les êtres humains. Surface emmergée de la planète Substance qui compose la surface emmergée de la planète."
+    },
+    "tete": {
+      "count": 3,
+      "definition": "Partie supérieure du corps humain et de certains animaux, où se trouve le cerveau et les principaux organes des sens. Personne ou groupe qui dirige. Partie antérieure ou initiale de certaines entités."
+    },
+    "tomber": {
+      "count": 1,
+      "definition": "Faire une chute, être attiré vers le sol par son propre poids."
+    },
+    "tortue": {
+      "count": 2,
+      "definition": "Reptile recouvert d'une carapace qui se déplace lentement. Personne très lente."
+    },
+    "toujours": {
+      "count": 1,
+      "definition": "1. Qui a existé, existe et existera de tout temps.  2. Qui ne change pas.  3. Encore.  4. Qui ne s'arrête pas."
+    },
+    "tourner": {
+      "count": 4,
+      "definition": "1. Bouger en suivant une courbe ou de manière circulaire.   2. Pivoter autour d'un axe. Changer de direction. Évoluer, changer d'un état pour un autre, d'une certaine façon. Faire des prises de vues avec une caméra pour faire un film ou une vidéo. Filmer."
+    },
+    "tous-les-ans": {
+      "count": 2,
+      "definition": "Marque de régularité. À chaque révolution entière de la terre autour du soleil à une date donnée"
+    },
+    "tous-les-jeudis": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque cinquième jour de la semaine."
+    },
+    "tous-les-matins": {
+      "count": 2,
+      "definition": "Marque de régularité. À chaque première partie de la journée."
+    },
+    "tous-les-mercredis": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque quatrième jour de la semaine."
+    },
+    "tous-les-midis": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque partie de la journée correspondant à l'heure du dîner."
+    },
+    "tous-les-mois": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque partie de la journée correspondant à l'heure du dîner."
+    },
+    "tous-les-samedis": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque septième jour de la semaine."
+    },
+    "tous-les-soirs": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque partie de la journée entre l'après-midi et la nuit."
+    },
+    "tout-toute-tous-toutes": {
+      "count": 2,
+      "definition": "Ensemble de choses ou de personnes, san exception."
+    },
+    "train": {
+      "count": 3,
+      "definition": "Ensemble de wagons tractés par une locomotive, se déplaçant sur des rails et qui sert à transporter des biens ou des personnes. Allure, vitesse d'une chose, d'une personne ou d'un animal."
+    },
+    "trente-30": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à trois ensembles de dix (3 x 10)."
+    },
+    "trois": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de deux plus un (2+1)."
+    },
+    "trois-mille-3000": {
+      "count": 2,
+      "definition": "Nombre pair. Nombre correspondant à trois ensembles de mille (3x1000)."
+    },
+    "trop": {
+      "count": 2,
+      "definition": "En excès par rapport à une quantité nécéssaire ou maximum."
+    },
+    "trouver": {
+      "count": 2,
+      "definition": "Découvrir quelque chose. Ressentir, considérer que, avoir un avis particulier sur quelque chose."
+    },
+    "tu-toi": {
+      "count": 1,
+      "definition": "Pronom qui représente la deuxième personne du singulier."
+    },
+    "u": {
+      "count": 1,
+      "definition": "Vingt-et-unième (21e) lettre de l'alphabet."
+    },
+    "un": {
+      "count": 2,
+      "definition": "Nombre impair. Nombre le plus petit après zéro (0)."
+    },
+    "vache": {
+      "count": 2,
+      "definition": "Grand mammifère domestique utilisé pour sa viande (boeuf) et son lait. Le petit de la vache est le veau."
+    },
+    "velo": {
+      "count": 1,
+      "definition": "Terme familier pour bicyclette; véhicule à deux roues avec un pédalier permettant le mouvement grâce à des mouvements circulaires entrainés par les jambes de la personne."
+    },
+    "vendredi": {
+      "count": 1,
+      "definition": "Sixième jour de la semaine."
+    },
+    "venir": {
+      "count": 2,
+      "definition": "Partir d'un lieu, se déplacer, pour aller dans un lieu où l'on se trouve. Arriver d'un autre lieu."
+    },
+    "vent": {
+      "count": 1,
+      "definition": "Phénomène météorologique de déplacement d'une masse d'air."
+    },
+    "vers": {
+      "count": 4,
+      "definition": "(n.m) En poésie, ligne ou phrase constituée d'un certain nombre de syllabes, selon des règles esthétiques, pour créer une unité rythmique. (prep) Dans la direction de quelqu'un ou quelque chose. (prep) Marque de l'approximation."
+    },
+    "vie": {
+      "count": 1,
+      "definition": "1. Phénomène naturel du moment situé entre la naissance et la mort  2. Histoire d'une personne."
+    },
+    "vieux-vieille": {
+      "count": 1,
+      "definition": "Qui est d'un âge avancé ou qui date d'il y a longtemps."
+    },
+    "vingt-20": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à deux ensembles de dix (2 x 10)."
+    },
+    "vite": {
+      "count": 2,
+      "definition": "À une vitesse élevée, avec rapidité."
+    },
+    "voici": {
+      "count": 1,
+      "definition": "Désigne une personne ou une chose à proximité, sur le point d'arriver."
+    },
+    "voila": {
+      "count": 1,
+      "definition": "Désigne une personne ou une chose éloignée."
+    },
+    "voir": {
+      "count": 1,
+      "definition": "1. Percevoir par la vue.  2. Rencontrer quelqu'un.  3. Assister à un évènement."
+    },
+    "voix": {
+      "count": 1,
+      "definition": "Son articulé et produit par l'être humain grâce à ses cordes vocales."
+    },
+    "voler": {
+      "count": 3,
+      "definition": "Se déplacer dans les airs. S'approprier le bien d'autrui sans son consentement."
+    },
+    "votre-vos": {
+      "count": 2,
+      "definition": "Mot du discours qui marque l'appartenance au locuteur à qui l'on s'adresse ou à un groupe extérieur à soi."
+    },
+    "vouloir": {
+      "count": 1,
+      "definition": "1. Désirer ou réclamer quelque chose.  2. Avoir l'intention de faire quelque chose."
+    },
+    "vrai": {
+      "count": 2,
+      "definition": "1. Qui est conforme à la vérité, à la réalité.  2. Qui n'est pas imaginaire.  3. Qui a les attributs spécifiques à sa nature."
+    },
+    "vraiment": {
+      "count": 2,
+      "definition": "Qui est conforme à la vérité, qui est réel et incontestable."
+    },
+    "x": {
+      "count": 1,
+      "definition": "Vingt-quatrième (24e) lettre de l'alphabet."
+    },
+    "z": {
+      "count": 1,
+      "definition": "Vingt-sixième (26e) lettre de l'alphabet."
+    },
+    "a": {
+      "count": 1,
+      "definition": "Première (1ère) lettre de l'alphabet."
+    },
+    "age": {
+      "count": 1,
+      "definition": "1. Période écoulée depuis la naissance. 2. Grande période de l'Histoire"
+    },
+    "aimer": {
+      "count": 1,
+      "definition": "1. Éprouver de l'amour pour quelqu'un. 2. Être vivement intéressé par quelque chose, une activité."
+    },
+    "alors": {
+      "count": 1,
+      "definition": "1. Introduit une conséquence. 2. À ce moment-là."
+    },
+    "ami-amie": {
+      "count": 1,
+      "definition": "Personne pour qui on éprouve de l'affection, avec qui on partage certains intérêts."
+    },
+    "aout": {
+      "count": 1,
+      "definition": "Huitième mois de l'année."
+    },
+    "araignee": {
+      "count": 1,
+      "definition": "Animal articulé à huit pattes qui fait partie des arachnides. Les araignées produisent de la soie qui leur permet de tisser des toiles."
+    },
+    "aujourdhui": {
+      "count": 1,
+      "definition": "Le jour même, en ce jour. Syn. Actuellement, maintenant."
+    },
+    "avec": {
+      "count": 1,
+      "definition": "1. Marque l'association ou l'union. 2. Accompagnement de quelqu'un ou de quelque chose."
+    },
+    "avril": {
+      "count": 1,
+      "definition": "Quatrième mois de l'année."
+    },
+    "bleu-bleue": {
+      "count": 1,
+      "definition": "1. (adj.) Couleur du ciel sans nuage. 2. (n.m.) Tâche sur le corp provoquée par un saignement sous la peau."
+    },
+    "bonjour": {
+      "count": 1,
+      "definition": "Salutation adressée à quelqu'un qu'on rencontre."
+    },
+    "bouche": {
+      "count": 1,
+      "definition": "Orifice du visage, situé sous le nez, qui sert à manger et parler."
+    },
+    "bras": {
+      "count": 1,
+      "definition": "Membre supérieur chez l'Homme qui se situe entre l'épaule et le coude."
+    },
+    "c": {
+      "count": 1,
+      "definition": "Troisième (3e) lettre de l'alphabet."
+    },
+    "capable": {
+      "count": 1,
+      "definition": "Être apte à faire quelque chose. Qui a les qualités requises pour réaliser une activité."
+    },
+    "chaise": {
+      "count": 1,
+      "definition": "Meuble sur lequel on s'assoie. Siège à dossier avec ou sans bras."
+    },
+    "chaque": {
+      "count": 1,
+      "definition": "Désigne les éléments d'un ensemble considérés séparément."
+    },
+    "chaud-chaude": {
+      "count": 1,
+      "definition": "Sensation de chaleur. Une température plus élevée que celle du corps humain."
+    },
+    "chemin": {
+      "count": 1,
+      "definition": "1. Voie de transport, d'importance secondaire, souvent trouvée en dehors des villes. 2. Itinéraire à suivre pour se rendre quelque part."
+    },
+    "chercher": {
+      "count": 1,
+      "definition": "Essayer de trouver ou retrouver une chose, une idée ou une personne."
+    },
+    "chevre": {
+      "count": 1,
+      "definition": "Petit animal ruminant sauteur qui possède des cornes. Le mâle de la chèvre est le bouc et le bébé est un chevreau ou une chevrette."
+    },
+    "ciel-cieux": {
+      "count": 1,
+      "definition": "Espace naturel qui est au dessus de nos têtes, situé au dessus de la ligne d'horizon."
+    },
+    "cinq": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de quatre plus un (4+1)."
+    },
+    "cinquante-50": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à cinq ensembles de dix (5 x 10)."
+    },
+    "communiquer": {
+      "count": 1,
+      "definition": "Transmettre de l'information par le biais d'un langage."
+    },
+    "couleuvre": {
+      "count": 1,
+      "definition": "Serpent sans crochets venimeux."
+    },
+    "dans": {
+      "count": 1,
+      "definition": "À l'interieur de quelque chose ou quelque part."
+    },
+    "deja": {
+      "count": 1,
+      "definition": "1. Dès ce moment-là. 2. Précédemment, auparavant. 3. Degré important qui renforce une constatation"
+    },
+    "demander": {
+      "count": 1,
+      "definition": "Solliciter ou interroger sur quelque chose."
+    },
+    "depuis": {
+      "count": 1,
+      "definition": "1. Point de départ dans l'espace, dans le temps d'une action ou à l'intérieur d'une série. 2. À partir d'un moment dans le passé."
+    },
+    "derriere": {
+      "count": 1,
+      "definition": "1. De l'autre côté de quelqu'un ou quelque chose. 2. Partie postérieure de quelque chose."
+    },
+    "deux": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble composé d'un élément plus un (1+1)."
+    },
+    "devenir": {
+      "count": 1,
+      "definition": "Processus de transition d'un état à un autre."
+    },
+    "dimanche": {
+      "count": 1,
+      "definition": "Premier jour de la semaine."
+    },
+    "dire": {
+      "count": 1,
+      "definition": "Émettre des sons articulés dans le but de transmettre une information par la parole."
+    },
+    "dix-huit-18": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de dix plus huit (10+8)."
+    },
+    "dix-sept-17": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de dix plus sept (10+7)."
+    },
+    "donc": {
+      "count": 1,
+      "definition": "1. Introduit une conclusion ou une conséquence. 2. Marque la surprise."
+    },
+    "douze": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de dix plus deux (10+2)."
+    },
+    "e": {
+      "count": 1,
+      "definition": "Cinquième (5e) lettre de l'alphabet."
+    },
+    "eau": {
+      "count": 1,
+      "definition": "Liquide naturel incolore, inodore et sans saveur à l'état pur."
+    },
+    "elephant": {
+      "count": 1,
+      "definition": "Gros mammifère herbivore vivant dans les savanes africaines et asiatiques qui possède une trompe, de larges oreilles plates et des défenses en ivoire."
+    },
+    "eleve": {
+      "count": 1,
+      "definition": "1. Personne qui reçoit l'enseignement d'un maître. 2. Enfant qui fréquente un établissement scolaire."
+    },
+    "entendre": {
+      "count": 1,
+      "definition": "Percevoir du son grâce au sens de l'ouïe."
+    },
+    "entre": {
+      "count": 1,
+      "definition": "1. Dans l'intervalle de temps qui sépare des situations ou des états. 2. Séparation dans l'espace. 3. Expression d'une comparaison."
+    },
+    "et": {
+      "count": 1,
+      "definition": "Met en relation des mots ou groupes de mots avec la même fonction en introduisant une addition, une coordination ou une comparaison."
+    },
+    "ete": {
+      "count": 1,
+      "definition": "Une des quatre saisons de l'année, située entre le printemps et l'automne."
+    },
+    "etre": {
+      "count": 1,
+      "definition": "(v.) Exister, relever de la réalité. S'emploi comme auxiliaire dans la conjugaison des temps composés et la voix passive. (n.m) Une personne, un individu."
+    },
+    "f": {
+      "count": 1,
+      "definition": "Sixième (6e) lettre de l'alphabet."
+    },
+    "fee": {
+      "count": 1,
+      "definition": "Petit être humain féminin, ailé, avec des pouvoirs magiques."
+    },
+    "feu": {
+      "count": 1,
+      "definition": "Flammes issues de la combustion d'un corps, qui provoque de la chaleur et de la lumière."
+    },
+    "fevrier": {
+      "count": 1,
+      "definition": "Deuxième mois de l'année."
+    },
+    "fort": {
+      "count": 1,
+      "definition": "Construction fortifiée."
+    },
+    "fort-forte": {
+      "count": 1,
+      "definition": "1. Puissant physiquement. Qui peut faire de grands efforts 2. Beaucoup ou avec intensité."
+    },
+    "g": {
+      "count": 1,
+      "definition": "Septième (7e) lettre de l'alphabet."
+    },
+    "garcon": {
+      "count": 1,
+      "definition": "Enfant, adolescent ou jeune adulte de genre masculin."
+    },
+    "gorille": {
+      "count": 1,
+      "definition": "Grand singe vivant dans les forêts africaines."
+    },
+    "grenouille": {
+      "count": 1,
+      "definition": "Animal qui vit à la fois sur la terre et dans l'eau dont la peau est lisse."
+    },
+    "gris-grise": {
+      "count": 1,
+      "definition": "Couleur entre le noir et le blanc."
+    },
+    "h": {
+      "count": 1,
+      "definition": "Huitième (8e) lettre de l'alphabet."
+    },
+    "histoire": {
+      "count": 1,
+      "definition": "1. Science qui étudie et relate les faits et les événements passés.  2. Récit relatant des faits, réels ou imaginaires."
+    },
+    "huit": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de sept plus un (7+1)."
+    },
+    "il-elle-lui": {
+      "count": 1,
+      "definition": "Pronom qui représente la troisième personne du singulier."
+    },
+    "janvier": {
+      "count": 1,
+      "definition": "Premier mois de l'année."
+    },
+    "jardin": {
+      "count": 1,
+      "definition": "Terrain souvent clos et appartenant à une habitation, servant à cultiver des végétaux."
+    },
+    "jaune": {
+      "count": 1,
+      "definition": "Couleur entre le vert et le orange. Couleur de l'or, du citron."
+    },
+    "jeudi": {
+      "count": 1,
+      "definition": "Cinquième jour de la semaine."
+    },
+    "joie": {
+      "count": 1,
+      "definition": "Émotion agréable, qui provoque un sentiment heureux."
+    },
+    "joli-jolie": {
+      "count": 1,
+      "definition": "1. D'un aspect agréable à regarder ou entendre.  2. Qui est avantageux."
+    },
+    "jouer": {
+      "count": 1,
+      "definition": "Se distraire, s'amuser, pratiquer un jeu ou instrument de musique. Jouer avec un ami, jouer de la trompette."
+    },
+    "jour": {
+      "count": 1,
+      "definition": "1. Unité de temps divisé en 24 heures et marquant une révolution de la planète sur elle-même.  2. Temps entre le lever et le coucher du soleil.  3. Lumière du soleil."
+    },
+    "journee": {
+      "count": 1,
+      "definition": "1. Unité de temps divisé en 24 heures et marquant une révolution de la planète sur elle-même.  2. Temps entre le lever et le coucher du soleil."
+    },
+    "joyeux-joyeuse": {
+      "count": 1,
+      "definition": "1. Être dans un état de bonheur, Qui ressent un sentiment de joie.  2. Qui est favorable ou des conséquences positives."
+    },
+    "jument": {
+      "count": 1,
+      "definition": "Femelle du cheval."
+    },
+    "leopard": {
+      "count": 1,
+      "definition": "Grand félin d'Afrique dont le pelage est tacheté."
+    },
+    "lion": {
+      "count": 1,
+      "definition": "Grand félin d'Afrique et d'Inde dont le mâle possède une crinière. La femelle est une lionne et le petit, un lionceau."
+    },
+    "lorsque-lorsqu": {
+      "count": 1,
+      "definition": "Indique une simultanéité dans le temps. Peut-être remplacé par \"quand\", \"au moment où\"."
+    },
+    "mai": {
+      "count": 1,
+      "definition": "Cinquième mois de l'année."
+    },
+    "malentendant-malentendante": {
+      "count": 1,
+      "definition": "Personne qui n'entend qu'une partie du spectre de l'audition humaine."
+    },
+    "me-m": {
+      "count": 1,
+      "definition": "Pronom personnel qui représente la 1ère personne du singulier."
+    },
+    "merci": {
+      "count": 1,
+      "definition": "Phrase de politesse qui sert à montrer sa gratitude ou exprimer sa reconnaissance pour une ou des personnes."
+    },
+    "mercredi": {
+      "count": 1,
+      "definition": "Quatrième jour de la semaine."
+    },
+    "messieurs": {
+      "count": 1,
+      "definition": "Pluriel de monsieur."
+    },
+    "moi": {
+      "count": 1,
+      "definition": "Correspond à la personne elle-même."
+    },
+    "moi-meme": {
+      "count": 1,
+      "definition": "Correspond à la personne elle-même."
+    },
+    "montagne": {
+      "count": 1,
+      "definition": "1. Élévation naturelle et importante de terrain avec une haute altitude.  2. Quantité importante d'objets amoncelés."
+    },
+    "mouche": {
+      "count": 1,
+      "definition": "Petit insecte commun dont les ailes sont courtes dont il existe plusieurs espèces."
+    },
+    "mouton": {
+      "count": 1,
+      "definition": "Mammifère domestique ruminant de ferme. La fourrure du mouton est de la laine. La femelle du mouton est la brebis et son petit est l'agneau."
+    },
+    "n": {
+      "count": 1,
+      "definition": "Quatorzième (14e) lettre de l'alphabet."
+    },
+    "neveu": {
+      "count": 1,
+      "definition": "Fils d'un frère ou d'une soeur."
+    },
+    "ni": {
+      "count": 1,
+      "definition": "Conjonction qui coordonne deux éléments dans une phrase négative."
+    },
+    "noir-noire": {
+      "count": 1,
+      "definition": "Couleur la plus sombre, absence de couleur, qui ne réfléchit aucune lumière."
+    },
+    "nom": {
+      "count": 1,
+      "definition": "1. Mot qui désigne un être ou une chose.  2. Patronyme."
+    },
+    "nom-propre": {
+      "count": 1,
+      "definition": "Nom qui désigne un individu ou une chose unique, par opposition à un nom commun."
+    },
+    "nous": {
+      "count": 1,
+      "definition": "Pronom qui représente la première personne du pluriel."
+    },
+    "nuit": {
+      "count": 1,
+      "definition": "1. Moment de la journée où l'on dort en général.  2. Temps entre le coucher et le levé du soleil.  3. Obscurité."
+    },
+    "o": {
+      "count": 1,
+      "definition": "Quinzième (15e) lettre de l'alphabet."
+    },
+    "oeuf": {
+      "count": 1,
+      "definition": "Corps dur contient l'embryon de l'animal, produit par les animaux ovipars."
+    },
+    "oiseau": {
+      "count": 1,
+      "definition": "Animal qui possède un corps couvert de plumes. Il existe plusieurs espèces d'oiseaux dont la majorité vole. Les oiseaux pondent des oeufs."
+    },
+    "oncle": {
+      "count": 1,
+      "definition": "Frère d'un parent."
+    },
+    "ou-2": {
+      "count": 1,
+      "definition": "Indique un lieu ou un temps."
+    },
+    "oui": {
+      "count": 1,
+      "definition": "Marque de l'affirmation, de l'acquiescement."
+    },
+    "ours": {
+      "count": 1,
+      "definition": "1. Grand mammifère omnivore au pelage épais dont la couleur varie selon la région où il réside.  2. Jouet, peluche pour enfant."
+    },
+    "p": {
+      "count": 1,
+      "definition": "Seizième (16e) lettre de l'alphabet."
+    },
+    "papier": {
+      "count": 1,
+      "definition": "Couche fine de matière séchée, faite à partir de fibres végétales en pâte."
+    },
+    "par": {
+      "count": 1,
+      "definition": "Marque le lieu qui est traversé, la manière, le temps, la direction, l'ordre, la distribution."
+    },
+    "pardon": {
+      "count": 1,
+      "definition": "S'excuser d'avoir dérangé ou d'avoir fait un comportement inapproprié."
+    },
+    "parfois": {
+      "count": 1,
+      "definition": "Quelquefois, dans certaines circonstances, occasionnellement."
+    },
+    "parler": {
+      "count": 1,
+      "definition": "Production de sons articulés dans une langue orale dans le but de communiquer des idées."
+    },
+    "patate": {
+      "count": 1,
+      "definition": "Terme familier pour la pomme de terre. Tubercule au goût plus ou moins sucré, utilisé dans l'alimentation."
+    },
+    "patte": {
+      "count": 1,
+      "definition": "Membre du corps de l'animal qui lui sert à marcher."
+    },
+    "peu": {
+      "count": 1,
+      "definition": "Une petite quantité ou intensité."
+    },
+    "peut-etre": {
+      "count": 1,
+      "definition": "Adverbe qui sert à exprimer le doute ou la possibilité."
+    },
+    "phrase": {
+      "count": 1,
+      "definition": "Unité de sens d'une langue composée d'un assemblage de mots avec un début et une fin, dans le respect des règles syntaxiques."
+    },
+    "place": {
+      "count": 1,
+      "definition": "1. Espace occupé par quelqu'un ou quelque chose.  2. Espace ouvert dans une ville, souvent entouré de verdure ou de monuments.  3. Espace particulier assigné, souvent dans une salle ou un moyen de transport.  4. Position dans un classement ou une hiérarchie."
+    },
+    "plaisir": {
+      "count": 1,
+      "definition": "Sentiment agréable lié à l'assouvissement d'un désir ou d'un besoin."
+    },
+    "plein-pleine": {
+      "count": 1,
+      "definition": "1. Capacité maximum.  2. Très grande quantité."
+    },
+    "pluie": {
+      "count": 1,
+      "definition": "1. Phénomène météorologique de précipitations de gouttes d'eau.  2. chute (souvent métaphorique) d'objets en grande quantité."
+    },
+    "poisson": {
+      "count": 1,
+      "definition": "Animal vertébré vivant dans l'eau, généralement ovipar et recouvert d'écailles, qui respire à l'aide de branchies."
+    },
+    "pomme": {
+      "count": 1,
+      "definition": "Fruit du pommier."
+    },
+    "porte": {
+      "count": 1,
+      "definition": "Ouverture munie d'un panneau mobile dans un mur pour permettre la circulation."
+    },
+    "poule": {
+      "count": 1,
+      "definition": "1. Volaille, oiseau femelle du coq qui a des ailes courtes et arrondies qui pond des oeufs.  2. Viande qui peut être consommée (poulet)."
+    },
+    "quand": {
+      "count": 1,
+      "definition": "Marque l'interrogation temporelle ou la simultanéité."
+    },
+    "quinze": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de dix plus cinq (10+5)."
+    },
+    "regarder": {
+      "count": 1,
+      "definition": "1. chercher à percevoir par la vue.  2. Porter son attention sur quelque chose."
+    },
+    "reine": {
+      "count": 1,
+      "definition": "1. Femme à la tête d'une monarchie.   2. Pièce cruciale aux échecs.  3. Épouse du roi."
+    },
+    "s": {
+      "count": 1,
+      "definition": "Dix-neuvième (19e) lettre de l'alphabet."
+    },
+    "sac": {
+      "count": 1,
+      "definition": "Contenant destiné à transporter des choses, en général ouvert sur le haut et possédant des anses pour l'attraper."
+    },
+    "samedi": {
+      "count": 1,
+      "definition": "Septième et dernier jour de la semaine."
+    },
+    "semaine": {
+      "count": 1,
+      "definition": "1. Temps compris entre le dimanche et le samedi.  2. Période de temps de sept jours consécutifs."
+    },
+    "sept": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de six plus un (6+1)."
+    },
+    "six": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à un ensemble de cinq plus un (5+1)."
+    },
+    "soixante-60": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à six ensembles de dix (6 x 10)."
+    },
+    "soixante-dix-70": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à sept ensembles de dix (7 x 10)."
+    },
+    "son-sa-ses": {
+      "count": 1,
+      "definition": "Mot du discours qui marque l'appartenance au locuteur qui n'est ni le locuteur ni la personne à qui le locuteur s'adresse."
+    },
+    "sou": {
+      "count": 1,
+      "definition": "Pièce de monnaie."
+    },
+    "sur": {
+      "count": 1,
+      "definition": "Position de ce qui est plus haut, au dessus, à la surface."
+    },
+    "tard": {
+      "count": 1,
+      "definition": "1. Vers la fin d'une période donnée.  2. Fin de journée, nuit."
+    },
+    "tigre": {
+      "count": 1,
+      "definition": "Grand félin d'Asie dont le pelage jaune est rayé de noir. La femelle du tigre est une tigresse."
+    },
+    "toi": {
+      "count": 1,
+      "definition": "pronom personnel de la deuxième personne du singulier."
+    },
+    "ton-ta-tes": {
+      "count": 1,
+      "definition": "Mot du discours qui marque l'appartenance à une personne à qui le locuteur s'adresse par tutoiement."
+    },
+    "tous-les-dimanches": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque premier jour de la semaine."
+    },
+    "tous-les-lundis": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque deuxième jour de la semaine."
+    },
+    "tous-les-mardis": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque troisième jour de la semaine."
+    },
+    "tous-les-vendredis": {
+      "count": 1,
+      "definition": "Marque de régularité. À chaque sixième jour de la semaine."
+    },
+    "treize": {
+      "count": 1,
+      "definition": "Nombre impair. Nombre correspondant à un ensemble de dix plus trois (10+3)."
+    },
+    "tres": {
+      "count": 1,
+      "definition": "Indique un degré haut, extrême."
+    },
+    "trois-cents-300": {
+      "count": 1,
+      "definition": "Nombre pair. Nombre correspondant à trois ensembles de cent (3x100)."
+    },
+    "truie": {
+      "count": 1,
+      "definition": "Femelle du porc."
+    },
+    "un-une-des": {
+      "count": 1,
+      "definition": "Présente un ou plusieurs objets, idées ou êtres, de manière indéfinie, qui n'est ni le locuteur ni ce à quoi ou à qui il s'adresse."
+    },
+    "v": {
+      "count": 1,
+      "definition": "Vingt-deuxième (22e) lettre de l'alphabet."
+    },
+    "ver": {
+      "count": 1,
+      "definition": "Petit animal au corps mou qui est sans vertèbre ni pattes. Ver de terre."
+    },
+    "vert-verte": {
+      "count": 1,
+      "definition": "Couleur entre le bleu et le jaune. Couleur de l'herbe."
+    },
+    "ville": {
+      "count": 1,
+      "definition": "Agglomération relativement importante de lieux d'habitations, de services et d'administrations."
+    },
+    "visage": {
+      "count": 1,
+      "definition": "Partie antérieure de la tête de l'être humain."
+    },
+    "vous": {
+      "count": 1,
+      "definition": "Pronom qui représente la deuxième personne du pluriel ou du singulier avec une intention de politesse."
+    },
+    "w": {
+      "count": 1,
+      "definition": "Vingt-troisième (23e) lettre de l'alphabet."
+    },
+    "y": {
+      "count": 1,
+      "definition": "Vingt-cinquième (25e) lettre de l'alphabet."
+    },
+    "zero": {
+      "count": 1,
+      "definition": "Quantité ou valeur nulle, aucun élément."
+    }
+  }
+}

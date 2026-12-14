@@ -1,6 +1,7 @@
 import { Animics } from './src/Animics.js'
 import { UTILS } from './src/Utils.js'
 import { LX } from 'lexgui';
+import { LSQLanguageModule } from './src/LSQLanguageModule.js';
 
 // Wait until the session is loaded
 UTILS.makeLoading("Loading application, please wait");
@@ -9,6 +10,16 @@ let limit = 10, offset = 0;
 
 const animics = new Animics();
 const connected = await animics.loadSession();
+
+// Initialize LSQ Language Module
+try {
+    animics.lsqModule = new LSQLanguageModule();
+    await animics.lsqModule.initialize();
+    console.log('[LSQ] Module initialized successfully');
+} catch (error) {
+    console.warn('[LSQ] Initialization failed:', error);
+    animics.lsqModule = null;
+}
 
 const mobile = navigator && /Android|iPhone/i.test(navigator.userAgent);
 LX.setThemeColor( 'blue' );

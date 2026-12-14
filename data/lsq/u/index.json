@@ -1,0 +1,21 @@
+{
+  "letter": "u",
+  "count": 3,
+  "glosses": {
+    "u": {
+      "definition": "Vingt-et-unième (21e) lettre de l'alphabet.",
+      "video_path": "u/u/311f-u_01.mp4",
+      "samples": 1
+    },
+    "un": {
+      "definition": "Nombre impair. Nombre le plus petit après zéro (0).",
+      "video_path": "u/un/1e96-01_un_02-1.mp4",
+      "samples": 2
+    },
+    "un-une-des": {
+      "definition": "Présente un ou plusieurs objets, idées ou êtres, de manière indéfinie, qui n'est ni le locuteur ni ce à quoi ou à qui il s'adresse.",
+      "video_path": "u/un-une-des/31c3-un_une_des_01.mp4",
+      "samples": 1
+    }
+  }
+}
