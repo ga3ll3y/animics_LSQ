@@ -46,7 +46,7 @@ MMPOSE_DIR = r"D:\LSQ_ANIMATIONS\mmpose"
 SMPLERX_DIR = r"D:\LSQ_ANIMATIONS\smplerx"
 SMPLX_DIR = r"D:\LSQ_ANIMATIONS\smplx"
 # RTMW poses of the LSQ dictionary, extracted for Uni-Sign: {split}\{letter}\{word}\{video name}.pkl
-UNISIGN_DICT_POSE = r"C:\Users\orily\OneDrive\Documents\GitHub\Uni-Sign\dataset\Mon_Dictionnaire_LSQ\pose_format"
+UNISIGN_DICT_POSE = r"C:\Users\orily\OneDrive\Documents\GitHub\LSQ\Uni-Sign\dataset\Mon_Dictionnaire_LSQ\pose_format"
 # the frame at a third and two thirds of the video in the check image
 CHECK_FRAMES = (1 / 3, 2 / 3)
 

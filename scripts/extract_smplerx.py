@@ -31,7 +31,7 @@ def native(path):
 LSQ_VIDEOS_DIR = native(r"D:\DATASET FOR LSQ PROJECT\mon_dictionnaire_LSQ\corpus_separe\mots\videos")
 JSON_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json")
 SMPLERX_DIR = native(r"D:\LSQ_ANIMATIONS\smplerx")
-SMPLERX_MAIN = native(r"C:\Users\orily\OneDrive\Documents\GitHub\References\DexAvatar\SMPLer-X\main")
+SMPLERX_MAIN = native(r"D:\Code\Tiers\DexAvatar\SMPLer-X\main")
 
 
 def main():

@@ -62,11 +62,11 @@ HAMER_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json_hamer")
 MMPOSE_DIR = native(r"D:\LSQ_ANIMATIONS\mmpose")
 SMPLX_DIR = native(r"D:\LSQ_ANIMATIONS\smplx")
 ANIMICS_OUT_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json_smplx")
-SMPLX_MODEL = native(r"C:\Users\orily\OneDrive\Documents\GitHub\References\SignAvatars\common\utils\smplx\SMPLX_NEUTRAL.npz")
+SMPLX_MODEL = native(r"D:\Code\Tiers\SignAvatars\common\utils\smplx\SMPLX_NEUTRAL.npz")
 # SMPLer-X per-frame estimates (extract_smplerx.py), to start from
 SMPLERX_DIR = native(r"D:\LSQ_ANIMATIONS\smplerx")
 # SignBPoser: DexAvatar's VPoser-like body pose prior learnt on sign language
-SIGNBPOSER_DIR = native(r"C:\Users\orily\OneDrive\Documents\GitHub\References\DexAvatar\dexavatar_fitting\smplifyx\signbposer")
+SIGNBPOSER_DIR = native(r"D:\Code\Tiers\DexAvatar\dexavatar_fitting\smplifyx\signbposer")
 
 # --- SMPL-X output joints (55 skeleton joints, then 5 face, 6 feet, 10
 # fingertips, 51 face landmarks = 68-point face without its contour)

@@ -32,7 +32,7 @@ $py = ".venv\Scripts\python"
 $A = "D:\LSQ_ANIMATIONS"
 $videos = "$A\videos_gaelle"; $poses = "$A\unisign_pose"
 New-Item -ItemType Directory -Force $videos, $poses | Out-Null
-$uni = "C:\Users\orily\OneDrive\Documents\GitHub\Uni-Sign\out\demo_gaelle"
+$uni = "C:\Users\orily\OneDrive\Documents\GitHub\LSQ\Uni-Sign\out\demo_gaelle"
 if ($Source -eq "mediapipe") { $prefix = "gaelle_mp"; if (-not $PoseDir) { $PoseDir = "$uni\mediapipe\pose_unisign" } }
 else { $prefix = "gaelle"; if (-not $PoseDir) { $PoseDir = "$uni\pose" } }
 

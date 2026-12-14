@@ -10,5 +10,5 @@ if (-not (Test-Path $pkl)) { throw "Avatar absent : $pkl (lancer generer_avatar_
 $opts = @("play_video_avatar.py", "--pkl_file_path", $pkl)
 if (-not $SansVideo) { $opts += @("--video_path", "D:\LSQ_ANIMATIONS\videos_gaelle\gaelle_phrase_$Phrase.mp4") }
 # aitviewer lit le chemin du modèle SMPL-X dans aitvconfig.yaml du dossier courant
-Push-Location (Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) "SignAvatars\visualizer\examples")
+Push-Location "D:\Code\Tiers\SignAvatars\visualizer\examples"
 try { & $py @opts } finally { Pop-Location }

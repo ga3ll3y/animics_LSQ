@@ -22,5 +22,5 @@ foreach ($i in $Phrases) {
 $opts = @("play_5_avatars.py", "--pkl") + $pkl + @("--names") + $names
 if (-not $SansVideo) { $opts += @("--video") + $vid }
 # aitviewer lit le chemin du modèle SMPL-X dans aitvconfig.yaml du dossier courant
-Push-Location (Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) "SignAvatars\visualizer\examples")
+Push-Location "D:\Code\Tiers\SignAvatars\visualizer\examples"
 try { & $py @opts } finally { Pop-Location }

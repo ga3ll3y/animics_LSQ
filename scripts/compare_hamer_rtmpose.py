@@ -35,7 +35,7 @@ import numpy as np
 from compare_mediapipe_rtmpose import (HAND_CONNECTIONS, HAND_SCORE, JSON_DIR, LSQ_VIDEOS_DIR,
                                        RTM_DIR, RTM_HANDS, extract_rtm, inside, read_frames, to_px)
 
-DEXAVATAR_OUT = r"C:\Users\orily\OneDrive\Documents\GitHub\DexAvatar\outputs"
+DEXAVATAR_OUT = r"D:\Code\Tiers\DexAvatar\outputs"
 # A hand is matched when its mean joint distance is below this many hand sizes
 MATCH = 1.5
 

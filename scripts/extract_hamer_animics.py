@@ -52,7 +52,7 @@ JSON_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json")
 OUTPUT_DIR = native(r"D:\LSQ_ANIMATIONS\animics_json_hamer")
 # MMPose (ViTPose+ whole-body) keypoints per frame, (n, 133, 3) in pixels
 MMPOSE_DIR = native(r"D:\LSQ_ANIMATIONS\mmpose")
-HAMER_DIR = native(r"C:\Users\orily\OneDrive\Documents\GitHub\References\DexAvatar\hamer")
+HAMER_DIR = native(r"D:\Code\Tiers\DexAvatar\hamer")
 
 DECIMALS = 4
 # As in hamer/demo.py: a ViTPose hand needs more than 3 keypoints above this
